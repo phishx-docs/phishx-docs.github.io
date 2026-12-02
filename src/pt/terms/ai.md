@@ -4,73 +4,167 @@ lastUpdated: false
 
 # Política de IA
 
+::: tip Resumo
+
+- O uso de IA na plataforma é **opcional** e pode ser desativado por completo em cada ambiente.
+- Os dados das organizações clientes **não são utilizados para treinar modelos** de IA.
+- A IA **sugere**; pessoas autorizadas **revisam e decidem**.
+- Toda atividade de IA possui **registro auditável**, disponível para consulta e exportação.
+
+:::
+
 ## 1. Visão Geral e Compromisso
 
-A PhishX adota uma abordagem de **Segurança e Privacidade desde o Projeto** (_Security & Privacy by Design_) no desenvolvimento e na disponibilização de recursos de Inteligência Artificial Generativa (IAGEN) em sua plataforma SaaS.
+A PhishX adota uma abordagem de **Segurança e Privacidade desde a Concepção** (_Security & Privacy by Design_) no desenvolvimento e na disponibilização de recursos de Inteligência Artificial Generativa (IA Generativa) em sua plataforma SaaS.
 
-Esta política estabelece as diretrizes de governança, proteção de dados, limitações de uso e transparência sobre como a IA é utilizada na plataforma, garantindo a integridade dos dados das organizações clientes e o cumprimento rigoroso dos padrões globais de segurança e conformidade.
+Esta política estabelece as diretrizes de governança, proteção de dados, limitações de uso, auditoria e transparência sobre como a IA é utilizada na plataforma, de modo a preservar a confidencialidade e a integridade dos dados das organizações clientes.
 
-## 2. Provedores de IA de Terceiros e Modelos
+As diretrizes aqui descritas tomam como referência a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018), o Regulamento Geral sobre a Proteção de Dados (GDPR), a norma ISO/IEC 42001, o _NIST AI Risk Management Framework_ e o _OWASP Top 10 for LLM Applications_.
 
-A PhishX integra-se a provedores globais de IA consolidados e auditados por meio de APIs seguras, especificamente:
+## 2. Escopo e Papéis
 
-- **OpenAI:** Modelos avançados da série GPT (por exemplo, GPT-5) e Whisper para processamento, transcrição e geração de linguagem natural.
+Esta política aplica-se a todos os recursos da plataforma PhishX que utilizam modelos de IA Generativa, em todos os ambientes (_tenants_) de organizações clientes.
 
-- **Microsoft / Azure OpenAI Services:** Modelos hospedados em ambiente corporativo que operam sob garantias contratuais de governança e isolamento de dados.
+No tratamento de dados pessoais realizado por esses recursos:
 
-## 3. Conformidade Explícita com Políticas de APIs de Terceiros
+- **Organização cliente:** atua como **controladora** dos dados e decide se os recursos de IA serão utilizados em seu ambiente.
+- **PhishX:** atua como **operadora**, tratando os dados conforme as instruções da organização cliente e o contrato vigente.
+- **Provedores de IA:** atuam como **suboperadores**, processando os dados exclusivamente para executar as requisições enviadas pela PhishX.
+
+## 3. Provedores de IA e Modelos
+
+A PhishX integra-se, por meio de APIs seguras, a provedores globais de IA que mantêm certificações independentes de segurança (como SOC 2 Tipo II e ISO/IEC 27001) e termos comerciais de proteção de dados:
+
+| Provedor                             | Modelos e serviços                                                                          | Finalidade na plataforma                                              | Compromissos de dados do provedor                                                                                            |
+| ------------------------------------ | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| **OpenAI**                           | Modelos da família GPT (por exemplo, GPT-6) e modelos de fala (como o Whisper)              | Geração, análise e tradução de texto; transcrição de áudio            | [Privacidade corporativa](https://openai.com/enterprise-privacy/)                                                            |
+| **Microsoft (Azure OpenAI Service)** | Modelos hospedados no ambiente corporativo do Azure                                         | Geração, análise e tradução de texto                                  | [Dados, privacidade e segurança](https://learn.microsoft.com/legal/cognitive-services/openai/data-privacy)                   |
+| **Anthropic**                        | Modelos da família Claude                                                                   | Geração, análise e tradução de texto                                  | [Termos comerciais](https://www.anthropic.com/legal/commercial-terms) e [central de confiança](https://trust.anthropic.com/) |
+| **ElevenLabs**                       | Modelos de síntese de voz (_text-to-speech_) e de reconhecimento de fala (_speech-to-text_) | Narração de vídeos; transcrição de áudio e vídeo; geração de legendas | [Acordo de processamento de dados](https://elevenlabs.io/dpa) e [central de conformidade](https://compliance.elevenlabs.io/) |
+
+Os casos de uso atendidos por esses provedores estão descritos na [seção 8](#_8-casos-de-uso-autorizados-de-ia).
+
+O modelo utilizado em cada recurso é definido pela PhishX com base em critérios de segurança, qualidade e desempenho, e fica registrado na auditoria de cada execução (ver [seção 10](#_10-auditoria-e-rastreabilidade)).
+
+## 4. Conformidade com Políticas de APIs de Terceiros
 
 ### Requisitos de Uso Limitado do Google (_Google Limited Use_)
 
-Em total conformidade com a **Google API Services User Data Policy** (incluindo os requisitos de _Limited Use_ para serviços de IA de terceiros), a PhishX atesta publicamente o seguinte compromisso:
+Em conformidade com a [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), incluindo os requisitos de Uso Limitado (_Limited Use_), a PhishX declara publicamente:
 
 > **Declaração de Conformidade de Dados:**
 > _"The use and transfer of raw or derived user data received from Google Workspace APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements."_
+>
+> **Tradução:** O uso e a transferência de dados de usuários, brutos ou derivados, recebidos das APIs do Google Workspace obedecerão à _Google API Services User Data Policy_, incluindo os requisitos de Uso Limitado.
 
-## 4. Proteção de Dados Organizacionais e Garantias de Não Treinamento
+Os dados obtidos por meio das APIs do Google Workspace **não são utilizados para desenvolver, aprimorar ou treinar modelos de IA ou de aprendizado de máquina generalizados**, e a eles se aplicam integralmente as garantias da [seção 5](#_5-protecao-de-dados-e-garantias-de-nao-treinamento).
 
-A PhishX garante um rigoroso isolamento de dados e proteção contra uso não autorizado para todos os dados processados por recursos de IA:
+## 5. Proteção de Dados e Garantias de Não Treinamento
 
-1. **Sem Treinamento de Modelos:** Nenhum dado bruto, contexto institucional, dado pessoal, resultado de campanhas, simulação ou metadado proveniente das organizações clientes é utilizado para treinar, re-treinar ou realizar _fine-tuning_ de modelos de IA públicos ou privados fornecidos por terceiros (OpenAI, Microsoft ou outros).
+A PhishX aplica as seguintes garantias a todos os dados processados por recursos de IA:
 
-2. **Sem Reutilização para Inferência de Terceiros:** Os dados fornecidos em requisições de IA são processados de forma efêmera e exclusiva para responder à solicitação imediata, nunca sendo compartilhados ou acessíveis por outros clientes.
+1. **Sem treinamento de modelos:** Nenhum dado bruto, contexto institucional, dado pessoal, resultado de campanha ou simulação, ou metadado proveniente das organizações clientes é utilizado para treinar, retreinar ou realizar ajuste fino (_fine-tuning_) de modelos de IA, sejam eles da PhishX ou de terceiros (OpenAI, Microsoft, Anthropic, ElevenLabs ou outros).
 
-3. **Transmissão Criptografada e Efêmera:** Todas as chamadas de API para os provedores de IA são criptografadas em trânsito (TLS) e tratadas sem retenção persistente de dados por parte dos provedores parceiros.
+2. **Isolamento entre clientes:** Os dados enviados em uma requisição de IA são utilizados exclusivamente para responder à solicitação da organização que a originou, e nunca são compartilhados com outros clientes ou ficam acessíveis a eles.
 
-## 5. Arquitetura de Prompts e Mitigação de Riscos
+3. **Minimização de dados:** Cada recurso envia ao provedor apenas as informações necessárias para executar a tarefa solicitada.
 
-Para proteger a plataforma e seus usuários contra vulnerabilidades conhecidas em soluções de IA (como _Prompt Injection_, _Data Poisoning_, _Jailbreak_ e _Exfiltration_), a PhishX implementa:
+4. **Criptografia:** Todas as chamadas de API para os provedores de IA são criptografadas em trânsito (TLS).
 
-- **Prompts Cerrados e Controlados:** Usuários finais e administradores não possuem acesso a interfaces de chat aberto. Todos os _prompts_ são codificados no _backend_, predefinidos e restritos estritamente ao escopo operacional do recurso específico.
+5. **Retenção pelos provedores:** Os provedores processam os dados apenas para executar a requisição. Quando houver retenção, ela é temporária, limitada ao prazo previsto nos termos comerciais de cada provedor e destinada exclusivamente a fins de segurança e prevenção de abuso, sem uso para treinamento de modelos.
 
-- **Sanitização de Entradas e Saídas:** Todo o conteúdo enviado e as respostas geradas são filtrados e sanitizados para garantir que apenas o conteúdo necessário seja retornado, prevenindo o vazamento de instruções do sistema (_system prompts_) ou a exposição indesejada de dados.
+6. **Registros na PhishX:** Os _prompts_, as respostas e os metadados de cada execução são armazenados na trilha de auditoria do ambiente da organização cliente (ver [seção 10](#_10-auditoria-e-rastreabilidade)), com o mesmo isolamento, controle de acesso e proteção aplicados aos demais dados da plataforma.
 
-- **Gerenciamento Seguro de Credenciais:** Chaves de acesso (API Keys) para os provedores de IA são armazenadas em cofres de segredos criptografados na infraestrutura da PhishX sob rigoroso Controle de Acesso Baseado em Funções (RBAC), e nunca são expostas ao cliente ou ao navegador.
+7. **Transferência internacional:** O processamento pelos provedores de IA pode ocorrer fora do país de origem dos dados. Nesses casos, a transferência é amparada pelas salvaguardas contratuais previstas na legislação aplicável (LGPD e GDPR).
 
-## 6. Controle do Cliente e Uso Opcional
+## 6. Arquitetura de Prompts e Mitigação de Riscos
 
-- **Ativação Opcional:** O uso de qualquer funcionalidade de IA Generativa na plataforma PhishX é **totalmente opcional**.
+Para proteger a plataforma e seus usuários contra ameaças conhecidas em soluções de IA, como injeção de _prompt_ (_prompt injection_), _jailbreak_, exfiltração de dados e envenenamento de dados (_data poisoning_), a PhishX implementa:
 
-- **Desativação Global:** As organizações clientes mantêm total autonomia para desativar todos os recursos de IA em seu ambiente (_tenant_) por meio das configurações de governança da plataforma.
+- **Prompts fechados e controlados:** A plataforma não oferece interfaces de chat aberto a usuários finais ou administradores. As instruções de sistema (_system prompts_) são predefinidas no _backend_ e restritas ao escopo operacional de cada recurso.
 
-## 7. Casos de Uso Autorizados de IA
+- **Conteúdo externo tratado como dado:** Textos informados pelo usuário e materiais de referência (como páginas públicas e arquivos PDF) são tratados como dados a serem processados, e não como instruções ao modelo.
+
+- **Validação de entradas e saídas:** O conteúdo enviado e as respostas geradas são validados e sanitizados para que apenas o conteúdo necessário seja retornado, prevenindo o vazamento de instruções de sistema e a exposição indevida de dados.
+
+- **Privilégio mínimo:** Os recursos de IA não executam ações administrativas de forma autônoma. Toda ação com efeito no ambiente depende da confirmação de um usuário autorizado (ver [seção 9](#_9-supervisao-humana-e-limitacoes)).
+
+- **Gerenciamento seguro de credenciais:** As chaves de acesso (_API keys_) dos provedores de IA são armazenadas em cofres de segredos criptografados na infraestrutura da PhishX, sob Controle de Acesso Baseado em Funções (RBAC), e nunca são expostas ao cliente ou ao navegador.
+
+- **Sem treinamento com dados de clientes:** Como os dados das organizações clientes não são utilizados para treinar modelos, não há vetor de envenenamento de dados de treinamento a partir do uso da plataforma.
+
+## 7. Controle do Cliente e Uso Opcional
+
+- **Ativação opcional:** O uso de qualquer funcionalidade de IA Generativa na plataforma PhishX é **totalmente opcional**.
+
+- **Desativação global:** As organizações clientes têm autonomia para desativar todos os recursos de IA em seu ambiente (_tenant_) por meio das configurações de governança da plataforma. Com os recursos desativados, nenhum dado do ambiente é enviado aos provedores de IA.
+
+- **Controle de acesso:** O uso dos recursos de IA respeita os perfis e as permissões configurados pela organização cliente na plataforma.
+
+## 8. Casos de Uso Autorizados de IA
 
 A IA Generativa na PhishX é restrita à otimização de fluxos de trabalho e à criação de conteúdo educativo:
 
-- **Criação e Enriquecimento de Conteúdo:** Geração automatizada de questionários de conscientização com base em tópicos específicos ou materiais de referência externos (por exemplo, postagens públicas em blogs ou arquivos PDF).
+| Categoria                                | Exemplos de uso                                                                                                                                   |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Criação e enriquecimento de conteúdo** | Geração de questionários de conscientização com base em tópicos específicos ou em materiais de referência (como páginas públicas e arquivos PDF). |
+| **Planejamento de programas**            | Sugestão de campanhas, temas e cronogramas para programas de conscientização, sujeita à validação de um administrador.                            |
+| **Geração de vídeo**                     | Produção de vídeos educativos a partir de roteiros e conteúdos revisados pela organização.                                                        |
+| **Narração de vídeos**                   | Geração de locução com voz sintética para vídeos educativos, a partir de roteiros revisados pela organização.                                     |
+| **Transcrição de áudio e vídeo**         | Conversão da fala de vídeos e áudios de treinamento em texto.                                                                                     |
+| **Legendagem**                           | Geração e sincronização automática de legendas, inclusive em outros idiomas.                                                                      |
+| **Tradução e localização**               | Tradução de módulos de treinamento e localização de mensagens em múltiplos idiomas.                                                               |
+| **Otimização textual**                   | Correção ortográfica, sumarização de textos e sugestões de temas.                                                                                 |
 
-- **Acessibilidade e Localização:** Tradução de módulos de treinamento, legendagem automática de vídeos e localização de mensagens em múltiplos idiomas.
+### Usos não permitidos
 
-- **Otimização Textual:** Correção ortográfica, sumarização de textos e sugestões de temas para campanhas.
+Os recursos de IA da plataforma **não** são utilizados para:
 
-## 8. Gestão de Mudanças, Roadmap e Transparência
+- Tomar decisões exclusivamente automatizadas que produzam efeitos jurídicos ou afetem de forma significativa os interesses de pessoas, como contratação, desligamento, sanção disciplinar ou avaliação de desempenho.
+- Treinar ou ajustar modelos de IA com dados das organizações clientes.
+- Oferecer assistentes de chat aberto de uso geral.
+- Gerar vídeo ou áudio que reproduza a imagem ou a voz de pessoas reais sem a devida autorização.
 
-A PhishX mantém um processo contínuo para a gestão de atualizações e comunicação sobre capacidades de IA:
+## 9. Supervisão Humana e Limitações
 
-- **Notificações Antecipadas:** Atualizações que introduzam novos recursos ou alterações nas capacidades de IA são comunicadas com antecedência por meio de notas de lançamento (_release notes_) e comunicados oficiais.
+- **Supervisão humana:** A automação não ocorre de forma autônoma e irrestrita. A IA apresenta sugestões e conteúdos, e um usuário autorizado revisa, valida e toma a decisão final. Por exemplo, ao planejar um programa com campanhas e temas, a IA propõe opções e um administrador aprova, ajusta ou descarta a proposta. Ambas as etapas ficam registradas para auditoria.
 
-- **Avaliação de Riscos:** Qualquer alteração estrutural ou de integração que envolva IA passa por uma avaliação prévia de impacto na privacidade e segurança.
+- **Revisão antes da publicação:** Conteúdos gerados por IA (textos, questionários, traduções, legendas, transcrições, narrações e vídeos) podem conter imprecisões e devem ser revisados pela organização antes de serem disponibilizados aos seus colaboradores.
 
-## 9. Contato e Governança de Privacidade
+- **Direitos dos titulares:** Solicitações de titulares de dados relacionadas ao uso de IA são atendidas pelos canais indicados na [seção 12](#_12-contato-e-governanca-de-privacidade), em conformidade com a legislação aplicável.
 
-Para dúvidas, solicitações ou informações adicionais sobre a governança de IA e privacidade de dados na PhishX, entre em contato com nosso Encarregado de Proteção de Dados (DPO) através dos canais oficiais de suporte da plataforma.
+## 10. Auditoria e Rastreabilidade
+
+Todas as atividades de IA na plataforma possuem registro auditável. Os registros cobrem as interações dos usuários, as operações executadas e a rastreabilidade das decisões, incluindo:
+
+| Categoria                                | O que é registrado                                                                                                                                                              |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Identidade, acesso e contexto**        | Quem executou a ação, quais atividades e ações foram realizadas, data e hora, acessos e consultas a dados corporativos e eventos administrativos.                               |
+| **Prompts, respostas e replicabilidade** | _Prompts_ completos, contextos utilizados, respostas geradas e parâmetros necessários para replicar as consultas e auditar como os resultados e as sugestões foram construídos. |
+| **Decisão humana**                       | A sugestão apresentada pela IA e a validação ou decisão final tomada pelo usuário autorizado.                                                                                   |
+| **Telemetria e governança do modelo**    | Modelo utilizado, nível de esforço ou raciocínio configurado, consumo de _tokens_, tempo de execução e custo estimado em US$.                                                   |
+
+**Integridade e acesso aos registros:**
+
+- Os registros são imutáveis e protegidos por _hash_, o que permite verificar sua integridade.
+- Os registros ficam disponíveis para consulta na plataforma, para exportação em relatórios e para acesso via API. Consulte [Auditoria](../guide/companies/audit.md) e [Tipos de Relatórios](../guide/results/reports/types.md).
+- As informações registradas permitem reproduzir execuções, analisar o comportamento dos modelos e rastrear decisões de ponta a ponta.
+- O acesso aos registros é restrito a usuários autorizados da organização cliente, conforme os perfis e as permissões configurados na plataforma.
+- Os registros são mantidos durante toda a vigência da assinatura e do contrato da organização cliente com a plataforma PhishX. A cada renovação, o prazo de retenção é estendido pelo novo período contratado.
+- O ciclo de vida da informação acompanha o contrato. Após o encerramento sem renovação, todos os dados do ambiente (_tenant_) da organização cliente, incluindo os registros de auditoria, os dados online, os _backups_ e os demais ativos, são removidos por completo, em conformidade com as boas práticas de descarte seguro de dados.
+
+## 11. Gestão de Mudanças e Transparência
+
+A PhishX mantém um processo contínuo de gestão de mudanças e de comunicação sobre suas capacidades de IA:
+
+- **Notificações antecipadas:** Atualizações que introduzam novos recursos ou alterem as capacidades de IA são comunicadas com antecedência por meio de notas de lançamento (_release notes_) e comunicados oficiais.
+
+- **Mudanças de provedores:** A inclusão ou a substituição de provedores de IA é refletida nesta política e comunicada pelos mesmos canais.
+
+- **Avaliação de riscos:** Qualquer alteração estrutural ou de integração que envolva IA passa por avaliação prévia de impacto à privacidade e à segurança.
+
+- **Revisão da política:** Esta política é revisada periodicamente e sempre que houver mudança relevante nos recursos de IA, nos provedores ou na legislação aplicável.
+
+## 12. Contato e Governança de Privacidade
+
+Para dúvidas, solicitações ou informações adicionais sobre a governança de IA e a privacidade de dados na PhishX, entre em contato com nosso Encarregado pelo Tratamento de Dados Pessoais (DPO) pelos canais oficiais de suporte da plataforma ou pelo e-mail [support@phishx.io](mailto:support@phishx.io).
