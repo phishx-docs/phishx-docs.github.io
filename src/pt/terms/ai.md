@@ -35,12 +35,12 @@ No tratamento de dados pessoais realizado por esses recursos:
 
 A PhishX integra-se, por meio de APIs seguras, a provedores globais de IA que mantêm certificações independentes de segurança (como SOC 2 Tipo II e ISO/IEC 27001) e termos comerciais de proteção de dados:
 
-| Provedor                             | Modelos e serviços                                                                          | Finalidade na plataforma                                              | Compromissos de dados do provedor                                                                                            |
-| ------------------------------------ | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **OpenAI**                           | Modelos da família GPT (por exemplo, GPT-6) e modelos de fala (como o Whisper)              | Geração, análise e tradução de texto; transcrição de áudio            | [Privacidade corporativa](https://openai.com/enterprise-privacy/)                                                            |
-| **Microsoft (Azure OpenAI Service)** | Modelos hospedados no ambiente corporativo do Azure                                         | Geração, análise e tradução de texto                                  | [Dados, privacidade e segurança](https://learn.microsoft.com/legal/cognitive-services/openai/data-privacy)                   |
-| **Anthropic**                        | Modelos da família Claude                                                                   | Geração, análise e tradução de texto                                  | [Termos comerciais](https://www.anthropic.com/legal/commercial-terms) e [central de confiança](https://trust.anthropic.com/) |
-| **ElevenLabs**                       | Modelos de síntese de voz (_text-to-speech_) e de reconhecimento de fala (_speech-to-text_) | Narração de vídeos; transcrição de áudio e vídeo; geração de legendas | [Acordo de processamento de dados](https://elevenlabs.io/dpa) e [central de conformidade](https://compliance.elevenlabs.io/) |
+| Provedor                             | Modelos e serviços                                                                          | Finalidade na plataforma                                                                                                                                | Compromissos de dados do provedor                                                                                            |
+| ------------------------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| **OpenAI**                           | Modelos da família GPT (por exemplo, GPT-6) e modelos de fala (como o Whisper)              | Geração, análise e tradução de texto; planejamento de campanhas, temas e simulações direcionadas; análise executiva de resultados; transcrição de áudio | [Privacidade corporativa](https://openai.com/enterprise-privacy/)                                                            |
+| **Microsoft (Azure OpenAI Service)** | Modelos hospedados no ambiente corporativo do Azure                                         | Geração, análise e tradução de texto                                                                                                                    | [Dados, privacidade e segurança](https://learn.microsoft.com/legal/cognitive-services/openai/data-privacy)                   |
+| **Anthropic**                        | Modelos da família Claude                                                                   | Geração, análise e tradução de texto; planejamento de campanhas, temas e simulações direcionadas; análise executiva de resultados                       | [Termos comerciais](https://www.anthropic.com/legal/commercial-terms) e [central de confiança](https://trust.anthropic.com/) |
+| **ElevenLabs**                       | Modelos de síntese de voz (_text-to-speech_) e de reconhecimento de fala (_speech-to-text_) | Narração de vídeos; transcrição de áudio e vídeo; geração de legendas                                                                                   | [Acordo de processamento de dados](https://elevenlabs.io/dpa) e [central de conformidade](https://compliance.elevenlabs.io/) |
 
 Os casos de uso atendidos por esses provedores estão descritos na [seção 8](#_8-casos-de-uso-autorizados-de-ia).
 
@@ -65,9 +65,9 @@ A PhishX aplica as seguintes garantias a todos os dados processados por recursos
 
 1. **Sem treinamento de modelos:** Nenhum dado bruto, contexto institucional, dado pessoal, resultado de campanha ou simulação, ou metadado proveniente das organizações clientes é utilizado para treinar, retreinar ou realizar ajuste fino (_fine-tuning_) de modelos de IA, sejam eles da PhishX ou de terceiros (OpenAI, Microsoft, Anthropic, ElevenLabs ou outros).
 
-2. **Isolamento entre clientes:** Os dados enviados em uma requisição de IA são utilizados exclusivamente para responder à solicitação da organização que a originou, e nunca são compartilhados com outros clientes ou ficam acessíveis a eles.
+2. **Isolamento entre clientes:** Os dados enviados em uma requisição de IA são utilizados exclusivamente para responder à solicitação da organização que a originou, e nunca são compartilhados com outros clientes ou ficam acessíveis a eles. Os comparativos de mercado (_benchmarking_) exibidos na plataforma utilizam apenas médias estatísticas agregadas e anonimizadas, que não permitem identificar organizações ou pessoas.
 
-3. **Minimização de dados:** Cada recurso envia ao provedor apenas as informações necessárias para executar a tarefa solicitada.
+3. **Minimização de dados:** Cada recurso envia ao provedor apenas as informações necessárias para executar a tarefa solicitada. Os recursos de análise e planejamento utilizam indicadores agregados, sem dados pessoais. Mesmo sem identificar pessoas, esses indicadores são tratados como informação confidencial da organização cliente e recebem todas as garantias desta seção.
 
 4. **Criptografia:** Todas as chamadas de API para os provedores de IA são criptografadas em trânsito (TLS).
 
@@ -97,39 +97,49 @@ Para proteger a plataforma e seus usuários contra ameaças conhecidas em soluç
 
 - **Ativação opcional:** O uso de qualquer funcionalidade de IA Generativa na plataforma PhishX é **totalmente opcional**.
 
-- **Desativação global:** As organizações clientes têm autonomia para desativar todos os recursos de IA em seu ambiente (_tenant_) por meio das configurações de governança da plataforma. Com os recursos desativados, nenhum dado do ambiente é enviado aos provedores de IA.
+- **Desativação global:** As organizações clientes têm autonomia para desativar todos os recursos de IA em seu ambiente (_tenant_) por meio das configurações de governança da plataforma. Com os recursos desativados, nenhum dado do ambiente é enviado aos provedores de IA, e os relatórios executivos são gerados sem as seções produzidas por IA.
 
 - **Controle de acesso:** O uso dos recursos de IA respeita os perfis e as permissões configurados pela organização cliente na plataforma.
 
 ## 8. Casos de Uso Autorizados de IA
 
-A IA Generativa na PhishX é restrita à otimização de fluxos de trabalho e à criação de conteúdo educativo:
+A IA Generativa na PhishX é restrita à otimização de fluxos de trabalho, à criação de conteúdo educativo e ao apoio à análise de resultados:
 
-| Categoria                                | Exemplos de uso                                                                                                                                   |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Criação e enriquecimento de conteúdo** | Geração de questionários de conscientização com base em tópicos específicos ou em materiais de referência (como páginas públicas e arquivos PDF). |
-| **Planejamento de programas**            | Sugestão de campanhas, temas e cronogramas para programas de conscientização, sujeita à validação de um administrador.                            |
-| **Geração de vídeo**                     | Produção de vídeos educativos a partir de roteiros e conteúdos revisados pela organização.                                                        |
-| **Narração de vídeos**                   | Geração de locução com voz sintética para vídeos educativos, a partir de roteiros revisados pela organização.                                     |
-| **Transcrição de áudio e vídeo**         | Conversão da fala de vídeos e áudios de treinamento em texto.                                                                                     |
-| **Legendagem**                           | Geração e sincronização automática de legendas, inclusive em outros idiomas.                                                                      |
-| **Tradução e localização**               | Tradução de módulos de treinamento e localização de mensagens em múltiplos idiomas.                                                               |
-| **Otimização textual**                   | Correção ortográfica, sumarização de textos e sugestões de temas.                                                                                 |
+| Categoria                                   | Exemplos de uso                                                                                                                                                                                                                                        |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Criação e enriquecimento de conteúdo**    | Geração de questionários de conscientização com base em tópicos específicos ou em materiais de referência (como páginas públicas e arquivos PDF).                                                                                                      |
+| **Planejamento de campanhas e temas**       | Sugestão de campanhas, temas e cronogramas para o _roadmap_ do programa de conscientização, sujeita à validação de um administrador.                                                                                                                   |
+| **Planejamento de simulações direcionadas** | Sugestão de cenários de simulação para áreas e perfis genéricos, predefinidos pela plataforma e comuns a qualquer organização (como Financeiro, RH e TI), sem uso de dados pessoais ou de perfis individuais, sujeita à validação de um administrador. |
+| **Análise executiva de resultados**         | Leitura analítica de indicadores agregados do programa (como envios, aberturas, cliques e reportes), sem dados pessoais, e sugestão de plano de ação com metas para o próximo ciclo no Relatório Executivo.                                            |
+| **Geração de vídeo**                        | Produção de vídeos educativos a partir de roteiros e conteúdos revisados pela organização.                                                                                                                                                             |
+| **Narração de vídeos**                      | Geração de locução com voz sintética para vídeos educativos, a partir de roteiros revisados pela organização.                                                                                                                                          |
+| **Transcrição de áudio e vídeo**            | Conversão da fala de vídeos e áudios de treinamento em texto.                                                                                                                                                                                          |
+| **Legendagem**                              | Geração e sincronização automática de legendas, inclusive em outros idiomas.                                                                                                                                                                           |
+| **Tradução e localização**                  | Tradução de módulos de treinamento e localização de mensagens em múltiplos idiomas.                                                                                                                                                                    |
+| **Otimização textual**                      | Correção ortográfica, sumarização de textos e sugestões de temas.                                                                                                                                                                                      |
 
 ### Usos não permitidos
 
 Os recursos de IA da plataforma **não** são utilizados para:
 
 - Tomar decisões exclusivamente automatizadas que produzam efeitos jurídicos ou afetem de forma significativa os interesses de pessoas, como contratação, desligamento, sanção disciplinar ou avaliação de desempenho.
+- Criar perfis individuais de colaboradores ou direcionar simulações a pessoas específicas com base em análise de IA.
+- Gerar conteúdo de simulação para uso fora de programas de conscientização autorizados pela organização cliente.
 - Treinar ou ajustar modelos de IA com dados das organizações clientes.
 - Oferecer assistentes de chat aberto de uso geral.
 - Gerar vídeo ou áudio que reproduza a imagem ou a voz de pessoas reais sem a devida autorização.
 
 ## 9. Supervisão Humana e Limitações
 
-- **Supervisão humana:** A automação não ocorre de forma autônoma e irrestrita. A IA apresenta sugestões e conteúdos, e um usuário autorizado revisa, valida e toma a decisão final. Por exemplo, ao planejar um programa com campanhas e temas, a IA propõe opções e um administrador aprova, ajusta ou descarta a proposta. Ambas as etapas ficam registradas para auditoria.
+- **Supervisão humana:** A automação não ocorre de forma autônoma e irrestrita. A IA apresenta sugestões e conteúdos, e um usuário autorizado revisa, valida e toma a decisão final. Por exemplo, ao planejar um programa com campanhas e temas, a IA propõe opções e um administrador aprova, ajusta ou descarta a proposta. Sugestões exibidas em relatórios executivos, como análises, _roadmaps_ e cenários de simulação, têm caráter de recomendação: nenhuma campanha ou simulação é criada, agendada ou enviada sem a ação de um usuário autorizado. A geração da sugestão e a decisão do usuário ficam registradas para auditoria.
 
-- **Revisão antes da publicação:** Conteúdos gerados por IA (textos, questionários, traduções, legendas, transcrições, narrações e vídeos) podem conter imprecisões e devem ser revisados pela organização antes de serem disponibilizados aos seus colaboradores.
+- **Revisão antes da publicação:** Conteúdos gerados por IA (textos, questionários, traduções, legendas, transcrições, narrações, vídeos, análises e recomendações) podem conter imprecisões e devem ser revisados pela organização antes de serem disponibilizados a colaboradores, à alta gestão ou a terceiros.
+
+- **Identificação de conteúdo gerado por IA:** Conteúdos gerados por IA são identificados como tal na plataforma e nos relatórios executivos exportados, para que qualquer destinatário conheça a sua origem.
+
+- **Apoio à decisão:** Análises, metas e planos de ação sugeridos pela IA servem de apoio à decisão e não substituem a avaliação da organização.
+
+- **Adequação de temas e cenários:** Cabe à organização cliente avaliar se os temas e os cenários de simulação sugeridos são adequados à sua cultura e às suas políticas internas antes de utilizá-los.
 
 - **Direitos dos titulares:** Solicitações de titulares de dados relacionadas ao uso de IA são atendidas pelos canais indicados na [seção 12](#_12-contato-e-governanca-de-privacidade), em conformidade com a legislação aplicável.
 
