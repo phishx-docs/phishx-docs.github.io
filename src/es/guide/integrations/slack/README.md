@@ -8,20 +8,20 @@ tags:
 
 # Resumen
 
-Gestionar Equipos, canales y usuarios del Slack.
+Administrar equipos, canales y usuarios de Slack.
 
 ## Módulos
 
 <br>
 
-| Módulo              | Descripción                                                 |
-| :------------------ | :---------------------------------------------------------- |
-| [Conectar](connect) | Conectar un equipo del Slack.                               |
-| [Importar](import)  | Importar canales y usuarios del equipo del Slack.           |
-| [Canales](channels) | Visualizar los canales del Slack.                           |
-| [Usuarios](users)   | Visualizar los usuarios del Slack.                          |
-| [Mensaje](message)  | Enviar mensaje para un usuario del Slack.                   |
-| [Listas](lists)     | Gestionar las listas de contactos de los canales del Slack. |
+| Módulo              | Descripción                                                  |
+| :------------------ | :----------------------------------------------------------- |
+| [Conectar](connect) | Conectar a un equipo de Slack.                               |
+| [Importar](import)  | Importar canales y usuarios del equipo de Slack.             |
+| [Canales](channels) | Visualizar los canales de Slack.                             |
+| [Usuarios](users)   | Visualizar los usuarios de Slack.                            |
+| [Mensaje](message)  | Enviar mensaje a un usuario de Slack.                        |
+| [Listas](lists)     | Administrar las listas de contactos de los canales de Slack. |
 
 <br>
 

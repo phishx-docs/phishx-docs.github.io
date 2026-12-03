@@ -2,21 +2,21 @@
 title: Etiquetas
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # Etiquetas
 
 ::: tip Organizar con etiquetas personalizadas
-Su empresa podrá organizar sus contenidos y campañas con etiquetas personalizadas.
+Su empresa podrá organizar su contenido y campañas con etiquetas personalizadas.
 :::
 
-Gestionar las etiquetas personalizadas de tu empresa.
+Gestionar las etiquetas personalizadas de su empresa.
 
-1. En **Configuraciones** -> **Etiquetas**.
+1. En **Configuración** -> **Etiquetas**:
 
-   Agregar una nueva. Hacer clic **+**.
+   Agregar una nueva. Hacer clic en **+**.
 
-   Insertar la **etiqueta**.
+   Ingresar la **etiqueta**.
 
    ![Etiquetas](https://cdn.phishx.io/phishx-docs/images/phishx_settings_companies_labels_01.webp)

@@ -13,10 +13,10 @@ Your company can use as many domains as needed.
 
 Manage your company's domains.
 
-1. In **Settings** -> **Domains**.
+1. In **Settings** -> **Domains**:
 
-   Add a new. Click **+**.
+   Add a new one. Click **+**.
 
-   Insert a **domain**.
+   Enter the **domain**.
 
    ![Domains](https://cdn.phishx.io/phishx-docs/images/phishx_companies_domains_01.webp)

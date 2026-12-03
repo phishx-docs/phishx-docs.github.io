@@ -1,8 +1,8 @@
 ---
 title: Filtros
 tags:
-  - Experiência
-  - Usuários
+  - Experiencia
+  - Usuarios
   - Interfaz
   - UI
   - UX
@@ -10,25 +10,25 @@ tags:
 
 # Filtros
 
-::: tip Filtros y encuestas
-Puedes filtrar los resultados de paneles y tablas, además de buscar objetos.
+::: tip Filtros y búsquedas
+Puede filtrar los resultados de dashboards y tablas, además de buscar objetos.
 :::
 
-## Filtros de Paneles
+## Filtros de Dashboards
 
-Hacer clic en los **...** de la sección **Filtros** en cada página.
+Haga clic en **...** de la sección **Filtros** en cada página.
 
-Elegir los nuevos filtros.
+Seleccione los nuevos filtros.
 
    <br>
 
-![Filtros de Paneless](https://cdn.phishx.io/phishx-docs/images/phishx_ui_filter_01.webp)
+![Filtros de Dashboards](https://cdn.phishx.io/phishx-docs/images/phishx_ui_filter_01.webp)
 
 ## Filtros de Tablas
 
-Hacer clic en los **...** da seção **Filtros** en cada página.
+Haga clic en **...** de la sección **Filtros** en cada página.
 
-Elegir los nuevos filtros.
+Seleccione los nuevos filtros.
 
    <br>
 

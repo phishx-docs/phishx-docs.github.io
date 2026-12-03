@@ -2,7 +2,7 @@
 layout: TableLayout-3-33_33_34
 title: Communications
 tags:
-  # - Intregrations
+  # - Integrations
   - Microsoft
   - Azure
   - AD
@@ -10,8 +10,8 @@ tags:
 
 # Communications
 
-::: tip Tip
-All PhishX Web Servers uses SSL Certificates.
+::: tip TIP
+All PhishX Web servers use SSL certificates.
 :::
 
 ## Users

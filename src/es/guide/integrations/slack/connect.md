@@ -1,25 +1,25 @@
 ---
-title: Conectar un Equipo del Slack
+title: Conectar un Equipo de Slack
 tags:
   - Integraciones
   - Slack
 ---
 
-# Conectar un Equipo del Slack
+# Conectar un Equipo de Slack
 
-::: tip Múltiplos equipos
-Puedes importar múltiplos equipos y ambientes del Slack para comunicarse con todos.
+::: tip Múltiples equipos
+Puede importar múltiples equipos y entornos de Slack para comunicarse con todos ellos.
 :::
 
-Conectar a un Equipo del Slack.
+Conectar a un equipo de Slack.
 
-1. Acceder al menú **Configuraciones** -> **Integraciones** -> **Slack** -> **Equipos**.
+1. Acceder al menú **Configuración** -> **Integraciones** -> **Slack** -> **Equipos**.
 
    ![Equipos](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_01.webp)
 
 2. Hacer clic en **Acciones** -> **Nuevo**.
 
-   Informar la dirección de su entorno.
+   Ingresar la dirección de su entorno.
 
    ![Equipos](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_03.webp)
 
@@ -33,6 +33,6 @@ Conectar a un Equipo del Slack.
 
    ![Equipos](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_05.webp)
 
-3. Después de algunos segundos, tu equipo de Slack estará disponible en la plataforma.
+3. Después de unos segundos, su Equipo de Slack estará disponible en la plataforma.
 
    ![Equipos](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_06.webp)

@@ -1,38 +1,38 @@
 ---
 layout: TableLayout-2-25_75
-title: Mudar o grupo
+title: Change group
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Mudar o grupo
+# Change group
 
-::: tip Adicionar informações
-Você pode adicionar informações das pessoas a qualquer momento.<br>
-Carregue ou atualize suas listas de contatos com os mesmos e-mails e quaisquer outras informações das pessoas.
+::: tip Add information
+You can add people's information at any time.<br>
+Upload or update your contact lists with the same email addresses and any other information about the people.
 :::
 
-Como mudar o grupo do seus indicadores.
+How to change the group of your indicators.
 
-| Grupo    | Descrição                                                         |
-| :------- | :---------------------------------------------------------------- |
-| Campanha | Resultados segmentados por campanhas.                             |
-| Modelo   | Resultados segmentados por modelos.                               |
-| Domínio  | Resultados segmentados por domínios.                              |
-| Tipo     | Resultados segmentados pelo tipo da mensagem.                     |
-| Outros   | Resultados segmentados pelas informações disponíveis das pessoas. |
+| Group    | Description                                          |
+| :------- | :--------------------------------------------------- |
+| Campaign | Results segmented by campaigns.                      |
+| Template | Results segmented by templates.                      |
+| Domain   | Results segmented by domains.                        |
+| Type     | Results segmented by message type.                   |
+| Others   | Results segmented by people's available information. |
 
-1. Em qualquer painel.
+1. In any dashboard.
 
-   Expandir os **Filtros**.
+   Expand **Filters**.
 
-2. Em **Grupos**.
+2. In **Groups**.
 
-   Escolher o agrupamento desejado.
+   Select the desired grouping.
 
-   ![Grupos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_main_03_change_group.webp)
+   ![Groups](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_main_03_change_group.webp)

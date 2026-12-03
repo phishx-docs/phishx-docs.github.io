@@ -10,12 +10,12 @@ tags:
 # Change fields
 
 ::: tip Standardize fields
-You can change and standardize the attributes of contacts by changing their original name.
+You can edit and standardize contact attributes by changing their original names.
 :::
 
-Change the fields for contacts in a list.
+Change the contact fields of a list.
 
-1. Access the menu **People** -> **Lists**.
+1. Access the **People** -> **Lists** menu.
 
 2. In the **List** menu.
 
@@ -23,11 +23,11 @@ Change the fields for contacts in a list.
 
    ![Change Fields](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_change_fields_01.webp)
 
-3. In **Edit Contacts Fields**.
+3. In **Edit Contact Fields**.
 
-   Add how many changes in **+**.
+   Add as many changes as needed using **+**.
 
-   In **Original** select the original name and in **Replace** define a new name for each change.
+   In **Original**, select the original name, and in **Replace**, define a new name for each change.
 
    Click **Submit**.
 

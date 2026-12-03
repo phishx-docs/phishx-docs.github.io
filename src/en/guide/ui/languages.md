@@ -11,10 +11,10 @@ tags:
 # Change language
 
 ::: tip Language
-The platform by default identifies the language of your browser and changes to the available language.
+By default, the platform detects your browser's language and automatically switches to the available language.
 :::
 
-Within the User Menu, click on **Language**.
+In the User Menu, click **Language**.
 
 Choose the new language.
 

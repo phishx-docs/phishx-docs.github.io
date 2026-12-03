@@ -1,5 +1,5 @@
 ---
-title: Powershell
+title: PowerShell
 tags:
   - Requirements
   - Microsoft
@@ -8,21 +8,21 @@ tags:
   - 365
 ---
 
-# Powershell
+# PowerShell
 
-## TL;DR
+## Summary
 
-1. **Update your Windows Registry** via Powershell script.
+1. **Update your Windows Registry** via PowerShell script.
 
 ## Settings
 
-1. **Identify your version of Microsoft Office** and correct entries to match your version.
+1. **Identify your Microsoft Office version** and adjust the entries to match your version.
 
-   Optionally, if you have more than one version, create additional configurations.
+   Optionally, if you have more than one version, create additional settings.
 
-2. **Create a Powershell script** with the new settings.
+2. **Create a PowerShell script** with the new settings.
 
-   Optionally add other internal and third-party domains to be trusted via the Safe Senders List.
+   Optionally, add other internal and third-party domains to be trusted via the Safe Senders List.
 
 ```
 # VARIABLES
@@ -46,7 +46,7 @@ Set-Location -Path $localdir
 if ($localfiletest) {Remove-Item $localfile} else {}
 New-Item $localfile
 # ADD CONTENT
-# ADJUST DOMAINS IN: https://docs.phishx.io/pt/guide/requirements/domains.html
+# ADJUST DOMAINS IN: https://docs.phishx.io/en/guide/requirements/domains.html
 Set-Content $localfile 'phishx.io'
 Add-Content $localfile 'phishx.com'
 Add-Content $localfile 'appstudio.shop'

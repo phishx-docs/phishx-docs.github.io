@@ -1,36 +1,36 @@
 ---
 layout: TableLayout-2-25_75
-title: Relatados
+title: Reported
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Relatados
+# Reported
 
 ::: tip PhishX Assistant
-O PhishX Assistant é um assistente pessoal integrado as plataformas Microsoft ou Google, e permite que a pessoa relate mensagens suspeitas para serem analisadas pelo seu time.<br>
-Para saber mais, converse com o [Customer Success](mailto:cs@phishx.io).
+PhishX Assistant is a personal assistant integrated with Microsoft or Google platforms that allows people to report suspicious messages for analysis by your team.<br>
+To learn more, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Visualizar as mensagens relatados.
+View reported messages.
 
-1. Acessar o menu **Resultados** -> **Eventos** -> **Relatados**.
+1. Access the **Results** -> **Events** -> **Reported** menu.
 
-   Opcionalmente clicar em **Filtros** para filtrar os resultados.
+   Optionally click **Filters** to filter the results.
 
-   ![Relatados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_01.webp)
+   ![Reported](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_01.webp)
 
-   Opcionalmente clicar em **...** para expandir as informações.
+   Optionally click **...** to expand the information.
 
-   ![Relatados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_02.webp)
+   ![Reported](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_02.webp)
 
-2. Opcionalmente no menu da **Ação**.
+2. Optionally, in the **Action** menu:
 
-   Clicar **Visualizar**.
+   Click **View**.
 
-   ![Relatados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_03.webp)
+   ![Reported](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_03.webp)

@@ -1,37 +1,37 @@
 ---
 layout: TableLayout-2-25_75
-title: Principal
+title: Main
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Principal
+# Main
 
-::: tip Análise rápida ou detalhada
-Você pode fazer uma análise rápida com poucos resultados fazendo o drilldown direto em nossa plataforma.<br>
-Além disso você pode fazer uma análise detalhada de todos os seus resultados exportando nossos relatórios ou acessando os seus dados através da API.<br>
-Se tiver dúvidas, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Quick or detailed analysis
+You can perform a quick analysis with a few results by drilling down directly in our platform.<br>
+In addition, you can perform a detailed analysis of all your results by exporting our reports or accessing your data through the API.<br>
+If you have any questions, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Painel com os principais indicadores.
+Dashboard with the main indicators.
 
-| Indicador      | Descrição                                  |
-| :------------- | :----------------------------------------- |
-| Resultados     | Todos os resultados consolidados.          |
-| Linha do Tempo | Resultados pela linha de tempo.            |
-| Grupos         | Resultados segmentados pelo filtro Grupos. |
+| Indicator | Description                             |
+| :-------- | :-------------------------------------- |
+| Results   | All consolidated results.               |
+| Timeline  | Results by timeline.                    |
+| Groups    | Results segmented by the Groups filter. |
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Principal**.
+1. Access the **Results** -> **Dashboards** -> **Main** menu.
 
-   ![Principal](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_main_01.webp)
+   ![Main](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_main_01.webp)
 
-2. Opcionalmente no filtro **Grupos**.
+2. Optionally, in the **Groups** filter.
 
-   Escolher o agrupamento desejado.
+   Select the desired grouping.
 
-   ![Principal](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_main_02.webp)
+   ![Main](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_main_02.webp)

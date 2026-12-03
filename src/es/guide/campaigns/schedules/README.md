@@ -1,39 +1,39 @@
 ---
 layout: TableLayout-2-25_75
-title: Horarios
+title: Programación
 tags:
   - Campañas
-  - Horarios
+  - Programación
 ---
 
-# Horarios
+# Programación
 
-::: tip Cambia tus horarios
-Puedes reenviar o cambiar cualquier horario si es necesario.
+::: tip Modifique sus programaciones
+Puede reenviar o modificar cualquier programación si es necesario.
 :::
 
-Gestione los horarios enviados.
+Gestionar las programaciones enviadas.
 
-| Acción                  | Descripción                               |
-| :---------------------- | :---------------------------------------- |
-| Visualizar              | Visualizar el mensaje de programación.    |
-| [Editar](edit_schedule) | Editar la programación.                   |
-| Deshabilitar            | Deshabilitar la programación.             |
-| Eliminar                | Eliminar la programación.                 |
-| Eliminar todas          | Eliminar toda la programación no enviada. |
+| Acción                  | Descripción                                    |
+| :---------------------- | :--------------------------------------------- |
+| Ver                     | Ver el mensaje de la programación.             |
+| [Editar](edit_schedule) | Editar la programación.                        |
+| Deshabilitar            | Deshabilitar la programación.                  |
+| Eliminar                | Eliminar la programación.                      |
+| Eliminar todas          | Eliminar todas las programaciones no enviadas. |
 
 <br>
 
-![Horarios](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_schedules_02.webp)
+![Programación](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_schedules_02.webp)
 
-## Visualizar el mensaje de la programación
+## Ver el Mensaje de la Programación
 
-1. Acceder al menú **Campañas** -> **Horarios**.
+1. Acceda al menú **Campañas** -> **Programación**.
 
 2. En el menú de la **Programación**.
 
-   Hacer clic en **Visualizar**.
+   Haga clic en **Ver**.
 
-   Opcionalmente hacer clic para expandir en pantalla completa.
+   Opcionalmente, haga clic para expandir a pantalla completa.
 
-   ![Visualizar](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_schedules_03.webp)
+   ![Ver](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_schedules_03.webp)

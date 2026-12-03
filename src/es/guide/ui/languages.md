@@ -1,8 +1,8 @@
 ---
-title: Alterar idioma
+title: Cambiar idioma
 tags:
-  - Experiência
-  - Usuários
+  - Experiencia
+  - Usuarios
   - Interfaz
   - UI
   - UX
@@ -11,11 +11,11 @@ tags:
 # Cambiar idioma
 
 ::: tip Idioma
-La plataforma identifica por patrón el idioma de su navegador y ya cambia al idioma disponible.
+De forma predeterminada, la plataforma detecta el idioma de su navegador y cambia automáticamente al idioma disponible.
 :::
 
-Dentro del Menú del Usuário, hacer clic en **Idioma**.
+Dentro del Menú de Usuario, haga clic en **Idioma**.
 
-Elegir el nuevo idioma.
+Seleccione el nuevo idioma.
 
-![Cambiar el Idioma](https://cdn.phishx.io/phishx-docs/images/phishx_ui_language_01.webp)
+![Cambiar Idioma](https://cdn.phishx.io/phishx-docs/images/phishx_ui_language_01.webp)

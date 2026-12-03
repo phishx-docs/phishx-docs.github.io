@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Resumen
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -12,10 +12,10 @@ tags:
 
 # Resumen
 
-Gestionar las configuraciones de los resultados.
+Gestionar la configuración de los resultados.
 
-| Módulo                                  | Descripción                                                  |
-| :-------------------------------------- | :----------------------------------------------------------- |
-| [Editar configuraciones](edit_settings) | Gestionar las configuraciones de la empresa y de tu usuario. |
+| Módulo                                | Descripción                                               |
+| :------------------------------------ | :-------------------------------------------------------- |
+| [Editar configuración](edit_settings) | Gestionar la configuración de la empresa y de su usuario. |
 
-![Configuraciones](https://cdn.phishx.io/phishx-docs/images/phishx_results_settings_01.webp)
+![Configuración](https://cdn.phishx.io/phishx-docs/images/phishx_results_settings_01.webp)

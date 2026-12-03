@@ -7,11 +7,11 @@ tags:
 
 # IPs
 
-::: tip Pista
-Todos los IPs de PhishX son exclusivos y seguros.
+::: tip Consejo
+Todas las IPs de PhishX son exclusivas y seguras.
 :::
 
-## Provedores de Correo electrónico
+## Proveedores de Correo Electrónico
 
 ### Separado por comas
 
@@ -44,7 +44,7 @@ Todos los IPs de PhishX son exclusivos y seguros.
 35.244.220.112/32,35.244.220.66/32,34.151.199.55/32,2600:1900:40f0:c652:8000:4::
 ```
 
-### Separado por linhas
+### Separado por líneas
 
 <br>
 
@@ -55,18 +55,18 @@ Todos los IPs de PhishX son exclusivos y seguros.
 2600:1900:40f0:c652:8000:4::
 ```
 
-## Informaciones de los Provedores
+## Información de los Proveedores
 
 <br>
 
-| IP                           | PROVEDOR              | SERVICIO              |
+| IP                           | PROVEEDOR             | SERVICIO              |
 | :--------------------------- | :-------------------- | :-------------------- |
-| 168.245.39.85/32             | SENDGRID              | E-MAIL                |
-| 149.72.191.22/32             | SENDGRID              | E-MAIL                |
-| 159.183.145.48/32            | SENDGRID              | E-MAIL                |
-| 149.72.40.80/32              | SENDGRID              | E-MAIL                |
-| 134.128.91.198/32            | SENDGRID              | E-MAIL                |
-| 149.72.164.83/32             | SENDGRID              | E-MAIL                |
+| 168.245.39.85/32             | SENDGRID              | CORREO ELECTRÓNICO    |
+| 149.72.191.22/32             | SENDGRID              | CORREO ELECTRÓNICO    |
+| 159.183.145.48/32            | SENDGRID              | CORREO ELECTRÓNICO    |
+| 149.72.40.80/32              | SENDGRID              | CORREO ELECTRÓNICO    |
+| 134.128.91.198/32            | SENDGRID              | CORREO ELECTRÓNICO    |
+| 149.72.164.83/32             | SENDGRID              | CORREO ELECTRÓNICO    |
 | 35.244.220.112/32            | GOOGLE CLOUD PLATFORM | CDN LOAD BALANCER     |
 | 35.244.220.66/32             | GOOGLE CLOUD PLATFORM | CDN LOAD BALANCER     |
 | 34.151.199.55/32             | GOOGLE CLOUD PLATFORM | CLUSTER LOAD BALANCER |

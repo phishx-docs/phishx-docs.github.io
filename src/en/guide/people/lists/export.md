@@ -14,9 +14,9 @@ You can export your lists in multiple formats, depending on the tool you are goi
 All available attributes for each contact will be exported.
 :::
 
-Export contacts from a list.
+Export the contacts from a list.
 
-1. Access the menu **People** -> **Lists**.
+1. Access the **People** -> **Lists** menu.
 
 2. In the **List** menu.
 
@@ -26,17 +26,17 @@ Export contacts from a list.
 
 3. In **Export**.
 
-   Optionally in **Name** define a unique name for your file.
+   Optionally, in **Name**, define a unique name for your file.
 
-   In **File Type** define the file type to be exported.
+   In **File Type**, define the file type to be exported.
 
-   Optionally in **Compress** define whether the file will be compressed.
+   Optionally, in **Compress**, define whether the file will be compressed.
 
    Click **Submit**.
 
    ![Export](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_export_02.webp)
 
-4. In the specific file.
+4. On the specific file.
 
    Click **Get** or **Delete**.
 

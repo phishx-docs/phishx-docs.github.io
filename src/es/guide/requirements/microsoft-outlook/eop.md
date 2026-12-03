@@ -1,6 +1,6 @@
 ---
 layout: TableLayout-2-25_75
-title: Exchange Online Protection
+title: Protección de Exchange Online
 tags:
   - Requisitos
   - Microsoft
@@ -9,72 +9,119 @@ tags:
   - 365
 ---
 
-# Exchange Online Protection
+# Protección de Exchange Online
 
 ## Resumen
 
-1. **Configure** e **Implemente** los dominios permitidos en sus buzones de correo en línea.
+1. **Configurar** e **implementar** los dominios permitidos en sus buzones en línea.
 
-## Configuraciones
+Actualización: 20261125
 
-1. **Habla con tu equipo interno** y **elige la mejor manera** de configurar tu **Lista de remitentes confiables** en EOP.
+## Configuración
+
+1. **Hable con su equipo interno** y **elija la mejor manera** de configurar su **Lista de Remitentes Seguros** en EOP.
 
    [Crear listas de remitentes seguros en EOP](https://docs.microsoft.com/es-es/microsoft-365/security/office-365-security/create-safe-sender-lists-in-office-365?view=o365-worldwide)
 
-   [Configurar las opciones del correo no deseado en buzones de Exchange Online](https://docs.microsoft.com/es-es/microsoft-365/security/office-365-security/configure-junk-email-settings-on-exo-mailboxes?view=o365-worldwide)
+   [Establecer la configuración de correo electrónico no deseado en los buzones de Exchange Online](https://docs.microsoft.com/es-es/microsoft-365/security/office-365-security/configure-junk-email-settings-on-exo-mailboxes?view=o365-worldwide)
 
-2. **Instale** los requisitos para ejecutar comandos a través de **Powershell**.
+   NOTA: Tenemos un script de ejemplo que puede ayudar. [Script](https://cdn.phishx.io/test/safesenders.txt).
 
-```
-Install-PackageProvider -Name NuGet -Force
-Install-Module -Name PowerShellGet -Force
-Install-Module -Name ExchangeOnlineManagement -Scope CurrentUser
+2. **Instale** los requisitos para ejecutar los comandos mediante **PowerShell**.
+
+   NOTA: PowerShell debe estar actualizado.
+
+```powershell
+Install-Module -Name ExchangeOnlineManagement -Scope CurrentUser -Force -AllowClobber -AcceptLicense
 ```
 
 3. **Conéctese** a Exchange Online.
 
    Utilice un usuario administrativo.
 
-```
+```powershell
 Set-ExecutionPolicy RemoteSigned
 Import-Module ExchangeOnlineManagement
-Connect-ExchangeOnline -UserPrincipalName <ADMIN@DOMAIN.COM>
+$userAdmin = "USER-ADMIN@DOMAIN"
+Connect-ExchangeOnline -UserPrincipalName $userAdmin
+(Get-ConnectionInformation).UserPrincipalName
 ```
 
-3. **Filtra** usuarios según alcance y ola de distribución.
+3. **Filtre** los usuarios según el alcance y la ola de distribución.
 
-   Aplicar a todos los usuarios.
+   Para aplicar a todos los usuarios.
 
-```
+```powershell
 $All = Get-Mailbox -RecipientTypeDetails UserMailbox -ResultSize Unlimited
+$AllQty = $All | Measure-Object | Select-Object -ExpandProperty Count
+$AllQtyDigits = $AllQty.ToString().Length
+$AllQty
 ```
 
-Aplicar solo a un grupo de usuarios.
+Para aplicar solo a un grupo de usuarios.
 
-```
+```powershell
 $All = Get-UnifiedGroupLinks -Identity '<GROUP>' -LinkType Members -ResultSize Unlimited
+$AllQty = $All | Measure-Object | Select-Object -ExpandProperty Count
+$AllQtyDigits = $AllQty.ToString().Length
+$AllQty
 ```
 
-4. **Configure** los dominios en los que los usuarios deben confiar en su **Lista de remitentes confiables**.
+4. **Configure** los dominios en los que los usuarios deben confiar en su **Lista de Remitentes Seguros**.
 
    Defina los **dominios** que se utilizarán. [Dominios](../domains.html#separado-por-espacios)
 
-   Opcionalmente, agregue otros dominios internos y de terceros en los que confiar a través de la Lista de remitentes seguros.
+   Opcionalmente, agregue otros dominios de terceros para que sean de confianza a través de la Lista de Remitentes Seguros.
 
-```
-$All | foreach {Set-MailboxJunkEmailConfiguration $_.Name -ErrorAction SilentlyContinue -TrustedSendersAndDomains @{Add="phishx.io","phishx.com","appstudio.shop","banknow.cloud","datagov.click","dealsnews.club","festivalnews.online","goonline.help","linkdata.live","mailnews.store","mailto.site","marketonline.one","messageapp.store","newstoday.click","peoplex.io","phishing.com.br","phishx.com","phishx.com.br","phishx.io","privacynow.click","professionalopportunity.store","securedevice.site","securityapp.cloud","sharemessages.online","techtips.one","techtips.shop","travelforme.cloud","varejoonline.club","viagemagora.xyz","webportal.one","appcentral.info","apphub.lat","bizconnect.click","cloudconnect.cfd","datalink.lol","datasync.store","datatips.pro","devicecloud.life","infoportal.live","linkhub.digital","messagevault.store","newsbyte.click","newsflash.click","newslink.digital","onlineguide.one","privacyportal.store","privatemessage.cloud","privatemessage.lat","professionalhub.click","quicktips.site","shopsmart.bond","smartdevice.live","techwave.pics","traveltips.quest","trendalert.store","businessuniversity.tech","trainingportal.me","cloudacademy.live","microlearning.academy","digitaleducation.digital"}}
+```powershell
+$safeDomains = @("appcentral.info","appstudio.shop","cloudconnect.cfd","dealsnews.club","digitaleducation.digital","festivalnews.online","infoportal.live","linkdata.live","marketonline.one","peoplex.io","phishing.com.br","phishx.com","phishx.com.br","phishx.io","privacynow.click","securedevice.site","securityapp.cloud","smartdevice.live","varejoonline.club","webportal.one")
+$safeDomainsQty = $safeDomains | Measure-Object | Select-Object -ExpandProperty Count
+$safeDomainsQty
+
+$errorLogFile = ".\JunkEmailConfigErrors.txt"
+Clear-Content -Path $errorLogFile -ErrorAction SilentlyContinue
+$index = 0
+$All | ForEach-Object {
+  $index++
+  $indexPadded = $index.ToString().PadLeft($AllQtyDigits, '0')
+  $mailbox = $_
+  $mailboxName = $mailbox.Name
+  $mailboxAlias = $mailbox.Alias
+  $userDomains = $mailbox.EmailAddresses | ForEach-Object {
+    $emailAddress = $_.ToString().Split(':')[-1]
+    $emailAddress.Split('@')[-1]
+  } | Where-Object { $_ -notlike "SPO_*" } | Sort-Object -Unique
+  $filteredSafeDomains = $safeDomains | Where-Object { $userDomains -notcontains $_ }
+  $filteredSafeDomainsQty = $filteredSafeDomains | Measure-Object | Select-Object -ExpandProperty Count
+  try {
+    Set-MailboxJunkEmailConfiguration $mailboxName -TrustedSendersAndDomains @{Add=$filteredSafeDomains} -ErrorAction Stop
+    Write-Host "${indexPadded} / ${AllQty}: Successfully updated with ${filteredSafeDomainsQty} domains in junk email configuration for ${mailboxAlias}."
+  }
+  catch {
+    $errorMessage = "${indexPadded} / ${AllQty}: Error processing $mailboxAlias (Domain: $userDomains): $($_.Exception.Message)"
+    Write-Host "$errorMessage" -ForegroundColor Red
+    $errorMessage | Out-File -FilePath $errorLogFile -Append
+  }
+}
+$errorsQty = Get-Content $errorLogFile | Measure-Object | Select-Object -ExpandProperty Count
+Write-Host "Script finished (${AllQty}). Check '$errorLogFile' for any errors (${errorsQty})."
 ```
 
-5. **Validar** los dominios de un usuario.
+5. **Valide** los dominios de un usuario.
 
    Utilice un usuario que haya recibido la nueva configuración.
 
-```
-Get-MailboxJunkEmailConfiguration -Identity "<MAILBOXIDENTITY>" | Format-List trusted*
+```powershell
+$userTest = "USER-TEST@DOMAIN"
+$userDomain = ($userTest.Split('@'))[1]
+Set-MailboxJunkEmailConfiguration -Identity $userTest -TrustedSendersAndDomains @{Add=$userDomain}
+(Get-MailboxJunkEmailConfiguration -Identity $userTest).TrustedSendersAndDomains | ConvertTo-Json
 ```
 
-Opcionalmente, confirme en Outlook del usuario.
+Opcionalmente, confirme en el Outlook del usuario.
 
-Acceder **Inicio** -> **Basura Electrónica** -> **Opciones de Basura Electrónica** -> **Remitentes Confiabless**.
+Acceda en el Nuevo Outlook a **Configuración** -> **Correo** -> **Correo no deseado** -> **Remitentes** -> **Dominios y remitentes**.
+
+Acceda en el Outlook Clásico a **Inicio** -> **Eliminar** -> **Correo no deseado** -> **Opciones de correo electrónico no deseado** -> **Remitentes seguros**.
 
 ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_safe_senders_list_03.jpg)

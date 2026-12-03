@@ -1,36 +1,36 @@
 ---
 layout: TableLayout-2-25_75
-title: Tipos de indicadores
+title: Indicator types
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Tipos de indicadores
+# Indicator types
 
-::: tip Múltiplos tipos e layout
-Você pode customizar os tipos, cores e etiquetas de dados dos resultados.<br>
-Além disso, você pode exportar o indicador para trabalhar na sua ferramenta interna.<br>
-Se precisar de tipo de indicador diferente, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Multiple types and layouts
+You can customize the types, colors, and data labels of the results.<br>
+In addition, you can export the indicator to work with it in your internal tool.<br>
+If you need a different indicator type, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Opções para visualizar os seus indicadores.
+Options for viewing your indicators.
 
-| Indicador          | Descrição                                     |
-| :----------------- | :-------------------------------------------- |
-| Coluna - Normal    | Resultados em múltiplas colunas.              |
-| Coluna - Empilhada | Resultados em colunas empilhadas.             |
-| Coluna - 100%      | Resultados percentuais em colunas empilhadas. |
-| Barra - Normal     | Resultados em múltiplas barras.               |
-| Barra - Empilhada  | Resultados em barras empilhadas.              |
-| Barra - 100%       | Resultados percentuais em barras empilhadas.  |
-| Área - Normal      | Resultados em múltiplas áreas.                |
-| Área - Empilhada   | Resultados em áreas empilhadas.               |
-| Área - 100%        | Resultados percentuais em áreas empilhadas    |
-| Funil              | Resultados em funil.                          |
-| Pirâmide           | Resultados em pirâmide.                       |
-| Linhas             | Resultados em múltiplas linhas.               |
+| Indicator        | Description                            |
+| :--------------- | :------------------------------------- |
+| Column - Normal  | Results in multiple columns.           |
+| Column - Stacked | Results in stacked columns.            |
+| Column - 100%    | Percentage results in stacked columns. |
+| Bar - Normal     | Results in multiple bars.              |
+| Bar - Stacked    | Results in stacked bars.               |
+| Bar - 100%       | Percentage results in stacked bars.    |
+| Area - Normal    | Results in multiple areas.             |
+| Area - Stacked   | Results in stacked areas.              |
+| Area - 100%      | Percentage results in stacked areas.   |
+| Funnel           | Results in a funnel.                   |
+| Pyramid          | Results in a pyramid.                  |
+| Lines            | Results in multiple lines.             |

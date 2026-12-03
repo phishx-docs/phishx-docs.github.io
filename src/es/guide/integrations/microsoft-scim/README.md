@@ -1,22 +1,22 @@
 ---
 layout: TableLayout-2-25_75
-title: Microsoft Sync
+title: Microsoft Entra ID (SCIM)
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Azure
   - Entra ID
   - SCIM
 ---
 
-# Provisionamento de Usuários via Microsoft Entra ID (SCIM)
+# Aprovisionamiento de Usuarios mediante Microsoft Entra ID (SCIM)
 
-## Configurações
+## Configuración
 
-1. **Converse com seu time interno** e **escolha a melhor maneira** de configurar seu **Provisionamento de Usuários via Microsoft Entra ID (SCIM)**.
+1. **Converse con su equipo interno** y **elija la mejor manera** de configurar su **Aprovisionamiento de Usuarios mediante Microsoft Entra ID (SCIM)**.
 
-| Método          | Descrição                             |
-| :-------------- | :------------------------------------ |
-| [Azure](azure/) | Configure através do portal da Azure. |
+| Método          | Descripción                              |
+| :-------------- | :--------------------------------------- |
+| [Azure](azure/) | Configurar a través del portal de Azure. |
 
 <br>

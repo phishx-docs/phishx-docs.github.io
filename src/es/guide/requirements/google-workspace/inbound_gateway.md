@@ -9,24 +9,24 @@ tags:
 
 # Gateways de Entrada
 
-## Resumo
+## Resumen
 
-1. Adicionar nossa lista atual de IPs na sua **Lista de Gateways de Entrada**: [IPs](../ips.html#separado-por-virgulas)
+1. Agregue nuestra lista actual de IPs a su **Lista de Gateways de Entrada**: [IPs](../ips.html#separado-por-comas)
 
-## Configurações
+## Configuración
 
-1. Ir para **Spam, phishing e malware**.
+1. Vaya a **Spam, phishing y malware**.
 
-   [Spam, phishing e malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
+   [Spam, phishing y malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_008.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_008.png)
 
-2. Editar **Lista de Gateways de Entrada**.
+2. Edite **Lista de Gateways de Entrada**.
 
-   [Referência](https://support.google.com/a/answer/60730)
+   [Referencia](https://support.google.com/a/answer/60730)
 
-3. Adicionar nossa lista atual de IPs: [IPs](../ips.html#separado-por-linhas)
+3. Agregue nuestra lista actual de IPs: [IPs](../ips.html#separado-por-lineas)
 
    ![Lista de Gateways de Entrada](https://cdn.phishx.io/phishx-docs/images/google_workplace_007.png)
 
-4. Clicar **Salvar**.
+4. Haga clic en **Guardar**.

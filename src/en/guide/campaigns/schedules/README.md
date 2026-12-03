@@ -12,28 +12,28 @@ tags:
 You can resend or change any schedule if necessary.
 :::
 
-Manage submitted schedules.
+Manage sent schedules.
 
 | Action                | Description                  |
 | :-------------------- | :--------------------------- |
-| View                  | View the schedule's message. |
+| View                  | View the scheduled message.  |
 | [Edit](edit_schedule) | Edit the schedule.           |
 | Disable               | Disable the schedule.        |
-| Delete                | Remove the schedule.         |
-| Delete all            | Remove all unsent schedules. |
+| Remove                | Remove the schedule.         |
+| Remove all            | Remove all unsent schedules. |
 
 <br>
 
 ![Schedules](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_schedules_02.webp)
 
-## View the Schedule's Message
+## View Scheduled Message
 
-1. Access the menu **Campaigns** -> **Schedules**.
+1. Access the **Campaigns** -> **Schedules** menu.
 
 2. In the **Schedule** menu.
 
    Click **View**.
 
-   Optionally click to expand in full screen.
+   Optionally, click to expand to full screen.
 
    ![View](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_schedules_03.webp)

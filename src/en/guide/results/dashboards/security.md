@@ -1,25 +1,25 @@
 ---
 layout: TableLayout-2-25_75
-title: Segurança
+title: Security
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Segurança
+# Security
 
-Painel com os riscos tecnológicos nos dispositivos.
+Dashboard with technological risks on devices.
 
-| Indicador | Descrição |
-| :-------- | :-------- |
-|           |           |
-|           |           |
-|           |           |
-|           |           |
+| Indicator | Description |
+| :-------- | :---------- |
+|           |             |
+|           |             |
+|           |             |
+|           |             |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_security_01.webp)
 

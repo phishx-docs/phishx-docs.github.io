@@ -1,50 +1,50 @@
 ---
-title: Documents and policies
+title: Documents and Policies
 tags:
   - Templates
   - Editor
   - Wizards
 ---
 
-# Documents and policies
+# Documents and Policies
 
 ::: tip Online acceptance of documents and policies
-You can publish and collect the online acceptance of your company's documents and policies in PDF.
+You can publish and collect online acceptance of your company's PDF documents and policies.
 :::
 
 Templates for PDF documents or policies.
 
-1. Access the menu **Templates** -> **Company**.
+1. Access the **Templates** -> **Company** menu.
 
-   Click **Actions** -> **Wizards**.
+   Click **Actions** -> **Wizard**.
 
-2. In **New Wizard**.
+2. Under **New Wizard**.
 
-   In **Type** select **Document** or **Policy**.
+   Under **Type**, select **Document** or **Policy**.
 
-   In **URL** insert the file address (**HTTPS**).
+   Under **URL**, enter the file address (**HTTPS**).
 
-   ![Wizard](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_docs_01.webp)
+   ![Wizards](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_docs_01.webp)
 
-   Optionally in **Verify** test your template.
+   Optionally, under **Verify**, test your template.
 
    ![Verify](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_docs_02.webp)
 
    ![Verify](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_docs_03.webp)
 
-3. Optionally in **Settings**.
+3. Optionally, under **Settings**.
 
-   In **Language** select the template language.
+   Under **Language**, select the template language.
 
-   In **Mininum Duration** select the minimum duration for the template to be accepted.
+   Under **Minimum Duration**, select the minimum duration for accepting the template.
 
-   In **Title** insert the title of the template.
+   Under **Title**, enter the template title.
 
-   In **Introduction** insert the template introduction.
+   Under **Introduction**, enter the template introduction.
 
-   In **Conclusion** insert the template conclusion.
+   Under **Conclusion**, enter the template conclusion.
 
-   In **Accept** insert the template accept.
+   Under **Accept**, enter the template acceptance action.
 
    ![Settings](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_docs_04.webp)
 

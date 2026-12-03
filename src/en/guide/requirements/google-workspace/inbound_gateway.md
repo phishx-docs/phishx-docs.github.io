@@ -1,32 +1,32 @@
 ---
-title: Gateways de Entrada
+title: Inbound Gateways
 tags:
-  - Requisitos
+  - Requirements
   - Google
   - Workspace
   - Gmail
 ---
 
-# Gateways de Entrada
+# Inbound Gateways
 
-## Resumo
+## Summary
 
-1. Adicionar nossa lista atual de IPs na sua **Lista de Gateways de Entrada**: [IPs](../ips.html#separado-por-virgulas)
+1. Add our current list of IPs to your **Inbound Gateways List**: [IPs](../ips.html#separated-by-commas)
 
-## Configurações
+## Settings
 
-1. Ir para **Spam, phishing e malware**.
+1. Go to **Spam, phishing and malware**.
 
-   [Spam, phishing e malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
+   [Spam, phishing and malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_008.png)
+   ![Spam, phishing and malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_008.png)
 
-2. Editar **Lista de Gateways de Entrada**.
+2. Edit **Inbound Gateways List**.
 
-   [Referência](https://support.google.com/a/answer/60730)
+   [Reference](https://support.google.com/a/answer/60730)
 
-3. Adicionar nossa lista atual de IPs: [IPs](../ips.html#separado-por-linhas)
+3. Add our current list of IPs: [IPs](../ips.html#separated-by-lines)
 
-   ![Lista de Gateways de Entrada](https://cdn.phishx.io/phishx-docs/images/google_workplace_007.png)
+   ![Inbound Gateways List](https://cdn.phishx.io/phishx-docs/images/google_workplace_007.png)
 
-4. Clicar **Salvar**.
+4. Click **Save**.

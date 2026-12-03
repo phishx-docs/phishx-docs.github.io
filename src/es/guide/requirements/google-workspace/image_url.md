@@ -1,5 +1,5 @@
 ---
-title: Proxy de Imagem
+title: Proxy de Imagen
 tags:
   - Requisitos
   - Google
@@ -7,26 +7,26 @@ tags:
   - Gmail
 ---
 
-# Lista de permissões de proxy do URL da imagem
+# Lista de permitidos de proxy de URL de imagen
 
-## Resumo
+## Resumen
 
-1. Adicionar nossa lista atual de domínios na sua **Lista de permissões de proxy do URL da imagem**: [Domínios](../domains.html#separado-por-linhas)
+1. Agregue nuestra lista actual de dominios a su **Lista de permitidos de proxy de URL de imagen**: [Dominios](../domains.html#separado-por-lineas)
 
-## Configurações
+## Configuración
 
-1. Acessar **Acesso do usuário final**.
+1. Acceda a **Acceso de usuario final**.
 
-   [Acesso do usuário final](https://admin.google.com/u/0/ac/apps/gmail/enduseraccess)
+   [Acceso de usuario final](https://admin.google.com/u/0/ac/apps/gmail/enduseraccess)
 
-   ![Acesso do usuário final](https://cdn.phishx.io/phishx-docs/images/google_workplace_003.png)
+   ![Acceso de usuario final](https://cdn.phishx.io/phishx-docs/images/google_workplace_003.png)
 
-2. Editar **Lista de permissões de proxy do URL da imagem** -> **Digite os padrões do URL da imagem. Os URLs correspondentes ignoram o proxy de imagem.**.
+2. Edite **Lista de permitidos de proxy de URL de imagen** -> **Ingrese los patrones de URL de la imagen. Las URL correspondientes omiten el proxy de imagen.**.
 
-   [Referência](https://support.google.com/a/answer/3299041)
+   [Referencia](https://support.google.com/a/answer/3299041)
 
-3. Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-linhas)
+3. Agregue nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-lineas)
 
-   ![Lista de permissões de proxy do URL da imagem](https://cdn.phishx.io/phishx-docs/images/google_workplace_004.png)
+   ![Lista de permitidos de proxy de URL de imagen](https://cdn.phishx.io/phishx-docs/images/google_workplace_004.png)
 
-4. Clicar **Salvar**.
+4. Haga clic en **Guardar**.

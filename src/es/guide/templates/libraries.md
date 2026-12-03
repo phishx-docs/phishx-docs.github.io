@@ -2,24 +2,24 @@
 layout: TableLayout-2-25_75
 title: Bibliotecas
 tags:
-  - Modelos
+  - Plantillas
   - Editor
 ---
 
 # Bibliotecas
 
-::: tip Comparte tus modelos
-Algunas modelos que creaste en el entorno de tu empresa pueden ayudar a otras empresas.<br>
-Comparte tus modelos publicándolos en la biblioteca global.
+::: tip Comparta sus plantillas
+Algunas plantillas que ha creado en el entorno de su empresa pueden ayudar a otras empresas.<br>
+Comparta sus plantillas publicándolas en la biblioteca global.
 :::
 
-Tipos de bibliotecas de modelos.
+Tipos de bibliotecas de plantillas.
 
-| Biblioteca | Descripción                                 |
-| :--------- | :------------------------------------------ |
-| Global     | Modelos globales que todos pueden utilizar. |
-| Grupo      | Modelos compartidas en tu grupo negocios.   |
-| Empresa    | Modelos exclusivos de tu empresa.           |
+| Biblioteca | Descripción                                     |
+| :--------- | :---------------------------------------------- |
+| Global     | Plantillas globales que todos pueden utilizar.  |
+| Grupo      | Plantillas compartidas en su grupo empresarial. |
+| Empresa    | Plantillas exclusivas de su empresa.            |
 
 <br>
 

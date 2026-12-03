@@ -1,26 +1,26 @@
 ---
-title: Google Gmail - Configurações PhishX
+title: Google Gmail - PhishX Settings
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Gmail
   - Workspace
 ---
 
-# Google Gmail - Configurações PhishX
+# Google Gmail - PhishX Settings
 
-## Configurações
+## Settings
 
-1. Acessar a **Plataforma PhishX**.
+1. Access the **PhishX Platform**.
 
-   Ir em **Configurações** e **Perfil da Empresa**.
+   Go to **Settings** and **Company Profile**.
 
-   Acessar no menu lateral **Configurações**, expandir **Domínios da Empresa** e adicionar os domínios válidos.
+   In the side menu, access **Settings**, expand **Company Domains**, and add the valid domains.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_002.png)
 
-   Acessar no menu lateral **Configurações**, expandir **Suporte** e adicionar os e-mail que receberá os relatórios enviados pelas pessoas.
+   In the side menu, access **Settings**, expand **Support**, and add the email addresses that will receive the reports sent by users.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_001.png)
 
-   Clicar em **Atualizar**.
+   Click **Update**.

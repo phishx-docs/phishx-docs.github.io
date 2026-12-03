@@ -2,712 +2,712 @@
 title: Cuestionarios
 tags:
   - Contenido
-  - Vídeo
+  - Video
   - PDF
   - Quiz
 ---
 
 # Cuestionarios
 
-## Política de Uso Aceitável
+## Política de Uso Aceptable
 
 <br>
 
-1. **Você está participando de uma reunião entre a equipe de marketing e o time de vendas. Entre as pautas estava a discussão de formas para qualificar melhor os vendedores, utilizando livros e cursos para que os colaboradores adquiram novas habilidades. Um dos participantes sugere a criação de uma biblioteca online com arquivos de livros sugeridos. Como você poderia agir nessa situação?**.
-   - Você considera que essa é uma boa ideia e incentiva a criação da biblioteca.
+1. **Usted está participando en una reunión entre el equipo de marketing y el equipo de ventas. Entre los temas del orden del día se encontraba el debate sobre formas de capacitar mejor a los vendedores, utilizando libros y cursos para que los colaboradores adquieran nuevas habilidades. Uno de los participantes sugiere crear una biblioteca en línea con archivos de libros recomendados. ¿Cómo podría actuar usted en esta situación?**
+   - Considera que es una buena idea y fomenta la creación de la biblioteca.
 
-   - Você informa que essa talvez não seja a melhor opção, uma vez que o compartilhamento de obras protegidas por direitos autorais é considerado ilegal.
+   - Informa que esta tal vez no sea la mejor opción, ya que compartir obras protegidas por derechos de autor se considera ilegal.
 
-2. **Uma pessoa do seu time pede que você compartilhe alguns documentos que pertencem a um projeto em que estão trabalhando. Você está viajando e vai precisar se conectar em uma rede privada do hotel onde está hospedado para enviar o arquivo.**
-   - Antes de realizar o envio, você se certifica de que a rede é segura. Caso ela não possua alguns protocolos de segurança, você dá preferência para a utilização de uma rede de dados móveis ou uma VPN.
+2. **Una persona de su equipo le pide que comparta algunos documentos que pertenecen a un proyecto en el que están trabajando. Usted está viajando y necesitará conectarse a una red privada del hotel donde se hospeda para enviar el archivo.**
+   - Antes de realizar el envío, se asegura de que la red sea segura. En caso de que no cuente con ciertos protocolos de seguridad, da preferencia al uso de una red de datos móviles o una VPN.
 
-   - Você pede a senha para a recepcionista e envia os documentos.
+   - Le pide la contraseña a la recepcionista y envía los documentos.
 
-3. **Recentemente, a organização contratou uma ferramenta para que você possa gerenciar informações importantes para a sua rotina de trabalho. Em seu primeiro acesso, você deve definir uma senha**.
-   - Você utiliza a mesma senha do seu e-mail, para ficar mais fácil de lembrar.
+3. **Recientemente, la organización contrató una herramienta para que usted pueda gestionar información importante para su rutina de trabajo. En su primer acceso, debe definir una contraseña.**
+   - Utiliza la misma contraseña de su correo electrónico para que sea más fácil de recordar.
 
-   - Você cria uma nova senha, utilizando mais de 8 caracteres que misturam letras minúsculas e maiúsculas, números e símbolos.
+   - Crea una nueva contraseña utilizando más de 8 caracteres que combinen letras minúsculas y mayúsculas, números y símbolos.
 
-## Criptografia de Dados
+## Cifrado de Datos
 
 <br>
 
-1. **Criptografar dados é um processo que embaralha e transforma informações de uma forma que sejam compreensíveis apenas para pessoas que possuem a chave para desembaralhar os dados. Por que isso é importante?**
-   - Esse é um processo fundamental para garantir que nossos dados sejam armazenados e transferidos com mais segurança, principalmente em redes sociais e aplicativos de mensagens.
+1. **Cifrar datos es un proceso que mezcla y transforma la información de manera que sea comprensible únicamente para las personas que poseen la clave para descifrar los datos. ¿Por qué es esto importante?**
+   - Este es un proceso fundamental para garantizar que nuestros datos se almacenen y transfieran con mayor seguridad, especialmente en redes sociales y aplicaciones de mensajería.
 
-   - Esse processo ajuda a armazenar os arquivos sem ocupar muito espaço, compactando os dados.
+   - Este proceso ayuda a almacenar los archivos sin ocupar mucho espacio, comprimiendo los datos.
 
-2. **Existem muitos riscos ao transferir dados armazenados de um dispositivo para outro. Desde os métodos de transferência, até a possibilidade de alguém estar interceptando a conexão, são muitas ameaças que tornam os chamados dados em trânsito vulneráveis. Como essas informações podem estar mais protegidas?**
-   - A criptografia dos dados antes e durante a transferência traz mais segurança, garantindo que as informações estejam protegidas mesmo se forem interceptadas.
+2. **Existen muchos riesgos al transferir datos almacenados de un dispositivo a otro. Desde los métodos de transferencia hasta la posibilidad de que alguien esté interceptando la conexión, son muchas las amenazas que vuelven vulnerables a los llamados datos en tránsito. ¿Cómo puede estar más protegida esta información?**
+   - El cifrado de los datos antes y durante la transferencia aporta mayor seguridad, garantizando que la información esté protegida incluso si es interceptada.
 
-   - Os dados podem ser protegidos através de programas que garantem que eles não possuem vírus.
+   - Los datos pueden protegerse mediante programas que garantizan que no contienen virus.
 
-3. **Você está buscando por um presente para uma pessoa querida em um site de comércio eletrônico. Reparando na barra de endereços do navegador, você notou que existe um cadeado fechado no lado esquerdo. O que isso significa?**
-   - Que o site utiliza o protocolo de segurança HTTPS e a transferência de dados é criptografada.
+3. **Usted está buscando un regalo para un ser querido en un sitio de comercio electrónico. Al observar la barra de direcciones del navegador, nota que hay un candado cerrado en el lado izquierdo. ¿Qué significa esto?**
+   - Que el sitio utiliza el protocolo de seguridad HTTPS y la transferencia de datos está cifrada.
 
-   - Significa que ninguém consegue acessar aquele site.
+   - Significa que nadie puede acceder a ese sitio.
 
 ## Shadow IT
 
 <br>
 
-1. **Conhecido em português como TI invisível, o termo Shadow IT se refere a práticas consideradas desconhecidas e que não foram autorizadas pela equipe de tecnologia da informação. São serviços, softwares e dispositivos utilizados sem que o time que administra os recursos de tecnologia esteja ciente. Quais riscos a utilização de ferramentas e dispositivos não autorizados pode trazer para a organização?**
-   - A utilização de equipamentos e sistemas desconhecidos pode causar a perda de controle das organizações sobre os próprios dados. E também podem criar portas de entrada para criminosos.
+1. **Conocido como TI invisible, el término Shadow IT se refiere a prácticas consideradas desconocidas y que no han sido autorizadas por el equipo de tecnología de la información. Son servicios, software y dispositivos utilizados sin que el equipo que administra los recursos tecnológicos esté al tanto. ¿Qué riesgos puede traer a la organización el uso de herramientas y dispositivos no autorizados?**
+   - El uso de equipos y sistemas desconocidos puede causar la pérdida de control de las organizaciones sobre sus propios datos. Además, también puede crear puertas de entrada para los delincuentes.
 
-   - Utilizar serviços e equipamentos que não foram homologados facilita a adesão de novas ferramentas.
+   - Utilizar servicios y equipos que no han sido homologados facilita la adopción de nuevas herramientas.
 
-2. **Você trabalha com vendas e precisa de uma ferramenta para gerenciar as suas atividades. A sua organização possui uma solução desse tipo homologada, mas você não se adaptou muito bem a ela e está buscando algo novo. Pesquisando na internet, você encontra algumas soluções e realiza o cadastro com seu e-mail corporativo. De que forma a utilização de serviços desconhecidos pode gerar dificuldades para a equipe de segurança da informação?**
-   - Todas as soluções adotadas oficialmente por uma organização são gerenciadas pelo setor de tecnologia da informação. Assim, tentativas de ataque, falhas ou vazamentos podem ser detectadas com mais velocidade, tomando ações imediatas.
+2. **Usted trabaja en ventas y necesita una herramienta para gestionar sus actividades. Su organización cuenta con una solución de este tipo homologada, pero usted no se adaptó muy bien a ella y está buscando algo nuevo. Buscando en internet, encuentra algunas soluciones y realiza el registro con su correo corporativo. ¿De qué manera el uso de servicios desconocidos puede generar dificultades para el equipo de seguridad de la información?**
+   - Todas las soluciones adoptadas oficialmente por una organización son gestionadas por el área de tecnología de la información. De este modo, los intentos de ataque, las fallas o las filtraciones pueden detectarse con mayor rapidez y tomar medidas inmediatas.
 
-   - Antes de me cadastrar, devo procurar informações para saber se a ferramenta é confiável e segura.
+   - Antes de registrarme, debo buscar información para saber si la herramienta es confiable y segura.
 
-3. **Constantemente, a equipe de TI envia comunicados para informar sobre a necessidade de atualização de alguns dispositivos e softwares. Por que é importante manter aplicativos e equipamentos atualizados?**
-   - Além de melhorar a performance, atualizações podem corrigir vulnerabilidades de segurança de versões anteriores.
+3. **Constantemente, el equipo de TI envía comunicados para informar sobre la necesidad de actualizar algunos dispositivos y software. ¿Por qué es importante mantener las aplicaciones y los equipos actualizados?**
+   - Además de mejorar el rendimiento, las actualizaciones pueden corregir vulnerabilidades de seguridad de versiones anteriores.
 
-   - Nem sempre as atualizações trazem benefícios, muitas vezes elas ocupam muito espaço no dispositivo.
+   - Las actualizaciones no siempre traen beneficios; muchas veces ocupan demasiado espacio en el dispositivo.
 
 ## BYOD
 
 <br>
 
-1. **Em linhas gerais BYOD é uma sigla que em português significa “traga seu próprio dispositivo”. Dessa forma, consiste na utilização de aparelhos pessoais para realizar atividades corporativas. Quais podem ser os benefícios dessa prática?**
-   - BYOD pode ser uma política que atrapalha a produtividade das pessoas, fazendo com que elas se dispersem do trabalho.
+1. **En términos generales, BYOD es una sigla que significa "traiga su propio dispositivo". De este modo, consiste en el uso de dispositivos personales para realizar actividades corporativas. ¿Cuáles pueden ser los beneficios de esta práctica?**
+   - BYOD puede ser una política que perjudica la productividad de las personas, haciendo que se distraigan del trabajo.
 
-   - A liberdade para utilizar tecnologias mais conhecidas, pode trazer mais conforto e produtividade, além de possibilitar que novas pessoas se adaptem melhor.
+   - La libertad para utilizar tecnologías más conocidas puede aportar mayor comodidad y productividad, además de permitir que las personas nuevas se adapten mejor.
 
-2. **Todos nós sabemos que os criminosos cibernéticos são oportunistas. Eles se aproveitam de pequenas falhas para invadir sistemas e podem causar prejuízos enormes. Como as organizações podem tornar mais segura a utilização de dispositivos pessoais para fins corporativos?**
-   - Definindo políticas claras, diretrizes de uso, limites de acesso e tornando obrigatório a utilização de requisitos de segurança, conscientizando os usuários sobre os riscos cibernéticos.
+2. **Todos sabemos que los ciberdelincuentes son oportunistas. Se aprovechan de pequeñas fallas para invadir sistemas y pueden causar enormes perjuicios. ¿Cómo pueden las organizaciones hacer más seguro el uso de dispositivos personales con fines corporativos?**
+   - Definiendo políticas claras, directrices de uso, límites de acceso y haciendo obligatorio el cumplimiento de requisitos de seguridad, concientizando a los usuarios sobre los riesgos cibernéticos.
 
-   - Através da instalação de sistemas que garantem a segurança digital dos dispositivos.
+   - Mediante la instalación de sistemas que garantizan la seguridad digital de los dispositivos.
 
-3. **Atualmente, sabemos que apenas as senhas não garantem a nossa segurança. Muitos criminosos utilizam estratégias para roubar as credenciais e acessar informações ou operar ataques contra organizações. Dessa forma, quais seriam as outras formas para dificultar o acesso de pessoas mal intencionadas?**
-   - Adotar diferentes formas de autenticação, que incluem múltiplos fatores, como biometria ou tokens, pode garantir ainda mais segurança. Além disso, senhas únicas e complexas são mais fortes e seguras.
+3. **Actualmente, sabemos que las contraseñas por sí solas no garantizan nuestra seguridad. Muchos delincuentes utilizan estrategias para robar credenciales y acceder a información o ejecutar ataques contra organizaciones. Por lo tanto, ¿qué otras formas existen para dificultar el acceso de personas malintencionadas?**
+   - Adoptar diferentes formas de autenticación, que incluyan múltiples factores como biometría o tokens, puede garantizar aún más seguridad. Además, las contraseñas únicas y complejas son más fuertes y seguras.
 
-   - Utilizar senhas únicas e complexas assegura a segurança dos usuários.
+   - Utilizar contraseñas únicas y complejas asegura la seguridad de los usuarios.
 
 ## LGPD
 
 <br>
 
-1. **É muito importante que as organizações lidem da maneira correta com os dados que coletam. Para regulamentar essa prática, vários países estabeleceram leis para fiscalizar a utilização e compartilhamento de dados pessoais. De que forma a Lei Geral de Proteção de Dados atua para coibir que informações pessoais sejam utilizadas de maneira abusiva?**
-   - Essa lei busca penalizar as organizações que utilizam ou compartilham dados pessoais de forma irregular, estabelecendo a necessidade do consentimento do usuário para a utilização de informações para fins específicos.
+1. **Es muy importante que las organizaciones traten de manera correcta los datos que recopilan. Para regular esta práctica, varios países establecieron leyes para supervisar el uso y el intercambio de datos personales. ¿De qué forma actúa la Ley General de Protección de Datos (LGPD) para impedir que la información personal se utilice de manera abusiva?**
+   - Esta ley busca sancionar a las organizaciones que utilizan o comparten datos personales de forma irregular, estableciendo la necesidad del consentimiento del usuario para el uso de la información con fines específicos.
 
-   - A LGPD cria formas para penalizar indivíduos que não leem os termos de uso antes de aceitar.
+   - La LGPD crea formas de sancionar a las personas que no leen los términos de uso antes de aceptarlos.
 
-2. **O crescimento de crimes cibernéticos no mundo todo gerou a necessidade da criação de regulamentações que pudessem limitar os possíveis abusos na internet. Dessa maneira, como a LGPD (Lei Geral de Proteção de Dados) pode servir como uma forma das organizações lidarem com ataques cibernéticos?**
-   - A Lei Geral de Proteção de Dados prevê multas em caso de vazamento de dados. Assim, as organizações precisam estar protegidas para que não sofram penalizações por descumprir a legislação.
+2. **El crecimiento de los delitos cibernéticos en todo el mundo generó la necesidad de crear regulaciones que pudieran limitar los posibles abusos en internet. De esta manera, ¿cómo puede servir la LGPD (Ley General de Protección de Datos) como una forma de que las organizaciones enfrenten los ciberataques?**
+   - La Ley General de Protección de Datos prevé multas en caso de filtración de datos. Por ello, las organizaciones necesitan estar protegidas para no sufrir sanciones por incumplir la legislación.
 
-   - Em caso de ataques, as organizações são as únicas responsáveis pela segurança dos dados, sem que sejam penalizadas em caso de vazamentos.
+   - En caso de ataques, las organizaciones son las únicas responsables de la seguridad de los datos, sin recibir sanciones en caso de filtraciones.
 
-3. **A Lei Geral de Proteção de Dados define princípios para que os dados pessoais sejam totalmente protegidos. Eles têm o objetivo de estabelecer as boas práticas que regem todo o processo de coleta e tratamento de dados. Assim, como as organizações devem atuar para estar alinhadas com a legislação?**
-   - É preciso garantir que o tratamento de dados seja exclusivamente para propósitos legítimos e informados ao titular, adotar medidas preventivas para mitigar danos aos titulares dos dados tratados e aplicar técnicas de segurança para proteger as informações.
+3. **La Ley General de Protección de Datos define principios para que los datos personales estén totalmente protegidos. Tienen como objetivo establecer las buenas prácticas que rigen todo el proceso de recopilación y tratamiento de datos. Por lo tanto, ¿cómo deben actuar las organizaciones para estar alineadas con la legislación?**
+   - Es necesario garantizar que el tratamiento de datos sea exclusivamente para propósitos legítimos e informados al titular, adoptar medidas preventivas para mitigar daños a los titulares de los datos tratados y aplicar técnicas de seguridad para proteger la información.
 
-   - Para atuar em conformidade com a LGPD as organizações precisam somente contratar ferramentas e soluções que garantam a proteção dos dados.
+   - Para actuar en conformidad con la LGPD, las organizaciones solamente necesitan contratar herramientas y soluciones que garanticen la protección de los datos.
 
 ## Código de Ética
 
 <br>
 
-1. **A ética está relacionada à forma como as pessoas agem, definindo quais ações podem ser consideradas corretas ou não. Ela está ligada aos princípios morais, que consistem nos costumes e hábitos que definem uma certa conduta. De que forma esses princípios podem ser aplicados no ambiente profissional?**
-   - No sentido profissional, os princípios éticos são elaborados para nortear a conduta das pessoas, organizações e prestadores de serviços, assim todos devem seguir esses princípios para construir um ambiente saudável.
+1. **La ética está relacionada con la forma en que actúan las personas, definiendo qué acciones pueden considerarse correctas o no. Está ligada a los principios morales, que consisten en las costumbres y hábitos que definen una determinada conducta. ¿De qué manera pueden aplicarse estos principios en el entorno profesional?**
+   - En el ámbito profesional, los principios éticos se elaboran para orientar la conducta de las personas, las organizaciones y los proveedores de servicios; así, todos deben seguir estos principios para construir un entorno saludable.
 
-   - Os princípios éticos buscam reger a forma que as pessoas se comportam dentro do ambiente de trabalho, construindo um ambiente controlado e sem espaços para a criatividade.
+   - Los principios éticos buscan regir la forma en que las personas se comportan dentro del entorno de trabajo, construyendo un ambiente controlado y sin espacio para la creatividad.
 
-2. **Agir com prudência e responsabilidade para não colocar interesses pessoais à frente dos interesses da organização é um dos princípios éticos essenciais. Após uma discussão com um colega de equipe, um companheiro de trabalho escreveu uma postagem em uma rede social criticando essa pessoa. O que você recomendaria para o seu colega?**
-   - Que não fizesse a publicação, pois temas corporativos devem ser tratados dentro da organização. Assim, esse tipo de exposição romperia o código de ética e conduta.
+2. **Actuar con prudencia y responsabilidad para no anteponer intereses personales a los intereses de la organización es uno de los principios éticos esenciales. Tras una discusión con un compañero de equipo, un colega de trabajo escribió una publicación en una red social criticando a esa persona. ¿Qué le recomendaría a su colega?**
+   - Que no hiciera la publicación, ya que los temas corporativos deben tratarse dentro de la organización. De este modo, ese tipo de exposición rompería el código de ética y conducta.
 
-   - Que fizesse a publicação antes de tratar o tema racionalmente.
+   - Que hiciera la publicación antes de abordar el tema de manera racional.
 
-3. **É muito importante estarmos atentos às maneiras que agimos dentro e, até mesmo, fora do local de trabalho, para que tenhamos um bom ambiente profissional. Durante uma reunião de equipe, você percebeu que um dos líderes estava recebendo presentes de um dos fornecedores. Por que isso é uma atitude que pode não corresponder com um comportamento ético?**
-   - É dever de todos prezar pela manutenção de um espaço profissional democrático e sem corrupção. Líderes não devem utilizar sua influência para obter favorecimentos e priorizar terceiros.
+3. **Es muy importante estar atentos a la manera en que actuamos dentro e incluso fuera del lugar de trabajo para tener un buen entorno profesional. Durante una reunión de equipo, usted notó que uno de los líderes estaba recibiendo regalos de uno de los proveedores. ¿Por qué esta actitud puede no corresponder a un comportamiento ético?**
+   - Es deber de todos velar por el mantenimiento de un espacio profesional democrático y libre de corrupción. Los líderes no deben utilizar su influencia para obtener favores y priorizar a terceros.
 
-   - Não há problemas em receber presentes de fornecedores, desde que não sejam realizadas práticas de corrupção.
+   - No hay problema en recibir regalos de proveedores siempre que no se realicen prácticas de corrupción.
 
 ## Ransomware
 
 <br>
 
-1. **Ransomware é uma forma de software malicioso projetado para criptografar arquivos em um dispositivo. Ao se instalar no equipamento, esse tipo de sistema torna inutilizáveis quaisquer dados ou ferramentas que dependem deles. Como as organizações são afetadas por ataques de Ransomware?**
-   - Muitas vezes os criminosos exigem resgates para restaurar o acesso às informações. Ainda assim, existem chances desses dados serem vazados publicamente ou até mesmo formas de extorsão que envolvem a paralisação de operações.
+1. **El ransomware es una forma de software malicioso diseñado para cifrar archivos en un dispositivo. Al instalarse en el equipo, este tipo de sistema vuelve inutilizables cualesquiera datos o herramientas que dependan de ellos. ¿Cómo se ven afectadas las organizaciones por ataques de ransomware?**
+   - Muchas veces los delincuentes exigen rescates para restaurar el acceso a la información. Aun así, existe la posibilidad de que esos datos se filtren públicamente o incluso se produzcan formas de extorsión que implican la paralización de operaciones.
 
-   - Ataques de ransomware não são muito comuns. Os criminosos focam apenas em grandes corporações e sistemas governamentais.
+   - Los ataques de ransomware no son muy comunes. Los delincuentes se enfocan únicamente en grandes corporaciones y sistemas gubernamentales.
 
-2. **Você costuma comprar a maioria das suas roupas em lojas online. Dessa forma, frequentemente você recebe e-mails e mensagens com as ofertas da semana. Ao receber uma dessas mensagens no seu e-mail corporativo, você não percebeu que se tratava de uma mensagem falsa. Quais as consequências de clicar nesse tipo de oferta?**
-   - Criminosos utilizam técnicas de engenharia social, como o phishing, para enganar os usuários e roubar informações ou se infiltrar em sistemas. Assim, clicar nesse tipo de mensagem pode abrir as portas da sua organização para hackers.
+2. **Usted suele comprar la mayoría de su ropa en tiendas en línea. Por ello, recibe con frecuencia correos electrónicos y mensajes con las ofertas de la semana. Al recibir uno de esos mensajes en su correo corporativo, no notó que se trataba de un mensaje falso. ¿Cuáles son las consecuencias de hacer clic en este tipo de oferta?**
+   - Los delincuentes utilizan técnicas de ingeniería social, como el phishing, para engañar a los usuarios y robar información o infiltrarse en los sistemas. Por lo tanto, hacer clic en este tipo de mensaje puede abrir las puertas de su organización a los atacantes.
 
-   - Um dispositivo com antivírus instalado e atualizado é capaz de garantir a segurança, mesmo clicando em mensagens falsas, esses sistemas impedem invasões e roubo de informações.
+   - Un dispositivo con antivirus instalado y actualizado es capaz de garantizar la seguridad; incluso haciendo clic en mensajes falsos, estos sistemas impiden intrusiones y robo de información.
 
-3. **Quando se infiltram nos sistemas das organizações, criminosos preparam e coletam dados essenciais, pedindo resgates para reverter o estrago feito. Como as organizações podem reduzir o estrago feito pelos atacantes?**
-   - É importante identificar qual ameaça e definir as medidas que serão tomadas. Além disso, estabelecer estratégias para recuperar as informações importantes é essencial para não ficar dependente dos criminosos.
+3. **Cuando se infiltran en los sistemas de las organizaciones, los delincuentes preparan y recopilan datos esenciales y piden rescates para revertir el daño causado. ¿Cómo pueden reducir las organizaciones el daño causado por los atacantes?**
+   - Es importante identificar cuál es la amenaza y definir las medidas que se tomarán. Además, establecer estrategias para recuperar la información importante es esencial para no depender de los delincuentes.
 
-   - Depois que eles estão dentro do sistema, é muito difícil lidar com as consequências.
+   - Una vez que están dentro del sistema, es muy difícil lidiar con las consecuencias.
 
-## Política de Privacidade
-
-<br>
-
-1. **Dentro de uma organização, é muito importante que todos sigam práticas consideradas seguras. Isso possibilita reduzir os riscos com a segurança digital e proteger os dados armazenados e transferidos. Como a política de privacidade de dados é importante para mitigar esses riscos?**
-   - A política de privacidade de dados busca estabelecer parâmetros de coleta e tratamento dos dados pessoais. Dessa forma, seguir os seus princípios é essencial para que todos os ambientes de interação estejam seguros.
-
-   - Uma política de privacidade de dados permite que as pessoas atuem de forma mais livre, aumentando a produtividade.
-
-2. **Muitas organizações coletam diferentes tipos de dados. Essas informações são coletadas seguindo obrigações legais, contratuais ou de legítimo interesse. Muitas vezes é necessário o consentimento dos usuários para que os dados sejam coletados. Por que as organizações coletam e tratam essas informações?**
-   - As principais razões para a coleta e tratamento de informações seriam para viabilizar relações comerciais, realizar promoções e ações de marketing e interagir em redes sociais e sites de terceiros. Além de atender às demandas dos usuários e outras finalidades legais.
-
-   - Essas informações são coletadas exclusivamente para venda de produtos e ações de marketing.
-
-3. **Frequentemente, acessamos páginas e sites desconhecidos e preenchemos cadastros para receber conteúdos que consideramos relevantes. De que forma nossos dados podem estar sendo coletados?**
-   - As informações podem ser coletadas ativamente, através do cadastro de usuários em formulários, ou automaticamente, quando são acessados sites e serviços que coletam o endereço de IP, informações técnicas sobre o dispositivos e registros de como essas páginas foram utilizadas.
-
-   - Navegando em abas anônimas, conseguimos garantir que nossas informações não estão sendo coletadas.
-
-## Desenvolvimento Seguro
+## Política de Privacidad
 
 <br>
 
-1. **Durante o desenvolvimento de um sistema são realizados muitos processos até que uma primeira versão esteja pronta para teste. Ao testar um software que acabou de ser entregue pela equipe de desenvolvedores, o time de segurança notou que existiam algumas falhas que deixavam o sistema vulnerável a ameaças. Quais são os riscos que sistemas pouco seguros podem trazer para as organizações?**
-   - Um sistema inseguro pode abrir as portas para criminosos, que podem operar ataques para roubar e sequestrar informações, comprometendo as operações.
+1. **Dentro de una organización, es muy importante que todos sigan prácticas consideradas seguras. Esto permite reducir los riesgos de seguridad digital y proteger los datos almacenados y transferidos. ¿Por qué es importante la política de privacidad de datos para mitigar estos riesgos?**
+   - La política de privacidad de datos busca establecer parámetros de recopilación y tratamiento de los datos personales. De este modo, seguir sus principios es esencial para que todos los entornos de interacción sean seguros.
 
-   - Falhas de segurança são normais e podem ser corrigidas com o tempo.
+   - Una política de privacidad de datos permite que las personas actúen de forma más libre, aumentando la productividad.
 
-2. **Enquanto você participava de uma reunião com as equipes de desenvolvimento e de segurança da informação, constantemente era citado o termo SDLC. Para se inteirar sobre o tema, você pesquisou sobre a sigla e descobriu que se refere ao ciclo de desenvolvimento seguro. Como esse processo pode ser importante dentro da sua organização?**
-   - O ciclo de desenvolvimento seguro transforma a preocupação com segurança em algo contínuo, detectando falhas de segurança precocemente e reduzindo os riscos globais dos negócios.
+2. **Muchas organizaciones recopilan diferentes tipos de datos. Esta información se recopila siguiendo obligaciones legales, contractuales o de interés legítimo. Muchas veces es necesario el consentimiento de los usuarios para que se recopilen los datos. ¿Por qué las organizaciones recopilan y tratan esta información?**
+   - Las principales razones para recopilar y tratar información serían viabilizar relaciones comerciales, realizar promociones y acciones de marketing e interactuar en redes sociales y sitios de terceros, además de atender las solicitudes de los usuarios y otras finalidades legales.
 
-   - O ciclo de desenvolvimento seguro torna o desenvolvimento de sistemas algo mais burocrático, fazendo com que leve mais tempo para que o projeto seja entregue.
+   - Esta información se recopila exclusivamente para la venta de productos y acciones de marketing.
 
-3. **De acordo com especialistas, problemas encontrados nas fases iniciais de desenvolvimento custam menos para serem reparados do que aqueles encontrados após a implementação do sistema. De que forma o ciclo de desenvolvimento seguro ajuda na redução dos custos?**
-   - O ciclo de desenvolvimento seguro pode evitar a necessidade de alterações após a entrega do produto, tornando as iniciativas de segurança um padrão para o desenvolvimento e reduzindo os custos com alterações feitas após o sistema estar no ar.
+3. **Con frecuencia, accedemos a páginas y sitios web desconocidos y completamos registros para recibir contenido que consideramos relevante. ¿De qué manera pueden estar recopilándose nuestros datos?**
+   - La información puede recopilarse activamente, mediante el registro de usuarios en formularios, o automáticamente, cuando se accede a sitios y servicios que recopilan la dirección IP, información técnica sobre los dispositivos y registros de cómo se utilizaron esas páginas.
 
-   - O SDLC auxilia na economia de recursos através da instalação de processos que tornam obrigatório a revisão de cada linha do código.
+   - Navegando en pestañas de incógnito, logramos garantizar que nuestra información no esté siendo recopilada.
 
-## Segurança nas redes sociais
+## Desarrollo Seguro
 
 <br>
 
-1. **Você recebeu uma cobrança indevida da sua operadora de telefonia. Após tentar contato em diversos canais de comunicação da empresa, você achou que seria adequado uma reclamação em uma postagem nas redes sociais sobre a dificuldade de contato para resolver a questão. Minutos depois de fazer o comentário, uma conta da operadora enviou uma mensagem lamentando o ocorrido e encaminhando um link para contato direto com os atendentes. O que você deve fazer antes de clicar no link?**
-   - Primeiramente, devo conferir se realmente se trata de um canal oficial da operadora. Muitos criminosos tentam passar por empresas conhecidas na internet para conseguir acesso a informações sensíveis, como senhas.
+1. **Durante el desarrollo de un sistema se realizan muchos procesos hasta que una primera versión está lista para pruebas. Al probar un software que acababa de ser entregado por el equipo de desarrolladores, el equipo de seguridad notó que existían algunas fallas que dejaban al sistema vulnerable ante amenazas. ¿Cuáles son los riesgos que los sistemas poco seguros pueden traer para las organizaciones?**
+   - Un sistema inseguro puede abrir las puertas a delincuentes, quienes pueden ejecutar ataques para robar y secuestrar información, comprometiendo las operaciones.
 
-   - Respondo a mensagem agradecendo pela atenção e então devo clicar no link.
+   - Las fallas de seguridad son normales y pueden corregirse con el tiempo.
 
-2. **Constantemente, você recebe convites de pessoas desconhecidas, interessadas em se conectar por meio de redes sociais. Normalmente, você aceita essas solicitações, mesmo não conhecendo as pessoas. Quais são as melhores práticas que devemos seguir antes de aceitar pessoas desconhecidas em nossas redes sociais?**
-   - É importante observar se aquela conta pertence a uma pessoa de verdade e dar preferência apenas para pessoas conhecidas. Isso traz mais segurança, pois podemos saber com quem compartilhamos nossa vida online.
+2. **Mientras usted participaba en una reunión con los equipos de desarrollo y de seguridad de la información, se mencionaba constantemente el término SDLC. Para informarse sobre el tema, investigó sobre la sigla y descubrió que se refiere al ciclo de desarrollo seguro. ¿Cómo puede ser importante este proceso dentro de su organización?**
+   - El ciclo de desarrollo seguro transforma la preocupación por la seguridad en algo continuo, detectando fallas de seguridad de forma temprana y reduciendo los riesgos globales del negocio.
 
-   - Antes de adicionar alguém, devo somente observar se essa conta tem outros amigos em comum.
+   - El ciclo de desarrollo seguro vuelve el desarrollo de sistemas algo más burocrático, haciendo que tome más tiempo entregar el proyecto.
 
-3. **É muito comum compartilharmos algumas informações, como a localização, em algumas postagens nas redes sociais. Mas como podemos agir com mais segurança nessas redes?**
-   - Evitar compartilhar informação demais, como endereço, data de nascimento e dados bancários, é essencial para navegar com segurança. Além disso, selecionar quem pode ver as publicações também é um passo importante.
+3. **Según expertos, los problemas encontrados en las fases iniciales del desarrollo cuestan menos de reparar que aquellos encontrados después de la implementación del sistema. ¿De qué manera ayuda el ciclo de desarrollo seguro a reducir costos?**
+   - El ciclo de desarrollo seguro puede evitar la necesidad de cambios después de la entrega del producto, convirtiendo las iniciativas de seguridad en un estándar para el desarrollo y reduciendo los costos de cambios realizados después de que el sistema esté en producción.
 
-   - Controlar as pessoas que adicionamos nas redes sociais é suficiente para controlar quem vê as publicações.
+   - El SDLC ayuda a ahorrar recursos mediante la instalación de procesos que hacen obligatoria la revisión de cada línea de código.
+
+## Seguridad en las Redes Sociales
+
+<br>
+
+1. **Usted recibió un cobro indebido de su operadora de telefonía. Después de intentar comunicarse por varios canales de atención de la empresa, consideró adecuado hacer un reclamo en una publicación en redes sociales sobre la dificultad de contacto para resolver el problema. Minutos después de hacer el comentario, una cuenta de la operadora envió un mensaje lamentando lo ocurrido y enviando un enlace para contacto directo con los agentes. ¿Qué debe hacer antes de hacer clic en el enlace?**
+   - En primer lugar, debo verificar si realmente se trata de un canal oficial de la operadora. Muchos delincuentes intentan hacerse pasar por empresas conocidas en internet para obtener acceso a información confidencial, como contraseñas.
+
+   - Respondo el mensaje agradeciendo la atención y luego hago clic en el enlace.
+
+2. **Constantemente, usted recibe invitaciones de personas desconocidas interesadas en conectarse a través de redes sociales. Normalmente, acepta estas solicitudes incluso sin conocer a las personas. ¿Cuáles son las mejores prácticas que debemos seguir antes de aceptar a personas desconocidas en nuestras redes sociales?**
+   - Es importante observar si esa cuenta pertenece a una persona real y dar preferencia únicamente a personas conocidas. Esto aporta mayor seguridad, ya que podemos saber con quién compartimos nuestra vida en línea.
+
+   - Antes de agregar a alguien, debo observar únicamente si esa cuenta tiene otros amigos en común.
+
+3. **Es muy común compartir cierta información, como la ubicación, en algunas publicaciones en redes sociales. Pero ¿cómo podemos actuar con mayor seguridad en estas redes?**
+   - Evitar compartir demasiada información, como dirección, fecha de nacimiento y datos bancarios, es esencial para navegar con seguridad. Además, seleccionar quién puede ver las publicaciones también es un paso importante.
+
+   - Controlar a las personas que agregamos en las redes sociales es suficiente para controlar quién ve las publicaciones.
 
 ## Redes Wi-Fi Públicas
 
 <br>
 
-1. **Você está acompanhando uma pessoa que vai fazer um exame e precisa resolver uma pendência do trabalho urgentemente. Para acessar seu e-mail, você procura pela rede de wi-fi aberta do hospital, pois está sem um plano de dados no celular. Quais são os riscos dessa ação?**
-   - Nenhum. Redes abertas são seguras e facilitam a vida dos usuários.
+1. **Usted está acompañando a una persona que se va a realizar un examen médico y necesita resolver un pendiente del trabajo con urgencia. Para acceder a su correo electrónico, busca la red Wi-Fi abierta del hospital, ya que no cuenta con un plan de datos en el celular. ¿Cuáles son los riesgos de esta acción?**
+   - Ninguno. Las redes abiertas son seguras y facilitan la vida de los usuarios.
 
-   - Normalmente, redes de internet públicas são pouco protegidas, sendo alvo fácil para criminosos roubarem dados pessoais, como senhas.
+   - Normalmente, las redes de internet públicas están poco protegidas, siendo un blanco fácil para que los delincuentes roben datos personales, como contraseñas.
 
-2. **É comum criminosos utilizarem redes falsas, com o mesmo nome de estabelecimentos, para atrair vítimas para golpes cibernéticos. Você está em seu horário de almoço e procura pela rede de internet do restaurante. O que você deve fazer para saber que está acessando a rede correta?**
-   - Pergunto ao garçom qual o nome e a senha da rede, ou procuro por placas.
+2. **Es común que los delincuentes utilicen redes falsas, con el mismo nombre de establecimientos, para atraer víctimas a estafas cibernéticas. Usted está en su horario de almuerzo y busca la red de internet del restaurante. ¿Qué debe hacer para saber que está accediendo a la red correcta?**
+   - Le pregunto al mesero cuál es el nombre y la contraseña de la red, o busco letreros informativos.
 
-   - Conecto na rede com o nome do restaurante, que não exige senha.
+   - Me conecto a la red con el nombre del restaurante que no exige contraseña.
 
-3. **Você está em uma estação de metrô e entra no aplicativo do banco para pagar uma conta que está vencendo. Como criminosos podem estar colhendo suas informações?**
-   - Mesmo públicas, as redes abertas não oferecem riscos.
+3. **Usted está en una estación de metro y entra a la aplicación del banco para pagar una factura que está por vencer. ¿Cómo podrían estar recopilando su información los delincuentes?**
+   - Aunque sean públicas, las redes abiertas no ofrecen riesgos.
 
-   - A falta de segurança em redes públicas pode permitir que um criminoso se posicione entre o usuário e o ponto de conexão, interceptando informações como senhas.
+   - La falta de seguridad en redes públicas puede permitir que un delincuente se posicione entre el usuario y el punto de conexión, interceptando información como contraseñas.
 
-## Compras Online
-
-<br>
-
-1. **Você gosta de comprar roupas pela internet e está olhando algumas ofertas em um site de vendas com muitos vendedores. Antes de fazer uma compra, você:**
-   - Procura por avaliações e recomendações de outros clientes e consulta os dados do vendedor.
-
-   - Procura pelos menores preços.
-
-2. **Em um site pouco conhecido, aparece uma promoção de um perfume que você gostaria de dar de presente para alguém especial. O que você pode fazer antes de comprar?**
-   - Pesquisar em outras lojas, mais conhecidas, se essa promoção não está fora da realidade e conferir se o site é confiável, buscando avaliações.
-
-   - Adicionar o produto ao carrinho e continuar comprando.
-
-3. **Pesquisando em outras lojas o preço do mesmo perfume, você encontra uma promoção parecida em um lugar aparentemente mais confiável. Quais fatores podem contribuir para saber se o estabelecimento é confiável?**
-   - Sites que oferecem recursos que facilitam a decisão de compra, como descrições dos produtos e prazos de entrega podem ser mais confiáveis.
-
-   - Normalmente, acabo comprando em sites com melhores preços.
-
-## Fake News
+## Compras en Línea
 
 <br>
 
-1. **Você acabou de receber um link de uma notícia que trata sobre a descoberta de uma nova variante do coronavírus. Observando o endereço do site, achou estranho que não era parecido com o nome do portal de notícias em que o link estava vinculado. Quais seria a forma mais segura de agir?**
-   - Clicar no link, já que as informações parecem confiáveis, mesmo que o endereço do site tenha algumas diferenças.
+1. **A usted le gusta comprar ropa por internet y está viendo algunas ofertas en un sitio de ventas con muchos vendedores. Antes de realizar una compra, usted:**
+   - Busca reseñas y recomendaciones de otros clientes y consulta los datos del vendedor.
 
-   - Antes de clicar no link, devo confirmar a informação diretamente no site de origem, pesquisar em um site de buscas, ou perguntar para a pessoa que enviou se o site é confiável.
+   - Busca los precios más bajos.
 
-2. **Ao começar a leitura, desconfiou que aquelas informações poderiam ser falsas, pois se tratava de um site pouco conhecido. Como você poderia checar se a notícia é verdadeira?**
-   - Observando se existem conteúdos relacionados em outros portais confiáveis ou em agências de checagem de fatos.
+2. **En un sitio poco conocido aparece una promoción de un perfume que le gustaría regalar a alguien especial. ¿Qué puede hacer antes de comprar?**
+   - Investigar en otras tiendas, más conocidas, si esa promoción no está fuera de la realidad y comprobar si el sitio es confiable buscando reseñas.
 
-   - Não considero importante checar as informações antes de compartilhar.
+   - Agregar el producto al carrito y seguir comprando.
 
-3. **Depois de verificar as informações daquela notícia em diferentes fontes, você observou que realmente se tratava de uma notícia falsa. O que você deve fazer?**
-   - Informar ao remetente que aquela informação é falsa e orientar para que ele não continue divulgando aquela notícia, informando todos que receberam que se trata de uma fake news.
+3. **Buscando en otras tiendas el precio del mismo perfume, encuentra una promoción parecida en un lugar aparentemente más confiable. ¿Qué factores pueden ayudar a saber si el establecimiento es confiable?**
+   - Los sitios que ofrecen funciones que facilitan la decisión de compra, como descripciones de los productos y plazos de entrega, pueden ser más confiables.
 
-   - Apagar a notícia.
+   - Normalmente, termino comprando en sitios con mejores precios.
 
-## Trabalho Remoto
-
-<br>
-
-1. **Quando estamos trabalhando no escritório, é natural fazer alguns intervalos para interagir com outros colegas e tomar um café. Trabalhando remotamente, as pausas também são importantes pois:**
-   - Elas são necessárias para aumentar a produtividade. Assim, estabelecer rotinas e momentos de pausa são importantes para melhorar as perspectivas sobre o trabalho.
-
-   - Elas atrapalham a continuidade do que está sendo executado.
-
-2. **Você está trabalhando de casa e resolve fazer uma pausa, o que é preciso fazer quando se ausenta da estação remota?**
-   - Nada, deixo a tela desbloqueada mesmo pois serão apenas alguns minutos de ausência.
-
-   - É importante bloquear a tela mesmo trabalhando de casa, isso pode proteger que algumas informações sejam compartilhadas e garante um hábito seguro que protege dados importantes.
-
-3. **Enquanto viajava, você precisaria resolver uma pendência urgente do trabalho. Para isso, seria preciso utilizar uma rede de internet desconhecida para trabalhar remotamente. Qual seria a melhor forma de proteger?**
-   - Devo evitar redes sem fio públicas, ou desconhecidas, dando preferência para a utilização de uma rede de dados móveis ou uma VPN, que garante um acesso remoto seguro.
-
-   - Acessar qualquer rede wi-fi aberta, mesmo sendo desconhecida.
-
-## Privacidade de Dados
+## Noticias Falsas
 
 <br>
 
-1. **Como as leis de proteção de dados podem ajudar as pessoas?**
-   - Elas ajudam a garantir a segurança e proteção de nossos dados pessoais.
+1. **Usted acaba de recibir un enlace de una noticia que trata sobre el descubrimiento de una nueva variante del coronavirus. Al observar la dirección del sitio, le pareció extraño que no se pareciera al nombre del portal de noticias al que estaba vinculado el enlace. ¿Cuál sería la forma más segura de actuar?**
+   - Hacer clic en el enlace, ya que la información parece confiable, aunque la dirección del sitio tenga algunas diferencias.
 
-   - Elas geram ainda mais burocracia e dificultam nossos direitos.
+   - Antes de hacer clic en el enlace, debo confirmar la información directamente en el sitio de origen, buscar en un buscador o preguntarle a la persona que lo envió si el sitio es confiable.
 
-2. **Dados pessoais são aqueles que podem identificar quem você é, como nome, telefone, número de documentos de identificação ou sua localidade. Essa afirmação está:**
-   - Correta
+2. **Al comenzar la lectura, sospechó que esa información podía ser falsa, ya que se trataba de un sitio poco conocido. ¿Cómo podría comprobar si la noticia es verdadera?**
+   - Observando si existen contenidos relacionados en otros portales confiables o en agencias de verificación de datos.
 
-   - Errada
+   - No considero importante verificar la información antes de compartirla.
 
-3. **Você está em uma loja de roupas. No momento de pagar as compras, o atendente solicita algumas informações para finalizar o pedido. O que você costuma fazer?**
-   - Informo todos os meus dados, incluindo número de documentos de identificação e telefone.
+3. **Después de verificar la información de esa noticia en diferentes fuentes, observó que realmente se trataba de una noticia falsa. ¿Qué debe hacer?**
+   - Informar al remitente que esa información es falsa y orientarlo para que no siga difundiendo esa noticia, avisando a todos los que la recibieron que se trata de una noticia falsa.
 
-   - Pergunto qual a necessidade dessas informações e analiso quais dados são pertinentes ao preencher o cadastro.
+   - Borrar la noticia.
 
-## Dispositivos Móveis
+## Trabajo Remoto
 
 <br>
 
-1. **Desativar as atualizações automáticas do seu dispositivo móvel permite que o aparelho tenha mais memória disponível. Essa afirmação é:**
-   - Verdadeira.
+1. **Cuando trabajamos en la oficina, es natural hacer algunas pausas para interactuar con otros colegas y tomar un café. Trabajando de forma remota, las pausas también son importantes porque:**
+   - Son necesarias para aumentar la productividad. Así, establecer rutinas y momentos de pausa es importante para mejorar las perspectivas sobre el trabajo.
 
-   - Falsa. Devo atualizar o sistema operacional do meu celular frequentemente, isso garante mais segurança.
+   - Interrumpen la continuidad de lo que se está ejecutando.
 
-2. **Por que é importante ter cópias de arquivos importantes em locais diferentes, como no celular, no computador e em uma nuvem?**
-   - Caso ocorra algum problema com um dos dispositivos, posso acessar o documento em qualquer lugar.
+2. **Usted está trabajando desde casa y decide hacer una pausa. ¿Qué es necesario hacer cuando se ausenta de la estación remota?**
+   - Nada, dejo la pantalla desbloqueada ya que serán solo unos minutos de ausencia.
 
-   - Apenas uma cópia é suficiente.
+   - Es importante bloquear la pantalla incluso trabajando desde casa; esto puede evitar que se comparta cierta información y garantiza un hábito seguro que protege datos importantes.
 
-3. **Ao conversar com um colega de trabalho, ele revela que utiliza a mesma senha em diferentes contas de e-mail, até como combinação para desbloquear o celular. O que você recomendaria?**
-   - Que ele mantenha a mesma senha em diferentes acessos, pois é mais fácil de memorizar.
+3. **Mientras viajaba, necesitaba resolver un pendiente urgente del trabajo. Para ello, tendría que utilizar una red de internet desconocida para trabajar de forma remota. ¿Cuál sería la mejor forma de protegerse?**
+   - Debo evitar redes inalámbricas públicas o desconocidas, dando preferencia al uso de una red de datos móviles o una VPN, que garantiza un acceso remoto seguro.
 
-   - Para que ele troque as combinações, utilizando senhas diferentes em cada sistema e aplicação.
+   - Acceder a cualquier red Wi-Fi abierta, incluso siendo desconocida.
+
+## Privacidad de Datos
+
+<br>
+
+1. **¿Cómo pueden ayudar a las personas las leyes de protección de datos?**
+   - Ayudan a garantizar la seguridad y protección de nuestros datos personales.
+
+   - Generan aún más burocracia y dificultan nuestros derechos.
+
+2. **Los datos personales son aquellos que pueden identificar quién es usted, como nombre, teléfono, número de documentos de identificación o su ubicación. Esta afirmación es:**
+   - Correcta
+
+   - Incorrecta
+
+3. **Usted está en una tienda de ropa. Al momento de pagar las compras, el vendedor solicita algunos datos para finalizar el pedido. ¿Qué suele hacer usted?**
+   - Proporciono todos mis datos, incluyendo número de documentos de identificación y teléfono.
+
+   - Pregunto cuál es la necesidad de esa información y analizo qué datos son pertinentes al completar el registro.
+
+## Dispositivos Móviles
+
+<br>
+
+1. **Desactivar las actualizaciones automáticas de su dispositivo móvil permite que el equipo tenga más memoria disponible. Esta afirmación es:**
+   - Verdadera.
+
+   - Falsa. Debo actualizar el sistema operativo de mi celular con frecuencia; esto garantiza mayor seguridad.
+
+2. **¿Por qué es importante tener copias de archivos importantes en lugares diferentes, como en el celular, en la computadora y en la nube?**
+   - En caso de que ocurra algún problema con uno de los dispositivos, puedo acceder al documento desde cualquier lugar.
+
+   - Solo una copia es suficiente.
+
+3. **Al conversar con un compañero de trabajo, revela que utiliza la misma contraseña en diferentes cuentas de correo electrónico, e incluso como combinación para desbloquear el celular. ¿Qué le recomendaría?**
+   - Que mantenga la misma contraseña en diferentes accesos, ya que es más fácil de memorizar.
+
+   - Que cambie las combinaciones, utilizando contraseñas diferentes en cada sistema y aplicación.
 
 ## Phishing
 
 <br>
 
-1. **Ao checar seus e-mails do trabalho pela manhã, você vê uma mensagem com uma ótima promoção de passagens aéreas. O que você faz?**
-   - Abro o e-mail e clico no link para saber mais sobre a promoção.
+1. **Al revisar sus correos electrónicos del trabajo por la mañana, ve un mensaje con una excelente promoción de boletos de avión. ¿Qué hace usted?**
+   - Abro el correo electrónico y hago clic en el enlace para saber más sobre la promoción.
 
-   - Desconfio da mensagem, pois nunca cadastrei meu contato profissional em sites de viagens, apagando o e-mail antes de abrir.
+   - Desconfío del mensaje, ya que nunca registré mi contacto profesional en sitios de viajes, y borro el correo antes de abrirlo.
 
-2. **Você recebeu uma ligação de uma pessoa que dizia ser gerente do banco que você é cliente. Ela afirma que faltam alguns dados para completar o seu cadastro e pede para que você diga essas informações por telefone. Como você deve agir?**
-   - Passo minhas informações normalmente e completo o cadastro.
+2. **Usted recibió una llamada de una persona que decía ser gerente del banco del cual es cliente. Afirma que faltan algunos datos para completar su registro y le pide que diga esa información por teléfono. ¿Cómo debe actuar?**
+   - Proporciono mi información normalmente y completo el registro.
 
-   - Devo evitar passar esse tipo de informação pelo telefone e procurar a minha agência para confirmar presencialmente a veracidade do cadastro.
+   - Debo evitar dar este tipo de información por teléfono y acudir a mi sucursal para confirmar presencialmente la veracidad del registro.
 
-3. **Por que devo desconfiar de mensagens desconhecidas que contêm links e arquivos anexos?**
-   - Mesmo desconhecendo o remetente, os links e arquivos podem ser seguros.
+3. **¿Por qué debo desconfiar de mensajes desconocidos que contienen enlaces y archivos adjuntos?**
+   - Incluso desconociendo al remitente, los enlaces y archivos pueden ser seguros.
 
-   - Criminosos podem utilizar links e arquivos com sistemas maliciosos para invadir a minha estação de trabalho e roubar informações da organização.
+   - Los delincuentes pueden utilizar enlaces y archivos con sistemas maliciosos para invadir mi estación de trabajo y robar información de la organización.
 
-## Reputação nas Redes Sociais
-
-<br>
-
-1. **Especialistas não recomendam compartilhar a localização nas redes sociais, isso porque podemos estar fornecendo informações sobre a nossa rotina ou o local onde moramos e trabalhamos. Essa afirmação está:**
-   - Correta
-
-   - Errada
-
-2. **Comemorando o aniversário de um dos colegas de trabalho, você e sua equipe resolveram tirar uma foto para celebrar. Porém, alguém sugeriu para que fossem para a área externa, já que ao fundo havia um quadro com informações de um projeto em andamento. Essa foi uma ótima escolha, pois:**
-   - Alguns elementos da fotografia podem revelar informações importantes sobre pessoas ou organizações que não devem ser compartilhados.
-
-   - Não teria problema uma foto naquele ambiente, já que apenas algumas pessoas teriam acesso à imagem.
-
-3. **Atualmente, podemos publicar qualquer tipo de coisa nas redes sociais. Isso não afeta a nossa reputação e nem corresponde à forma como somos vistos.**
-   - Essa afirmação é verdadeira, as redes são pessoais e nós podemos compartilhar tudo o que nos interessa.
-
-   - Esta é uma afirmação falsa, é preciso ter cuidado ao compartilhar qualquer coisa. Não devemos publicar informações que refletem negativamente nossa organização e nem que afete outras pessoas.
-
-## Acessos Seguros
+## Reputación en las Redes Sociales
 
 <br>
 
-1. **Você está trabalhando remotamente e vai se ausentar por alguns minutos para pegar um café. Antes de levantar você:**
-   - Pega a sua caneca.
+1. **Los expertos no recomiendan compartir la ubicación en las redes sociales, ya que podemos estar proporcionando información sobre nuestra rutina o el lugar donde vivimos y trabajamos. Esta afirmación es:**
+   - Correcta
 
-   - Bloqueia a tela do seu dispositivo para que outras pessoas não tenham acesso.
+   - Incorrecta
 
-2. **Como criar uma senha segura?**
-   - Minha data de nascimento é uma boa senha.
+2. **Celebrando el cumpleaños de uno de los compañeros de trabajo, usted y su equipo decidieron tomarse una foto para festejar. Sin embargo, alguien sugirió salir al área externa, ya que al fondo había una pizarra con información de un proyecto en curso. Esa fue una excelente elección, porque:**
+   - Algunos elementos de la fotografía pueden revelar información importante sobre personas u organizaciones que no debe compartirse.
 
-   - Uma senha forte combina letras maiúsculas e minúsculas com números e símbolos.
+   - No habría problema con una foto en ese ambiente, ya que solo algunas personas tendrían acceso a la imagen.
 
-3. **Por que é importante habilitar múltiplos fatores de identificação?**
-   - Eles evitam acessos indevidos.
+3. **Actualmente, podemos publicar cualquier tipo de cosas en las redes sociales. Esto no afecta nuestra reputación ni corresponde a la forma en que somos vistos.**
+   - Esta afirmación es verdadera; las redes son personales y podemos compartir todo lo que nos interesa.
 
-   - Não considero importante.
+   - Esta es una afirmación falsa; es necesario tener cuidado al compartir cualquier cosa. No debemos publicar información que refleje negativamente a nuestra organización ni que afecte a otras personas.
 
-## Organizar sua Vida Digital
-
-<br>
-
-1. **Para você, trabalhar em casa é difícil pois não consegue manter seu ambiente de trabalho organizado. Como manter uma mesa limpa ajuda no seu rendimento?**
-   - Quanto menos acessórios não essenciais no local de trabalho, é possível ter mais foco no que tem que ser feito.
-
-   - Consigo lidar com a bagunça.
-
-2. **Sua caixa de entrada de e-mails está cheia e não é possível receber novos e-mails.**
-   - Manter a caixa de entrada organizada permite focar no que realmente é importante.
-
-   - Apago apenas alguns e-mails.
-
-3. **Entre as boas práticas para organizar sua vida digital estão:**
-   - Organizar a área de trabalho do computador, mantendo apenas os arquivos e programas mais utilizados.
-
-   - Salvar todos os documentos em uma só pasta.
-
-## Pagamentos Online
+## Accesos Seguros
 
 <br>
 
-1. **Quais ações você pode tomar para garantir ainda mais segurança nas transações online?**
-   - Utilizar uma rede de internet pública.
+1. **Usted está trabajando de forma remota y se va a ausentar unos minutos para tomar un café. Antes de levantarse, usted:**
+   - Toma su taza.
 
-   - Habilitar camadas de proteção nos aplicativos de pagamento, como biometria, chaves temporárias e uma senha forte.
+   - Bloquea la pantalla de su dispositivo para que otras personas no tengan acceso.
 
-2. **Por que manter dispositivos e aplicativos atualizados trazem mais segurança para realizar pagamentos online?**
-   - Novas versões dos sistemas trazem melhorias nos serviços e correções de vulnerabilidades de segurança.
+2. **¿Cómo crear una contraseña segura?**
+   - Mi fecha de nacimiento es una buena contraseña.
 
-   - As atualizações deixam o aplicativo mais pesado, reduzindo a memória do dispositivo.
+   - Una contraseña segura combina letras mayúsculas y minúsculas con números y símbolos.
 
-3. **Antes de realizar um pagamento online para uma loja desconhecida você deve:**
-   - Entrar no aplicativo do banco e transferir o dinheiro.
+3. **¿Por qué es importante habilitar múltiples factores de autenticación?**
+   - Evitan accesos indebidos.
 
-   - Verificar se existem reclamações e procurar por avaliações de outros usuários, dando preferência por lojas conhecidas.
+   - No lo considero importante.
 
-## Classificação de Dados
-
-<br>
-
-1. **Por que é importante a classificação dos dados tratados por uma organização?**
-   - Eles ajudam a identificar as pessoas.
-
-   - Rotular documentos definindo os níveis de confidencialidade permite focar a proteção nas camadas de informação mais importantes.
-
-2. **A classificação de dados é baseada no nível de sensibilidade e no impacto causado caso essas informações sejam divulgadas, alteradas ou destruídas sem autorização. Essa afirmação está:**
-   - Correta
-
-   - Incorreta
-
-3. **Os dados podem ser classificados pelos seus diversos tipos, entre eles estão:**
-   - Dados importantes e aqueles que podem ser descartados.
-
-   - Dados restritos, ou confidenciais, privados e públicos.
-
-## Reuniões Digitais
+## Organizar su Vida Digital
 
 <br>
 
-1. **Antes de começar uma reunião online, você:**
-   - Avisa as pessoas ao seu redor que vai participar de um compromisso importante ou procura por um ambiente tranquilo e silencioso.
+1. **Para usted, trabajar desde casa es difícil porque no logra mantener su entorno de trabajo organizado. ¿Cómo ayuda a su rendimiento mantener un escritorio limpio?**
+   - Cuantos menos accesorios no esenciales haya en el lugar de trabajo, es posible tener mayor enfoque en lo que debe hacerse.
 
-   - Ativa as notificações do seu celular e tira ele do modo silencioso.
+   - Puedo lidiar con el desorden.
 
-2. **Para que todos os participantes de uma reunião digital possam focar em suas prioridades, você pode:**
-   - Definir uma agenda clara, definindo o tempo e os temas que serão tratados na reunião.
+2. **Su bandeja de entrada de correo electrónico está llena y no es posible recibir nuevos correos.**
+   - Mantener la bandeja de entrada organizada permite enfocarse en lo que realmente es importante.
 
-   - Utilizar aquele tempo para interações e descontração.
+   - Borro solo algunos correos electrónicos.
 
-3. **Você notou algumas dificuldades para gerenciar algumas reuniões realizadas digitalmente. Para melhorar isso, você resolve tomar algumas atitudes, entre elas:**
-   - Convidar novos integrantes que não tem relação com o tema.
+3. **Entre las buenas prácticas para organizar su vida digital se encuentran:**
+   - Organizar el escritorio de la computadora, manteniendo únicamente los archivos y programas más utilizados.
 
-   - Limitar os convidados, para evitar distrações, além de definir previamente as pautas que serão faladas.
+   - Guardar todos los documentos en una sola carpeta.
 
-## Política de Segurança
-
-<br>
-
-1. **Para que serve uma política de segurança?**
-   - A política de segurança gera mais burocracia para as áreas de uma organização.
-
-   - Ela promove melhores práticas, padrões e diretrizes para o trato de ativos de informação.
-
-2. **O que são ativos de informação?**
-   - Apenas as informações tratadas pela organização.
-
-   - Todos os recursos tecnológicos disponibilizados, como servidores, computadores, e-mail, telefones, redes, acesso à Internet e sistemas.
-
-3. **Como você pode classificar informações?**
-   - Os dados podem ser separados entre aqueles que são importantes e os que podem ser descartados.
-
-   - Ela deve ser classificada seguindo um conjunto de critérios, como grau de confidencialidade, disponibilidade e integralidade.
-
-## Reuniões Digitais
+## Pagos en Línea
 
 <br>
 
-1. **Antes de começar uma reunião online, você:**
-   - Avisa as pessoas ao seu redor que vai participar de um compromisso importante ou procura por um ambiente tranquilo e silencioso.
+1. **¿Qué acciones puede tomar para garantizar aún más seguridad en las transacciones en línea?**
+   - Utilizar una red de internet pública.
 
-   - Ativa as notificações do seu celular e tira ele do modo silencioso.
+   - Habilitar capas de protección en las aplicaciones de pago, como biometría, claves temporales y una contraseña segura.
 
-2. **Para que todos os participantes de uma reunião digital possam focar em suas prioridades, você pode:**
-   - Definir uma agenda clara, definindo o tempo e os temas que serão tratados na reunião.
+2. **¿Por qué mantener dispositivos y aplicaciones actualizados aporta mayor seguridad para realizar pagos en línea?**
+   - Las nuevas versiones de los sistemas traen mejoras en los servicios y correcciones de vulnerabilidades de seguridad.
 
-   - Utilizar aquele tempo para interações e descontração.
+   - Las actualizaciones hacen que la aplicación sea más pesada, reduciendo la memoria del dispositivo.
 
-3. **Você notou algumas dificuldades para gerenciar algumas reuniões realizadas digitalmente. Para melhorar isso, você resolve tomar algumas atitudes, entre elas:**
-   - Convidar novos integrantes que não tem relação com o tema.
+3. **Antes de realizar un pago en línea a una tienda desconocida, usted debe:**
+   - Entrar a la aplicación del banco y transferir el dinero.
 
-   - Limitar os convidados, para evitar distrações, além de definir previamente as pautas que serão faladas.
+   - Verificar si existen reclamos y buscar reseñas de otros usuarios, dando preferencia a tiendas conocidas.
 
-## Mesa Limpa
-
-<br>
-
-1. **Você está em uma reunião importante, onde estão sendo definidas estratégias para o próximo ano. Ao final do encontro, todos se despedem, apagam as luzes, mas deixam todas as anotações escritas no quadro. O que você faz?**
-   - Volta para a sala e limpa as anotações no quadro. Além disso, verifica se não ficaram papéis ou documentos que podem conter informações sensíveis.
-
-   - Tranca a sala e segue para a sua mesa, para continuar o seu trabalho.
-
-2. **Durante um projeto, você foi até a mesa de um colega para pedir uma opinião. Chegando lá, você nota que essa pessoa tem o costume de fixar anotações com o número de contas bancárias e senhas em seu monitor, para facilitar. O que você recomendaria para essa pessoa?**
-   - Que removesse essas anotações, pois qualquer um poderia ver quais senhas ela utiliza. Ela poderia utilizar um gerenciador de senhas para armazenar as combinações.
-
-   - Que ela removesse as anotações do monitor e guardasse em outro lugar, para não esquecer das senhas.
-
-3. **Um problema no seu computador causou uma grande perda de arquivos importantes. Após o ocorrido, você resolve procurar alternativas para não perder mais documentos essenciais. Qual é a melhor opção?**
-   - Utilizar cópias de segurança, que podem ser armazenadas em um serviço de nuvem contratado pela organização.
-
-   - Imprimir todos os arquivos e armazenar em pastas, identificadas por etiquetas.
-
-## Mídias Removíveis
+## Clasificación de Datos
 
 <br>
 
-1. **Saindo do trabalho, você encontrou um pen drive no chão. Sem saber de quem é, você pega e conecta em seu computador para encontrar o dono. Quais são os riscos?**
-   - Mídias removíveis desconhecidas podem conter vírus e softwares maliciosos e conectá-las em dispositivos corporativos pode comprometer a segurança de toda a organização.
+1. **¿Por qué es importante la clasificación de los datos tratados por una organización?**
+   - Ayudan a identificar a las personas.
 
-   - Não existem riscos, caso o dispositivo tenha algum vírus, o antivírus é capaz de garantir a segurança.
+   - Etiquetar documentos definiendo los niveles de confidencialidad permite enfocar la protección en las capas de información más importantes.
 
-2. **Você não costuma levar trabalho para casa. Mas um projeto recente fez com que você precisasse terminar alguns documentos importantes no seu computador. Antes de sair, você copia os arquivos para um HD externo. De acordo com a Política de Uso de Mídias Removíveis, por que isso não é recomendado?**
-   - Todos os arquivos relacionados ao trabalho são propriedade da empresa. Dessa forma, em caso de perda ou roubo do dispositivo, informações corporativas poderiam ser comprometidas.
+2. **La clasificación de datos se basa en el nivel de sensibilidad y en el impacto causado en caso de que esta información sea divulgada, alterada o destruida sin autorización. Esta afirmación es:**
+   - Correcta
 
-   - Apesar de não ser recomendado levar trabalho para casa, não existe problema em copiar o arquivo para uma mídia externa.
+   - Incorrecta
 
-3. **Mesmo não sendo recomendado, você decidiu copiar o arquivo para a mídia removível e terminar o trabalho em casa. Como você pode proteger as informações em caso de perda ou roubo do dispositivo?**
-   - Utilizar senhas e métodos de criptografia é uma das formas para proteger as informações em caso de perda ou roubo de uma mídia removível.
+3. **Los datos pueden clasificarse por sus diversos tipos, entre ellos se encuentran:**
+   - Datos importantes y aquellos que pueden descartarse.
 
-   - Mantendo os dispositivos em um lugar seguro e que não será esquecido ou perdido.
+   - Datos restringidos, o confidenciales, privados y públicos.
 
-## Descarte Seguro
-
-<br>
-
-1. **É comum as pessoas acreditarem que, ao limpar a lixeira, estão excluindo todas as informações registradas pelo dispositivo. Quando você descarta um arquivo, seja jogando um papel no lixo ou arrastando um documento para a lixeira do seu dispositivo, ele ainda pode ser acessado. Por isso, deletar não é o suficiente. O que fazer para garantir que as informações se tornem inacessíveis?**
-   - Os documentos físicos podem ser descartados através de processos de fragmentação, enquanto mídias eletrônicas podem exigir métodos como sobreposição de informações, criptografia, desmagnetização e destruição física.
-
-   - Após deletar os arquivos, e limpar a lixeira do dispositivo, os dados se tornam inacessíveis. Assim, as informações excluídas não precisam de proteção.
-
-2. **O seu setor está passando por um processo de organização, fazendo com que você e sua equipe realizem uma força tarefa para digitalizar antigos contratos que possuem informações sensíveis. Após digitalizar todos os arquivos, como eles podem ser descartados?**
-   - É preciso garantir que as informações se tornem incompreensíveis. Por isso, considerar utilizar uma fragmentadora de papel após a digitalização dos documentos pode ser uma boa opção.
-
-   - Como os contratos já não possuem mais validade, eles podem ser descartados de qualquer forma, sem precisar se preocupar com informações consideradas sensíveis, como nomes e números de documentos.
-
-3. **O seu computador pessoal teve um problema e você vai precisar levá-lo em uma assistência técnica especializada. Com medo de que informações pessoais suas, como fotos e documentos, fossem acessados, você buscou maneiras para se proteger. Quais métodos você pode utilizar?**
-   - Você pode considerar remover o disco rígido, ou utilizar processos para criptografar suas informações. Dessa forma, seus dados ficam protegidos de acessos indevidos.
-
-   - É impossível garantir que o responsável pela manutenção do dispositivo não acesse as informações, uma vez que ele precisa das minhas credenciais para resolver o problema.
-
-## Diversidade
+## Reuniones Digitales
 
 <br>
 
-1. **Uma de suas colegas constantemente participava de processos seletivos internos para posições que exigiam viagens. Seu sonho era trabalhar conhecendo lugares diferentes, mas via que apenas homens eram escolhidos. Inconformada com a situação, ela resolveu ter uma conversa franca com seu gestor. Durante o diálogo, demonstrou que tinha muita capacidade para a função e paixão em tudo que fazia, afirmando que poderia contribuir muito com a nova posição. O gestor disse que, por sua colega ser casada e ter filhos, imaginou que se sentiria melhor em uma posição fixa. Como esse tipo de pensamento pré-concebido pelo gestor de sua colega poderia ser melhorado?**
-   - Muitas vezes criamos estereótipos que impedem as pessoas de alcançar o seu pleno potencial. Neste caso, a concepção de que homens seriam mais aptos para posições que exigem viagens pode, mesmo que sem intenção, trazer um viés preconceituoso. A sua colega demonstrou que poderia contribuir para a vaga. Dessa forma, o gestor deve questionar a concepção de que mulheres casadas e com filhos são menos capazes de exercer essas funções. Questionando esse preconceito, o gestor pode oferecer condições iguais para homens e mulheres, avaliando seus atributos e potencialidades.
+1. **Antes de comenzar una reunión en línea, usted:**
+   - Avisa a las personas a su alrededor que va a participar en un compromiso importante o busca un ambiente tranquilo y silencioso.
 
-   - Mesmo que a sua colega tenha demonstrado que possuía as competências necessárias para a nova posição, o fato de ter filhos e ser casada pode interferir nas viagens e no seu trabalho. Assim, o gestor agiu da maneira correta, mesmo que ela tenha sido franca.
+   - Activa las notificaciones de su celular y lo saca del modo silencioso.
 
-2. **Márcio assumiu recentemente uma função de atendimento ao público. Logo em sua primeira semana de trabalho, sua gestora o convidou para uma conversa em sua sala. Ela fez elogios sobre a sua capacidade, mas antes de terminar pediu para que ele cortasse o seu cabelo. De acordo com ela, seu cabelo longo e com dreads poderia causar uma má impressão, fazendo com que os clientes não se sentissem bem. Márcio se sentiu muito ofendido, mas teve paciência para explicar para sua gestora que seu cabelo faz parte de sua essência ao se valorizar como pessoa negra. Assim, o pedido da gestora não fazia sentido, pois isso faria com que abandonasse parte de quem ele é. Por que a atitude da gestora pode ser considerada preconceituosa?**
-   - O estereótipo criado pela gestora, de que o cabelo de Márcio poderia causar uma má impressão, é uma concepção preconceituosa pois assume que este tipo de cabelo não pode ser considerado normal. Ao demonstrar para sua gestora que seu estilo faz parte de sua essência, Márcio pode ser capaz de fazer com que ela compreenda que as pessoas podem ser diferentes. Dessa forma, ela poderá visualizar o seu preconceito, aceitando as particularidades e compreendendo que devemos respeitar as diferenças.
+2. **Para que todos los participantes de una reunión digital puedan enfocarse en sus prioridades, usted puede:**
+   - Definir una agenda clara, estableciendo el tiempo y los temas que se tratarán en la reunión.
 
-   - Apesar de Márcio explicar para sua gestora que seu cabelo faz parte de quem ele é, o cabelo longo e com dreads realmente pode ser mal visto por alguns clientes. Assim, isso pode afetar o desempenho de Márcio.
+   - Utilizar ese tiempo para interacciones y distracción.
 
-3. **Marcela possui um tipo de paralisia cerebral que dificulta alguns movimentos, fazendo com que ela se locomova com auxílio de um andador. Mas isso não impede ela de realizar suas atividades e tarefas. Ela é jornalista e atualmente trabalha como assessora de imprensa. Durante um processo seletivo, o recrutador desconsiderou sua candidatura após a primeira entrevista por achar que a paralisia cerebral poderia impedir ela de executar algumas atividades. Por que essa atitude do recrutador pode ser considerada uma forma de discriminação?**
-   - A condição de deficiência que Marcela possui não impede que ela execute nenhum tipo de tarefa. Por isso, subestimar suas capacidades é uma forma de diminuir suas potencialidades. Marcela possui experiências anteriores e poderia demonstrar suas habilidades se fosse realmente avaliada sem que suas capacidades fossem questionadas por ser quem ela é. Para que possamos alcançar uma sociedade inclusiva, precisamos ver além de nossas primeiras impressões.
+3. **Usted notó algunas dificultades para gestionar algunas reuniones realizadas digitalmente. Para mejorar esto, decide tomar algunas medidas, entre ellas:**
+   - Invitar a nuevos integrantes que no tienen relación con el tema.
 
-   - As pessoas devem ser avaliadas como um todo, e não apenas por suas potencialidades. Dessa maneira, o recrutador deve analisar todas as características, mesmo que isso não influencie na função que será exercida. Mesmo que Marcela não tenha dificuldades por ser deficiente, a paralisia cerebral pode impedir ela de executar atividades.
+   - Limitar a los invitados para evitar distracciones, además de definir previamente los temas que se hablarán.
 
-## Confiança Zero
-
-<br>
-
-1. **A metodologia da Confiança Zero busca compreender o que já está na rede. Nem tudo que é armazenado tem a mesma importância. Dessa forma, é preciso listar o que exige mais segurança. De que forma conhecer a rede da sua organização pode trazer mais segurança?**
-   - Assim é possível destinar os recursos de forma inteligente, garantindo que dados e sistemas sensíveis estejam mais protegidos.
-
-   - Apesar de ser útil conhecer tudo o que já está presente na rede da sua organização, isso pode ser um trabalho que exige muitos recursos.
-
-2. **A maioria dos sistemas atualmente são construídos considerando que alguém que possua login e senha, é confiável. A segurança existe para impedir que quem não tenha a senha entre. Considerando que a maior parte dos ataques cibernéticos envolvem credenciais, isso significa que existem riscos e vulnerabilidades dentro dos métodos utilizados atualmente. Como o modelo Confiança Zero pode ajudar a sua organização a se proteger?**
-   - Como grande parte dos ataques cibernéticos começam utilizando credenciais, muitos deles poderiam ser evitados utilizando modelos de Confiança Zero. Isso porque esse modelo segmenta o acesso às informações, impedindo que uma pessoa com credenciais acesse qualquer tipo de dado, até mesmo os considerados sensíveis.
-
-   - O modelo Confiança Zero permite que as organizações possam controlar melhor as senhas e dispositivos, fazendo com que somente pessoas autorizadas acessem todos os ambientes corporativos.
-
-3. **O trabalho remoto permitiu que as pessoas acessassem recursos corporativos de diferentes locais. Isso faz com que esses recursos não estejam totalmente protegidos. Credenciais podem ser comprometidas, causando vazamentos de dados e ataques cibernéticos. Seguindo os métodos aplicados pela estratégia de Confiança Zero, os recursos que são considerados essenciais devem conter outras camadas de segurança. Por que essa estratégia pode ser considerada mais segura?**
-   - Dessa forma, os recursos podem estar protegidos quando acessados de lugares pouco protegidos, como redes públicas. Essa estratégia também garante que somente pessoas autorizadas terão acesso a informações e sistemas corporativos específicos, até mesmo limitando a transmissão de dados se for necessário.
-
-   - De acordo com o modelo Confiança Zero, alguém que possua login e senha, é confiável. Assim, pessoas autorizadas através de credenciais podem acessar recursos corporativos considerados sensíveis, mesmo que não faça parte de sua função.
-
-## Embaixador de Segurança
+## Política de Seguridad
 
 <br>
 
-1. **Atualmente, o setor financeiro da sua organização possui um dos piores desempenhos em simulações de ataques virtuais. Apesar de receberem treinamentos constantemente, algumas pessoas dessa área não finalizam os conteúdos. Ao realizar uma auditoria interna, foi percebido que existem poucos conteúdos relacionados ao setor financeiro. Dessa forma, essas pessoas não se sentiam identificadas com os temas abordados. Como um programa de embaixadores da segurança da informação pode auxiliar nesse caso?**
-   - É possível que um embaixador desse setor possa trazer esse tipo de informação para quem desenvolve os conteúdos, fazendo com que os conteúdos sejam mais inclusivos.
+1. **¿Para qué sirve una política de seguridad?**
+   - La política de seguridad genera más burocracia para las áreas de una organización.
 
-   - Apesar de levantar questionamentos, os embaixadores não possuem voz ativa para que novos conteúdos sejam elaborados.
+   - Promueve mejores prácticas, estándares y directrices para el tratamiento de los activos de información.
 
-2. **Dentro da sua organização já existe um programa de embaixadores da segurança digital. Porém, poucas pessoas sabem quem são os participantes e como eles podem colaborar com as equipes. Como isso pode ser resolvido?**
-   - Através do desenvolvimento de conteúdos relacionados ao programa, demonstrando quem são os participantes, como as pessoas podem participar e como o programa pode ajudar e integrar diferentes setores.
+2. **¿Qué son los activos de información?**
+   - Únicamente la información tratada por la organización.
 
-   - Os embaixadores podem procurar informar melhor as pessoas dos outros setores, mesmo quando não participam de treinamentos.
+   - Todos los recursos tecnológicos puestos a disposición, como servidores, computadoras, correo electrónico, teléfonos, redes, acceso a internet y sistemas.
 
-3. **Você está trabalhando em uma organização multinacional e todo ano são realizados treinamentos relacionados à segurança cibernética. No entanto, esses conteúdos chegam em uma língua estrangeira e não são acessados por todas as pessoas. De que forma um programa de embaixadores pode representar melhor as vozes das pessoas que atuam fora da matriz?**
-   - O programa de embaixadores pode ter como objetivo representar uma ponte entre a organização e as pessoas, dando voz para que os participantes questionem e representem as particularidades de cada setor.
+3. **¿Cómo puede clasificar la información?**
+   - Los datos pueden separarse entre aquellos que son importantes y los que pueden descartarse.
 
-   - Mesmo levantando questionamentos e particularidades, os programas de embaixadores não podem ser levados em consideração ao produzir conteúdos para treinamentos.
+   - Debe clasificarse siguiendo un conjunto de criterios, como grado de confidencialidad, disponibilidad e integridad.
 
-## Segurança para Famílias
-
-<br>
-
-1. **Nem sempre é fácil educar as crianças. Mesmo criando regras, elas podem acessar conteúdos impróprios em diferentes lugares. Como garantir que as crianças estejam protegidas quando utilizam a internet em qualquer local?**
-   - É preciso que as crianças incorporem as dicas de segurança como proteção e não como uma imposição. Elas precisam entender como agir de forma segura. Assim estarão protegidos em qualquer lugar.
-
-   - É possível aplicar castigos quando as crianças não cumprem as regras determinadas pelos pais.
-
-2. **O melhor momento para que as crianças aprendam sobre o uso consciente da tecnologia é quando a aprendizagem se torna parte da rotina da criança. Por que a presença dos pais nesse processo pode ser fundamental?**
-   - Assim, o responsável pode participar dos momentos em que a criança utiliza os dispositivos, direcionando o seu uso.
-
-   - Dessa forma, os pais podem controlar tudo o que está acontecendo.
-
-3. **Para que as crianças aprendam quais são as formas mais seguras de utilizar internet é preciso manter um diálogo aberto. O que os responsáveis podem fazer para que isso aconteça?**
-   - Você pode se colocar sempre à disposição para que peçam ajuda quando precisarem. Seja quando se sentirem ameaçados, receberem conteúdos impróprios ou qualquer outro problema, os responsáveis devem ouvir o que aconteceu e buscar soluções. Assim as crianças podem se sentir seguras em um espaço sem julgamentos.
-
-   - Para ter um diálogo aberto com as crianças, os responsáveis podem fiscalizar os dispositivos que elas utilizam e aplicar castigos quando descumprirem regras.
-
-## Segurança de Aplicações
+## Reuniones Digitales
 
 <br>
 
-1. **Por que a segurança de aplicações pode ser considerada uma cultura a ser implementada dentro da sua empresa?**
-   - Pois ela não se refere somente ao processo de desenvolver, lançar e manter aplicações seguras, mas também é necessário que as pessoas sejam constantemente capacitadas, para que apliquem as melhores práticas.
+1. **Antes de comenzar una reunión en línea, usted:**
+   - Avisa a las personas a su alrededor que va a participar en un compromiso importante o busca un ambiente tranquilo y silencioso.
 
-   - Pois ela determina normas de segurança para o desenvolvimento de aplicações.
+   - Activa las notificaciones de su celular y lo saca del modo silencioso.
 
-2. **Todos os dias utilizamos aplicações para realizar muitas tarefas, desde transações bancárias até compras onlines. Tudo isso foi criado através de mãos humanas, utilizando códigos de computador. Pensando nisso, qual pode ser o objetivo da segurança de aplicações?**
-   - O objetivo principal da segurança de aplicações é impedir que dados sejam expostos através de vulnerabilidades, nem que elas permitam acesso à funcionalidades para pessoas mal intencionadas.
+2. **Para que todos los participantes de una reunión digital puedan enfocarse en sus prioridades, usted puede:**
+   - Definir una agenda clara, estableciendo el tiempo y los temas que se tratarán en la reunión.
 
-   - A segurança de aplicações tem como objetivo criar regras para equipes que desenvolvem aplicativos.
+   - Utilizar ese tiempo para interacciones y distracción.
 
-3. **Aplicar os conceitos de segurança de aplicações pode ser muito difícil dentro de uma organização, porém eles podem garantir que a aplicação esteja completamente segura, cobrindo todas as vulnerabilidades. Essa afirmação está:**
-   - Correta, os conceitos de segurança de aplicações podem garantir que elas sejam totalmente seguras.
+3. **Usted notó algunas dificultades para gestionar algunas reuniones realizadas digitalmente. Para mejorar esto, decide tomar algunas medidas, entre ellas:**
+   - Invitar a nuevos integrantes que no tienen relación con el tema.
 
-   - Incorreta, uma vez que não existem aplicações totalmente seguras. Todas elas podem ser invadidas. Algumas mais facilmente do que outras. Por isso é tão importante aplicar os conceitos de segurança de aplicações.
+   - Limitar a los invitados para evitar distracciones, además de definir previamente los temas que se hablarán.
 
-## Como ser produtivo nos estudos
-
-<br>
-
-1. **Muitas vezes, pode ser difícil dedicar tempo para focar nos estudos. Quais são algumas das pequenas ações que podem ser adicionadas à sua rotina para estudar com mais produtividade?**
-   - Evitar distrações, criar um plano de estudos, organizar o tempo em uma agenda são ações que podem trazer mais produtividade nos estudos.
-
-   - Estudar em ambientes movimentados e barulhentos, organizar o tempo e ler anotações são as melhores formas para aumentar a produtividade nos estudos.
-
-2. **Uma das melhores formas para aprender o conteúdo é tentar ensinar para alguém, ou para si. Como você pode fazer isso?**
-   - Enquanto tento explicar, posso utilizar exemplos, ler anotações e fazer conexões com outros conceitos relacionados. Além disso, é possível criar questões e tentar fazer respostas completas, imaginando o que meu professor gostaria que eu soubesse sobre aquele assunto.
-
-   - Para explicar o assunto que estou aprendendo, posso apenas ler as anotações que fiz durante a explicação do professor.
-
-3. **As anotações podem ajudar muita gente a estudar, mas elas podem não ser a melhor forma de aprender. Por que revisar anotações nem sempre são a melhor forma de compreender o conteúdo?**
-   - Revisar as anotações podem ajudar a estudar, mas é fundamental que aquele conteúdo faça sentido. Por isso, é importante tentar fazer conexões com o que está sendo lido, formular exemplos e elaborar perguntas e respostas.
-
-   - Apenas ler e reler os textos e anotações é a melhor maneira para fixar o que está sendo aprendido.
-
-## Sustentabilidade e Governança
+## Mesa Limpia
 
 <br>
 
-1. **O termo ESG (Environmental, Social, and Governance) surgiu em 2004, depois que o então secretário-geral da ONU provocou diretores de organizações financeiras a integrar fatores sociais, ambientais e de governança dentro do mercado de capitais. Em português, ESG se refere às melhores práticas ambientais, sociais e de governança corporativa. Como os critérios ESG podem melhorar os resultados de uma empresa?**
-   - Esses princípios podem direcionar as organizações no sentido da sustentabilidade, gerando muitos impactos positivos.
+1. **Usted está en una reunión importante donde se están definiendo estrategias para el próximo año. Al final del encuentro, todos se despiden y apagan las luces, pero dejan todas las anotaciones escritas en la pizarra. ¿Qué hace usted?**
+   - Regresa a la sala y borra las anotaciones de la pizarra. Además, verifica que no hayan quedado papeles o documentos que puedan contener información confidencial.
 
-   - Pensar em questões socioambientais é andar na contramão do lucro, pois a organização adquire muitos gastos desnecessários.
+   - Cierra la sala con llave y sigue hacia su escritorio para continuar con su trabajo.
 
-2. **Quando falamos dos aspectos ambientais, estamos considerando como as organizações planejam e desenvolvem suas ações alinhadas à sustentabilidade e preservação dos recursos naturais. Quais são os benefícios do investimento sustentável?**
-   - Ao adotar os critérios ESG, as organizações demonstram que estão buscando se alinhar às demandas da sociedade. Dessa forma, o investimento sustentável pode proteger recursos naturais e impactar diretamente comunidades.
+2. **Durante un proyecto, usted fue al escritorio de un colega para pedirle una opinión. Al llegar, nota que esa persona tiene la costumbre de pegar notas con números de cuentas bancarias y contraseñas en su monitor para mayor comodidad. ¿Qué le recomendaría a esa persona?**
+   - Que retire esas notas, ya que cualquiera podría ver qué contraseñas utiliza. Podría usar un gestor de contraseñas para almacenar las combinaciones.
 
-   - O investimento sustentável impede a lucratividade, pois limita a produção e dificulta a utilização de matéria-prima.
+   - Que retire las notas del monitor y las guarde en otro lugar para no olvidar las contraseñas.
 
-3. **Dentro da sigla ESG, a letra G se refere à governança corporativa. Isso envolve a forma como uma organização está sendo liderada e administrada. Quais são algumas características de organizações que seguem os critérios da letra G?**
-   - É muito importante que existam políticas anticorrupção, dispositivos de prevenção a fraudes e a aplicação da transparência. Organizações que contam com conselhos administrativos também devem garantir um conselho independente, com representatividade e equidade, e que conte com liberdade de atuação.
+3. **Un problema en su computadora causó una gran pérdida de archivos importantes. Después de lo ocurrido, usted decide buscar alternativas para no volver a perder documentos esenciales. ¿Cuál es la mejor opción?**
+   - Utilizar copias de seguridad, que pueden almacenarse en un servicio en la nube contratado por la organización.
 
-   - É essencial que a organização tenha um conselho administrativo que não seja independente, que seja composto apenas por homens.
+   - Imprimir todos los archivos y almacenarlos en carpetas identificadas con etiquetas.
+
+## Medios Extraíbles
+
+<br>
+
+1. **Al salir del trabajo, usted encontró una memoria USB en el suelo. Sin saber de quién es, la recoge y la conecta en su computadora para encontrar al dueño. ¿Cuáles son los riesgos?**
+   - Los medios extraíbles desconocidos pueden contener virus y software malicioso, y conectarlos en dispositivos corporativos puede comprometer la seguridad de toda la organización.
+
+   - No existen riesgos; en caso de que el dispositivo tenga algún virus, el antivirus es capaz de garantizar la seguridad.
+
+2. **Usted no suele llevar trabajo a casa. Pero un proyecto reciente hizo que necesitara terminar algunos documentos importantes en su computadora. Antes de salir, copia los archivos a un disco duro externo. Según la Política de Uso de Medios Extraíbles, ¿por qué no se recomienda esto?**
+   - Todos los archivos relacionados con el trabajo son propiedad de la empresa. De este modo, en caso de pérdida o robo del dispositivo, la información corporativa podría verse comprometida.
+
+   - Aunque no se recomienda llevar trabajo a casa, no existe problema en copiar el archivo a un medio externo.
+
+3. **Aunque no es recomendable, usted decidió copiar el archivo al medio extraíble y terminar el trabajo en casa. ¿Cómo puede proteger la información en caso de pérdida o robo del dispositivo?**
+   - Utilizar contraseñas y métodos de cifrado es una de las formas de proteger la información en caso de pérdida o robo de un medio extraíble.
+
+   - Manteniendo los dispositivos en un lugar seguro donde no se olviden ni se pierdan.
+
+## Eliminación Segura
+
+<br>
+
+1. **Es común que las personas crean que, al vaciar la papelera, están eliminando toda la información registrada por el dispositivo. Cuando usted descarta un archivo, ya sea tirando un papel a la basura o arrastrando un documento a la papelera de su dispositivo, aún puede accederse a él. Por eso, borrar no es suficiente. ¿Qué hacer para garantizar que la información se vuelva inaccesible?**
+   - Los documentos físicos pueden desecharse mediante procesos de trituración, mientras que los medios electrónicos pueden requerir métodos como sobrescritura de información, cifrado, desmagnetización y destrucción física.
+
+   - Después de borrar los archivos y vaciar la papelera del dispositivo, los datos se vuelven inaccesibles. Así, la información eliminada no necesita protección.
+
+2. **Su área está pasando por un proceso de organización, lo que hace que usted y su equipo realicen una jornada especial para digitalizar antiguos contratos que contienen información confidencial. Después de digitalizar todos los archivos, ¿cómo pueden desecharse?**
+   - Es necesario garantizar que la información se vuelva incomprensible. Por ello, considerar utilizar una trituradora de papel después de digitalizar los documentos puede ser una buena opción.
+
+   - Como los contratos ya no tienen validez, pueden desecharse de cualquier manera, sin necesidad de preocuparse por información considerada confidencial, como nombres y números de documentos.
+
+3. **Su computadora personal tuvo un problema y tendrá que llevarla a un servicio técnico especializado. Con temor de que se accediera a su información personal, como fotos y documentos, buscó maneras de protegerse. ¿Qué métodos puede utilizar?**
+   - Puede considerar retirar el disco duro o utilizar procesos para cifrar su información. De esa forma, sus datos quedan protegidos contra accesos indebidos.
+
+   - Es imposible garantizar que el responsable del mantenimiento del dispositivo no acceda a la información, ya que necesita mis credenciales para resolver el problema.
+
+## Diversidad
+
+<br>
+
+1. **Una de sus colegas participaba constantemente en procesos de selección internos para puestos que exigían viajes. Su sueño era trabajar conociendo lugares diferentes, pero veía que solo elegían a hombres. Inconforme con la situación, decidió tener una conversación franca con su gerente. Durante el diálogo, demostró que tenía mucha capacidad para el puesto y pasión en todo lo que hacía, afirmando que podría aportar mucho en la nueva posición. El gerente dijo que, como su colega estaba casada y tenía hijos, imaginó que se sentiría mejor en un puesto fijo. ¿Cómo podría mejorarse este tipo de pensamiento preconcebido por parte del gerente de su colega?**
+   - Muchas veces creamos estereotipos que impiden a las personas alcanzar su pleno potencial. En este caso, la idea de que los hombres serían más aptos para puestos que exigen viajes puede, incluso sin intención, traer un sesgo prejuicioso. Su colega demostró que podía contribuir al puesto. Por ello, el gerente debe cuestionar la idea de que las mujeres casadas y con hijos son menos capaces de ejercer esas funciones. Al cuestionar este prejuicio, el gerente puede ofrecer condiciones iguales para hombres y mujeres, evaluando sus atributos y potencialidades.
+
+   - Aunque su colega demostró que poseía las competencias necesarias para el nuevo puesto, el hecho de tener hijos y estar casada puede interferir en los viajes y en su trabajo. Por lo tanto, el gerente actuó de la manera correcta, aunque ella haya sido franca.
+
+2. **Márcio asumió recientemente un puesto de atención al público. Justo en su primera semana de trabajo, su gerente lo invitó a conversar en su oficina. Ella elogió su capacidad, pero antes de terminar le pidió que se cortara el cabello. Según ella, su cabello largo y con rastas podría causar una mala impresión, haciendo que los clientes no se sintieran cómodos. Márcio se sintió muy ofendido, pero tuvo paciencia para explicarle a su gerente que su cabello forma parte de su esencia al valorarse como persona negra. Así, la petición de la gerente no tenía sentido, ya que eso haría que abandonara parte de quien es. ¿Por qué puede considerarse prejuiciosa la actitud de la gerente?**
+   - El estereotipo creado por la gerente, de que el cabello de Márcio podría causar una mala impresión, es una concepción prejuiciosa porque asume que este tipo de cabello no puede considerarse normal. Al demostrarle a su gerente que su estilo forma parte de su esencia, Márcio puede lograr que comprenda que las personas pueden ser diferentes. De este modo, ella podrá visibilizar su prejuicio, aceptando las particularidades y comprendiendo que debemos respetar las diferencias.
+
+   - A pesar de que Márcio le explicó a su gerente que su cabello forma parte de quien es, el cabello largo y con rastas realmente puede ser mal visto por algunos clientes. Por lo tanto, esto puede afectar el desempeño de Márcio.
+
+3. **Marcela tiene un tipo de parálisis cerebral que dificulta algunos movimientos, haciendo que se desplace con ayuda de un andador. Sin embargo, esto no le impide realizar sus actividades y tareas. Es periodista y actualmente trabaja como asesora de prensa. Durante un proceso de selección, el reclutador descartó su candidatura después de la primera entrevista por creer que la parálisis cerebral podría impedirle ejecutar algunas actividades. ¿Por qué puede considerarse esta actitud del reclutador una forma de discriminación?**
+   - La condición de discapacidad que tiene Marcela no le impide ejecutar ningún tipo de tarea. Por eso, subestimar sus capacidades es una forma de disminuir sus potencialidades. Marcela posee experiencia previa y podría demostrar sus habilidades si fuera evaluada realmente sin que sus capacidades se cuestionaran por ser quien es. Para que podamos alcanzar una sociedad inclusiva, necesitamos ver más allá de nuestras primeras impresiones.
+
+   - Las personas deben evaluarse en su conjunto, y no solo por sus potencialidades. De esta manera, el reclutador debe analizar todas las características, aunque esto no influya en el puesto que se ejercerá. Aunque Marcela no tenga dificultades por tener una discapacidad, la parálisis cerebral puede impedirle ejecutar actividades.
+
+## Confianza Cero
+
+<br>
+
+1. **La metodología de Confianza Cero busca comprender qué hay ya en la red. No todo lo que se almacena tiene la misma importancia. Por lo tanto, es necesario listar qué exige mayor seguridad. ¿De qué manera puede aportar mayor seguridad conocer la red de su organización?**
+   - Así es posible asignar los recursos de forma inteligente, garantizando que los datos y sistemas confidenciales estén más protegidos.
+
+   - Aunque es útil conocer todo lo que ya está presente en la red de su organización, esto puede ser un trabajo que exige muchos recursos.
+
+2. **La mayoría de los sistemas actuales se construyen considerando que alguien que posee usuario y contraseña es confiable. La seguridad existe para impedir que entre quien no tiene la contraseña. Considerando que la mayor parte de los ciberataques involucran credenciales, esto significa que existen riesgos y vulnerabilidades dentro de los métodos utilizados actualmente. ¿Cómo puede el modelo de Confianza Cero ayudar a su organización a protegerse?**
+   - Como gran parte de los ciberataques comienzan utilizando credenciales, muchos de ellos podrían evitarse utilizando modelos de Confianza Cero. Esto se debe a que este modelo segmenta el acceso a la información, impidiendo que una persona con credenciales acceda a cualquier tipo de dato, incluso a los considerados confidenciales.
+
+   - El modelo de Confianza Cero permite que las organizaciones controlen mejor las contraseñas y los dispositivos, haciendo que únicamente personas autorizadas accedan a todos los entornos corporativos.
+
+3. **El trabajo remoto permitió que las personas accedieran a recursos corporativos desde diferentes lugares. Esto hace que esos recursos no estén totalmente protegidos. Las credenciales pueden verse comprometidas, causando filtraciones de datos y ciberataques. Siguiendo los métodos aplicados por la estrategia de Confianza Cero, los recursos considerados esenciales deben contar con otras capas de seguridad. ¿Por qué puede considerarse más segura esta estrategia?**
+   - De este modo, los recursos pueden estar protegidos cuando se accede a ellos desde lugares poco protegidos, como redes públicas. Esta estrategia también garantiza que solo las personas autorizadas tendrán acceso a información y sistemas corporativos específicos, llegando incluso a limitar la transmisión de datos si es necesario.
+
+   - Según el modelo de Confianza Cero, alguien que posea usuario y contraseña es confiable. Así, las personas autorizadas mediante credenciales pueden acceder a recursos corporativos considerados confidenciales, aunque no forme parte de su función.
+
+## Embajador de Seguridad
+
+<br>
+
+1. **Actualmente, el área financiera de su organización tiene uno de los peores desempeños en simulaciones de ataques virtuales. A pesar de recibir capacitaciones constantemente, algunas personas de esa área no finalizan los contenidos. Al realizar una auditoría interna, se percibió que existen pocos contenidos relacionados con el sector financiero. De este modo, esas personas no se sentían identificadas con los temas abordados. ¿Cómo puede ayudar un programa de embajadores de seguridad de la información en este caso?**
+   - Es posible que un embajador de esa área aporte este tipo de información a quienes desarrollan los contenidos, haciendo que los contenidos sean más inclusivos.
+
+   - A pesar de plantear inquietudes, los embajadores no tienen voz activa para que se elaboren nuevos contenidos.
+
+2. **Dentro de su organización ya existe un programa de embajadores de la seguridad digital. Sin embargo, pocas personas saben quiénes son los participantes y cómo pueden colaborar con los equipos. ¿Cómo puede resolverse esto?**
+   - Mediante el desarrollo de contenidos relacionados con el programa, mostrando quiénes son los participantes, cómo pueden participar las personas y cómo el programa puede ayudar e integrar a diferentes áreas.
+
+   - Los embajadores pueden intentar informar mejor a las personas de otras áreas, incluso cuando no participan en capacitaciones.
+
+3. **Usted está trabajando en una organización multinacional y todos los años se realizan capacitaciones relacionadas con la ciberseguridad. Sin embargo, esos contenidos llegan en un idioma extranjero y no son accesibles para todas las personas. ¿De qué manera puede un programa de embajadores representar mejor las voces de las personas que trabajan fuera de la sede central?**
+   - El programa de embajadores puede tener como objetivo representar un puente entre la organización y las personas, dando voz para que los participantes cuestionen y representen las particularidades de cada área.
+
+   - Incluso planteando inquietudes y particularidades, los programas de embajadores no pueden tenerse en cuenta al producir contenidos para capacitaciones.
+
+## Seguridad para las Familias
+
+<br>
+
+1. **No siempre es fácil educar a los niños. Incluso estableciendo reglas, pueden acceder a contenidos inapropiados en diferentes lugares. ¿Cómo garantizar que los niños estén protegidos cuando utilizan internet en cualquier lugar?**
+   - Es necesario que los niños incorporen los consejos de seguridad como protección y no como una imposición. Deben entender cómo actuar de forma segura. Así estarán protegidos en cualquier lugar.
+
+   - Es posible aplicar castigos cuando los niños no cumplen las reglas determinadas por los padres.
+
+2. **El mejor momento para que los niños aprendan sobre el uso consciente de la tecnología es cuando el aprendizaje se convierte en parte de su rutina. ¿Por qué la presencia de los padres en este proceso puede ser fundamental?**
+   - De este modo, el responsable puede participar en los momentos en que el niño utiliza los dispositivos, orientando su uso.
+
+   - De esta forma, los padres pueden controlar todo lo que está sucediendo.
+
+3. **Para que los niños aprendan cuáles son las formas más seguras de utilizar internet es necesario mantener un diálogo abierto. ¿Qué pueden hacer los responsables para que esto ocurra?**
+   - Usted puede mostrarse siempre disponible para que pidan ayuda cuando la necesiten. Ya sea cuando se sientan amenazados, reciban contenidos inapropiados o tengan cualquier otro problema, los responsables deben escuchar lo que ocurrió y buscar soluciones. Así los niños pueden sentirse seguros en un espacio sin juicios.
+
+   - Para tener un diálogo abierto con los niños, los responsables pueden supervisar los dispositivos que utilizan y aplicar castigos cuando incumplan las reglas.
+
+## Seguridad de las Aplicaciones
+
+<br>
+
+1. **¿Por qué la seguridad de las aplicaciones puede considerarse una cultura que debe implementarse dentro de su empresa?**
+   - Porque no se refiere únicamente al proceso de desarrollar, lanzar y mantener aplicaciones seguras, sino que también es necesario que las personas se capaciten constantemente para que apliquen las mejores prácticas.
+
+   - Porque determina normas de seguridad para el desarrollo de aplicaciones.
+
+2. **Todos los días utilizamos aplicaciones para realizar muchas tareas, desde transacciones bancarias hasta compras en línea. Todo esto fue creado por manos humanas utilizando código de computadora. Pensando en ello, ¿cuál puede ser el objetivo de la seguridad de las aplicaciones?**
+   - El objetivo principal de la seguridad de las aplicaciones es impedir que los datos queden expuestos a través de vulnerabilidades, así como evitar que permitan el acceso a funcionalidades a personas malintencionadas.
+
+   - La seguridad de las aplicaciones tiene como objetivo crear reglas para equipos que desarrollan aplicaciones.
+
+3. **Aplicar los conceptos de seguridad de las aplicaciones puede ser muy difícil dentro de una organización; sin embargo, pueden garantizar que la aplicación esté completamente segura, cubriendo todas las vulnerabilidades. Esta afirmación es:**
+   - Correcta; los conceptos de seguridad de las aplicaciones pueden garantizar que sean totalmente seguras.
+
+   - Incorrecta, ya que no existen aplicaciones totalmente seguras. Todas ellas pueden ser vulneradas, algunas más fácilmente que otras. Por eso es tan importante aplicar los conceptos de seguridad de las aplicaciones.
+
+## Cómo ser productivo en los estudios
+
+<br>
+
+1. **Muchas veces puede ser difícil dedicar tiempo para enfocarse en los estudios. ¿Cuáles son algunas de las pequeñas acciones que pueden agregarse a su rutina para estudiar con mayor productividad?**
+   - Evitar distracciones, crear un plan de estudios y organizar el tiempo en una agenda son acciones que pueden aportar mayor productividad en los estudios.
+
+   - Estudiar en ambientes concurridos y ruidosos, organizar el tiempo y leer apuntes son las mejores formas de aumentar la productividad en los estudios.
+
+2. **Una de las mejores formas de aprender el contenido es intentar enseñárselo a alguien, o a uno mismo. ¿Cómo puede hacerlo?**
+   - Mientras intento explicar, puedo utilizar ejemplos, leer apuntes y hacer conexiones con otros conceptos relacionados. Además, es posible crear preguntas e intentar redactar respuestas completas, imaginando lo que mi profesor desearía que supiera sobre ese tema.
+
+   - Para explicar el tema que estoy aprendiendo, puedo simplemente leer los apuntes que tomé durante la explicación del profesor.
+
+3. **Los apuntes pueden ayudar a mucha gente a estudiar, pero pueden no ser la mejor forma de aprender. ¿Por qué revisar apuntes no siempre es la mejor forma de comprender el contenido?**
+   - Revisar los apuntes puede ayudar a estudiar, pero es fundamental que ese contenido tenga sentido. Por eso, es importante intentar hacer conexiones con lo que se está leyendo, formular ejemplos y elaborar preguntas y respuestas.
+
+   - Solo leer y releer los textos y apuntes es la mejor manera de fijar lo que se está aprendiendo.
+
+## Sostenibilidad y Gobernanza
+
+<br>
+
+1. **El término ESG (Environmental, Social, and Governance) surgió en 2004, después de que el entonces secretario general de la ONU desafiara a directivos de organizaciones financieras a integrar factores sociales, ambientales y de gobernanza dentro del mercado de capitales. En español, ESG se refiere a las mejores prácticas ambientales, sociales y de gobernanza corporativa. ¿Cómo pueden los criterios ESG mejorar los resultados de una empresa?**
+   - Estos principios pueden orientar a las organizaciones hacia la sostenibilidad, generando muchos impactos positivos.
+
+   - Pensar en cuestiones socioambientales va en contra del lucro, ya que la organización adquiere muchos gastos innecesarios.
+
+2. **Cuando hablamos de los aspectos ambientales, estamos considerando cómo las organizaciones planifican y desarrollan sus acciones alineadas con la sostenibilidad y la preservación de los recursos naturales. ¿Cuáles son los beneficios de la inversión sostenible?**
+   - Al adoptar los criterios ESG, las organizaciones demuestran que están buscando alinearse con las demandas de la sociedad. De este modo, la inversión sostenible puede proteger los recursos naturales e impactar directamente a las comunidades.
+
+   - La inversión sostenible impide la rentabilidad, ya que limita la producción y dificulta el uso de materia prima.
+
+3. **Dentro de la sigla ESG, la letra G se refiere a la gobernanza corporativa. Esto involucra la forma en que una organización está siendo liderada y administrada. ¿Cuáles son algunas características de las organizaciones que siguen los criterios de la letra G?**
+   - Es muy importante que existan políticas anticorrupción, mecanismos de prevención de fraudes y la aplicación de la transparencia. Las organizaciones que cuentan con consejos de administración también deben garantizar un consejo independiente, con representatividad y equidad, y que cuente con libertad de actuación.
+
+   - Es esencial que la organización tenga un consejo de administración que no sea independiente y que esté compuesto únicamente por hombres.
 
 ## Metaverso
 
 <br>
 
-1. **A expressão metaverso tem sido um dos assuntos mais falados do momento. Ela é utilizada para denominar um espaço virtual compartilhado. Quais são algumas das características do metaverso?**
-   - O metaverso mescla o mundo virtual e a realidade aumentada, o que significa que pode ser entendido como uma vivência em um espaço virtual, mas com influências reais. Dessa forma, o metaverso pode ser considerado uma evolução da internet que utilizamos atualmente.
+1. **La expresión metaverso ha sido uno de los temas más comentados del momento. Se utiliza para denominar un espacio virtual compartido. ¿Cuáles son algunas de las características del metaverso?**
+   - El metaverso mezcla el mundo virtual y la realidad aumentada, lo que significa que puede entenderse como una vivencia en un espacio virtual, pero con influencias reales. De este modo, el metaverso puede considerarse una evolución del internet que utilizamos actualmente.
 
-   - Nele, as pessoas poderão viver, comer e ganhar dinheiro, sem precisar sair de casa.
+   - En él, las personas podrán vivir, comer y ganar dinero sin necesidad de salir de casa.
 
-2. **O metaverso pode proporcionar uma experiência totalmente diferente. Ao invés de navegar pela internet através de uma tela, será possível acessá-la por dentro. Como os dispositivos de realidade aumentada seriam usados no metaverso?**
-   - Através de alguns dispositivos, como óculos de realidade virtual, fones de ouvidos e sensores, os usuários poderão acessar um universo virtual que proporciona uma nova realidade.
+2. **El metaverso puede proporcionar una experiencia totalmente diferente. En lugar de navegar por internet a través de una pantalla, será posible acceder a él desde adentro. ¿Cómo se utilizarían los dispositivos de realidad aumentada en el metaverso?**
+   - A través de algunos dispositivos, como gafas de realidad virtual, audífonos y sensores, los usuarios podrán acceder a un universo virtual que proporciona una nueva realidad.
 
-   - Os dispositivos de realidade aumentada devem permitir que as pessoas vivam completamente no mundo virtual, sem precisar se preocupar com o mundo real.
+   - Los dispositivos de realidad aumentada deben permitir que las personas vivan completamente en el mundo virtual sin necesidad de preocuparse por el mundo real.
 
-3. **Nem tudo é perfeito quando falamos do metaverso. Algumas críticas a essas ideias ainda devem ser debatidas. Quais são alguns problemas potenciais com o uso do metaverso?**
-   - Mesmo que esse espaço ainda nem exista, podem surgir muitos dilemas legais e éticos sobre os limites da coleta de informações dos usuários e as formas que esses dados podem ser utilizados. Assim como é possível que surjam questões sobre os limites desse universo virtual.
+3. **No todo es perfecto cuando hablamos del metaverso. Algunas críticas a estas ideas aún deben debatirse. ¿Cuáles son algunos problemas potenciales con el uso del metaverso?**
+   - Aunque este espacio aún ni siquiera exista, pueden surgir muchos dilemas legales y éticos sobre los límites de la recopilación de información de los usuarios y las formas en que esos datos pueden utilizarse. Asimismo, es posible que surjan interrogantes sobre los límites de este universo virtual.
 
-   - De acordo com o que sabemos até agora, o metaverso não possui risco nenhum. Portanto, não existem problemas com o seu uso.
+   - Según lo que sabemos hasta ahora, el metaverso no presenta ningún riesgo. Por lo tanto, no existen problemas con su uso.
 
-## Saúde mental e produtividade
+## Salud mental y productividad
 
 <br>
 
-1. **O cuidado com a saúde mental se tornou constante na vida das pessoas e das empresas. Cada vez mais pessoas estão buscando ajuda profissional para lidar melhor com a sua saúde mental. Quais são os benefícios dos cuidados de saúde mental?**
-   - Cuidar da saúde mental é essencial para que as pessoas se sintam bem para realizar as suas tarefas e atividades diárias. Dessa forma, ter uma alimentação saudável, estabelecer uma rotina, realizar exercícios físicos e organizar o tempo podem ajudar a ter uma vida mais saudável.
+1. **El cuidado de la salud mental se ha vuelto constante en la vida de las personas y las empresas. Cada vez más personas buscan ayuda profesional para manejar mejor su salud mental. ¿Cuáles son los beneficios del cuidado de la salud mental?**
+   - Cuidar la salud mental es esencial para que las personas se sientan bien al realizar sus tareas y actividades diarias. De este modo, mantener una alimentación saludable, establecer una rutina, realizar ejercicio físico y organizar el tiempo pueden ayudar a tener una vida más saludable.
 
-   - A saúde mental só é necessária para quem sofre com transtornos mentais e comportamentais. Por isso, ela não traz benefícios para quem está trabalhando.
+   - La salud mental solo es necesaria para quienes sufren trastornos mentales y conductuales. Por eso, no aporta beneficios para quienes están trabajando.
 
-2. **A pandemia modificou a forma como trabalhamos, o que pode tornar um desafio se manter saudável. Além disso, os transtornos mentais e comportamentais estão se tornando as principais causas de afastamento do trabalho. Como adotar hábitos saudáveis pode ajudar a sua saúde mental?**
-   - Adotar hábitos saudáveis melhoram não apenas a saúde física, mas também a mental. Comer bem, praticar exercícios com frequência, separar momentos de intervalo para se desligar do trabalho. Tudo isso pode ajudar a manter sua saúde mental em dia.
+2. **La pandemia modificó la forma en que trabajamos, lo que puede convertir en un desafío mantenerse saludable. Además, los trastornos mentales y conductuales se están convirtiendo en las principales causas de ausentismo laboral. ¿Cómo puede ayudar a su salud mental el adoptar hábitos saludables?**
+   - Adoptar hábitos saludables mejora no solo la salud física, sino también la mental. Comer bien, practicar ejercicio con frecuencia y separar momentos de pausa para desconectarse del trabajo: todo esto puede ayudar a mantener su salud mental al día.
 
-   - Hábitos saudáveis ajudam somente a saúde física. Para ter uma melhor saúde mental, é preciso ser mais produtivo.
+   - Los hábitos saludables ayudan únicamente a la salud física. Para tener una mejor salud mental, es necesario ser más productivo.
 
-3. **Para que o nosso corpo funcione de maneira ideal, é essencial que estejamos descansados e recuperados. Por que uma boa noite de sono é fundamental?**
-   - Enquanto dormimos, o nosso corpo se recupera e até mesmo alguns hormônios específicos são produzidos. Isso garante que o nosso cérebro funcione da melhor maneira e traz muitos benefícios para nossa saúde.
+3. **Para que nuestro cuerpo funcione de manera óptima, es esencial que estemos descansados y recuperados. ¿Por qué es fundamental una buena noche de sueño?**
+   - Mientras dormimos, nuestro cuerpo se recupera e incluso se producen algunas hormonas específicas. Esto garantiza que nuestro cerebro funcione de la mejor manera y aporta muchos beneficios para nuestra salud.
 
-   - Para dormir melhor, é recomendado deixar a televisão ligada. Isso garante um sono mais profundo, possibilitando uma boa noite de sono.
+   - Para dormir mejor, se recomienda dejar la televisión encendida. Esto garantiza un sueño más profundo, haciendo posible una buena noche de sueño.

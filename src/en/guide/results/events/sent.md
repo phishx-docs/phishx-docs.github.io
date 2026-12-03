@@ -1,31 +1,31 @@
 ---
-title: Enviadas
+title: Sent
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Enviadas
+# Sent
 
-::: tip Mensagens da plataforma
-Você pode visualizar todas as mensagens enviadas, inclusive as internas da plataforma.<br>
-Se tiver dúvidas sobre problemas no envio de uma mensagem, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Platform messages
+You can view all sent messages, including internal platform messages.<br>
+If you have questions about message sending issues, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Visualizar as mensagens enviadas.
+View sent messages.
 
-1. Acessar o menu **Resultados** -> **Eventos** -> **Enviadas**.
+1. Access the **Results** -> **Events** -> **Sent** menu.
 
-   Opcionalmente clicar em **Filtros** para filtrar os resultados.
+   Optionally click **Filters** to filter the results.
 
-   Opcionalmente clicar em **Resultados** para visualizar as estatísticas consolidadas.
+   Optionally click **Results** to view consolidated statistics.
 
-   ![Enviadas](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_sent_01.webp)
+   ![Sent](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_sent_01.webp)
 
-2. Opcionalmente clicar em **...** para expandir as informações.
+2. Optionally click **...** to expand the information.
 
-   ![Enviadas](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_sent_02.webp)
+   ![Sent](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_sent_02.webp)

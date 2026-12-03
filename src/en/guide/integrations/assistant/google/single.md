@@ -1,62 +1,62 @@
 ---
-title: Instalação Manual
+title: Manual Installation
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Workspace
   - Gmail
 ---
 
-# Instalação Manual
+# Manual Installation
 
-::: tip Replicação para outros dispositivos e plataformas
-Após a instalação de um suplemento, ele aparecerá nas demais plataformas de acesso dentro de alguns instantes, como na Web, e posteriormente no aplicativo móvel.
+::: tip Replication to other devices and platforms
+After installing an add-on, it will appear on other access platforms within a few moments, such as on the Web, and later in the mobile app.
 :::
 
-## Resumo
+## Summary
 
-1. Instalar individualmente o suplemento **PhishX Assistant** através do Google Workspace Marketplace. [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
+1. Individually install the **PhishX Assistant** add-on through Google Workspace Marketplace. [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
 
-## Configurações
+## Settings
 
-1. Acessar o **Google Gmail**.
+1. Access **Google Gmail**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_01.png)
 
-2. Na barra lateral da direita, clicar em **+**.
+2. In the right sidebar, click **+**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_02.png)
 
-3. Pesquisar por **PhishX Assistant**.
+3. Search for **PhishX Assistant**.
 
    [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_03.png)
 
-4. Clicar em **Instalação Manual**.
+4. Click **Manual Installation**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_04.png)
 
-5. Clicar em **Continuar**.
+5. Click **Continue**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_05.png)
 
-6. Escolher sua **conta**.
+6. Choose your **account**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_06.png)
 
-7. Nas permissões de acesso, clicar em **Permitir**.
+7. In access permissions, click **Allow**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_07.png)
 
-8. Clicar em **Concluído**.
+8. Click **Done**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_08.png)
 
-9. Na barra lateral direita, clicar no ícone do **PhishX Assistant**.
+9. In the right sidebar, click the **PhishX Assistant** icon.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_10.png)
 
-10. Abrir uma **mensagem** para analisar.
+10. Open a **message** to analyze.
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_11.png)

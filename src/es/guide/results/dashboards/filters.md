@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Filtros
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -12,42 +12,42 @@ tags:
 
 # Filtros
 
-::: tip Configuraciones de la empresa y del usuario
-Puedes salvar las configuraciones para tu usuario o empresa de los filtros para siempre visualizarlas a tu manera.<br>
-Para salvar las configuraciones, acceder: [Configuraciones](../settings/edit_settings)
+::: tip Configuración de la empresa y del usuario
+Puede guardar la configuración de los filtros para su usuario o empresa para visualizarlos siempre a su manera.<br>
+Para guardar la configuración, acceda a: [Configuración](../settings/edit_settings)
 :::
 
-Como filtrar tus indicadores.
+Cómo filtrar sus indicadores.
 
-| Indicador            | Descripción                                                                                                                                                                                        |
-| :------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tipo                 | Filtrar el alcance de los resultados.                                                                                                                                                              |
-| Filtro               | Opciones del filtro del tipo elegido.                                                                                                                                                              |
-| Agrupar Acciones     | Cómo se presentarán los resultados: Directo (por el número de la acción). Ej: 1), Traducido (por el objetivo de la acción. Ej: Entrenamiento) o Etiquetas (por la etiqueta opcional. Ej: Folleto). |
-| Acciones             | Filtrar qué acciones de los resultados.                                                                                                                                                            |
-| Grupos               | Agrupar y segmentar los resultados por información.                                                                                                                                                |
-| Equipo de validación | Incluir o no el equipo de validación en los resultados.                                                                                                                                            |
-| Principais           | Mostrar apenas los resultados principales, agrupando los demás en otros.                                                                                                                           |
-| Tiempo               | Agrupar los resultados por tiempo.                                                                                                                                                                 |
-| Cálculo              | Mostrar los resultados por personas (Único) o totales (Total), donde podrá tener varios resultados por persona.                                                                                    |
-| Interações           | Mostrar cualquier interacción del mensaje como una apertura. Como la acción de apertura puede ser opcional, facilita el gráfico por pasos.                                                         |
-| Tema                 | Cambiar los colores del gráfico.                                                                                                                                                                   |
-| Tipo de Gráfico      | Cambiar el tipo del gráfico.                                                                                                                                                                       |
-| Etiquetas            | Presentar los resultados numéricos en el gráfico.                                                                                                                                                  |
+| Indicador            | Descripción                                                                                                                                                                                    |
+| :------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Tipo                 | Filtrar el alcance de los resultados.                                                                                                                                                          |
+| Filtro               | Opciones de filtro del tipo elegido.                                                                                                                                                           |
+| Agrupar Acciones     | Cómo se mostrarán los resultados: Directo (por el número de la acción. Ej.: 1), Traducido (por el objetivo de la acción. Ej.: Capacitación) o Etiquetas (por la etiqueta opcional. Ej.: Guía). |
+| Acciones             | Filtrar qué acciones se incluyen en los resultados.                                                                                                                                            |
+| Grupos               | Agrupar y segmentar los resultados según la información.                                                                                                                                       |
+| Equipo de Validación | Incluir o no al equipo de validación en los resultados.                                                                                                                                        |
+| Principales          | Mostrar solo los principales resultados, agrupando los demás en otros.                                                                                                                         |
+| Tiempo               | Agrupar los resultados por tiempo.                                                                                                                                                             |
+| Cálculo              | Mostrar los resultados por persona (Único) o totales (Total), donde puede haber múltiples resultados por persona.                                                                              |
+| Interacciones        | Mostrar cualquier interacción a partir del mensaje como apertura. Como la acción de apertura puede ser opcional, facilita el gráfico escalonado.                                               |
+| Tema                 | Cambiar los colores del gráfico.                                                                                                                                                               |
+| Tipo de Gráfico      | Cambiar el tipo de gráfico.                                                                                                                                                                    |
+| Etiquetas            | Mostrar los resultados numéricos en el gráfico.                                                                                                                                                |
 
 ## Tipos y Filtros
 
-| Tipos     | Descrição                                            |
+| Tipos     | Descripción                                          |
 | :-------- | :--------------------------------------------------- |
 | Fecha     | Filtrar el alcance de los resultados por fecha.      |
 | Campaña   | Filtrar el alcance de los resultados por campañas.   |
-| Acciones  | Filtrar el alcance de los resultados acciones.       |
-| Modelo    | Filtrar el alcance de los resultados por modelos.    |
+| Acciones  | Filtrar el alcance de los resultados por acciones.   |
+| Plantilla | Filtrar el alcance de los resultados por plantillas. |
 | Etiquetas | Filtrar el alcance de los resultados por etiquetas.  |
 | Dominio   | Filtrar el alcance de los resultados por dominios.   |
 | Tipo      | Filtrar el alcance de los resultados por tipos.      |
 | Listas    | Filtrar el alcance de los resultados por listas.     |
-| Categoria | Filtrar el alcance de los resultados por categorias. |
+| Categoría | Filtrar el alcance de los resultados por categorías. |
 | Objetivo  | Filtrar el alcance de los resultados por objetivos.  |
 
 ![Filtros](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_03_filters.webp)

@@ -3,38 +3,38 @@ title: Listas de resultados
 tags:
   - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
 # Listas de resultados
 
-::: tip Resultados de tus campañas
-Las listas de resultados ayudan a enviar nuevas campañas a personas que no hicieron un entrenamiento o interactuaron con tu mensaje.
+::: tip Resultados de sus campañas
+Las listas de resultados le ayudan a enviar nuevas campañas a personas que no realizaron una capacitación o interactuaron con su mensaje.
 :::
 
-Gestionar basado en los resultados de la campaña.
+Gestione listas basadas en los resultados de las campañas.
 
-1. Acceder al menú **Personas\* -> **Resultados\*\*.
+1. Acceda al menú **Personas** -> **Resultados**.
 
    ![Resultados](https://cdn.phishx.io/phishx-docs/images/phishx_lists_results_01.webp)
 
-2. Hacer clic en **Nuevo**.
+2. Haga clic en **Nuevo**.
 
 3. En **Nueva Lista**:
 
-   En **Nombre** definir un nombre único para tu lista.
+   En **Nombre**, defina un nombre único para su lista.
 
-   En **Tipo** y **Filtro** definir un alcance para la lista.
+   En **Tipo** y **Filtro**, defina un alcance para la lista.
 
-   Opcionalmente en **Etiquetas** definir etiquetas para categorizar tu lista.
+   Opcionalmente, en **Etiquetas**, defina etiquetas para categorizar su lista.
 
-   En **Acciones Realizadas** e **Acciones No Realizadas** definir qué resultados para tu lista.
+   En **Acciones Realizadas** y **Acciones No Realizadas**, defina qué resultados se incluirán en su lista.
 
-   Opcionalmente en **Días** definir un período máximo de tiempo.
+   Opcionalmente, en **Días**, defina un período máximo de tiempo.
 
-   Opcionalmente en **Cantidad** definir una cantidad mínima de acciones.
+   Opcionalmente, en **Cantidad**, defina una cantidad mínima de acciones.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Nueva Lista](https://cdn.phishx.io/phishx-docs/images/phishx_lists_results_02.webp)

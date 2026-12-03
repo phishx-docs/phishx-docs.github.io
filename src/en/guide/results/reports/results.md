@@ -1,40 +1,40 @@
 ---
 layout: TableLayout-2-25_75
-title: Resultados
+title: Results
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Resultados
+# Results
 
-::: tip Múltiplas identificações por ação
-Cada ação de sua campanha é registrada pelo número dela (Ex: **data.1**) e pelo objetivo (Ex: Treinamento - **data.training**). Saiba mais em: [Ações](../actions)<br>
-Você pode comparar campanhas com objetivos diferentes pelo número da ação, por exemplo a ação inicial (Ex: **data.1**), que representa também a interação da mensagem como um clique em link, será a mesma em campanhas de questionários e treinamentos.<br>
-Se precisar de apoio adicional converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Multiple identifiers per action
+Each action in your campaign is recorded by its number (e.g., **data.1**) and by its objective (e.g., Training - **data.training**). Learn more at: [Actions](../actions)<br>
+You can compare campaigns with different objectives by the action number; for example, the initial action (e.g., **data.1**), which also represents message interaction such as clicking a link, will be the same in quiz and training campaigns.<br>
+If you need additional support, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Descrição das principais informações em seu relatório.
+Description of the main information in your report.
 
-| Resultado           | Descrição                                   |
-| :------------------ | :------------------------------------------ |
-| data.X              | Resultados totais por ação.                 |
-| data_unique.X       | Resultados únicos por ação.                 |
-| data.sent           | Resultados da ação de **Envio**.            |
-| data.open_mail      | Resultados da ação de **Abertura**.         |
-| data.training       | Resultados da ação de **Treinamento**.      |
-| data.closure        | Resultados da ação de **Encerramento**.     |
-| data.quiz           | Resultados da ação de **Questionário**.     |
-| data.web_simulation | Resultados da ação de **Simulação Web**.    |
-| data.document       | Resultados da ação de **Documento**.        |
-| data.redirection    | Resultados da ação de **Redirecionamento**. |
-| data.last           | Resultados da ação final **Última**.        |
-| message.X           | Informações sobre a mensagem.               |
-| target.X            | Informações sobre o alvo da mensagem.       |
-| user.X              | Informações adicionais sobre a pessoa.      |
+| Result              | Description                               |
+| :------------------ | :---------------------------------------- |
+| data.X              | Total results per action.                 |
+| data_unique.X       | Unique results per action.                |
+| data.sent           | Results of the **Sent** action.           |
+| data.open_mail      | Results of the **Open** action.           |
+| data.training       | Results of the **Training** action.       |
+| data.closure        | Results of the **Closure** action.        |
+| data.quiz           | Results of the **Quiz** action.           |
+| data.web_simulation | Results of the **Web Simulation** action. |
+| data.document       | Results of the **Document** action.       |
+| data.redirection    | Results of the **Redirection** action.    |
+| data.last           | Results of the final **Last** action.     |
+| message.X           | Information about the message.            |
+| target.X            | Information about the message target.     |
+| user.X              | Additional information about the person.  |
 
 ![Excel](https://cdn.phishx.io/phishx-docs/images/phishx_results_excel_01.webp)

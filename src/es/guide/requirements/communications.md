@@ -7,7 +7,7 @@ tags:
 
 # Comunicaciones
 
-::: tip Pista
+::: tip Consejo
 Todos los servidores Web de PhishX utilizan certificados SSL.
 :::
 
@@ -15,10 +15,10 @@ Todos los servidores Web de PhishX utilizan certificados SSL.
 
 <br>
 
-| ORIGEN               | DESTINO                  |    SERVICIO     |
-| :------------------- | :----------------------- | :-------------: |
-| PROVEDORES DE PHISHX | USUARIOS                 |        -        |
-| USUÁRIOS             | SERVIDORES WEB DA PHISHX | 443/TCP (HTTPS) |
+| ORIGEN                | DESTINO                  |    SERVICIO     |
+| :-------------------- | :----------------------- | :-------------: |
+| PROVEEDORES DE PHISHX | USUARIOS                 |        -        |
+| USUARIOS              | SERVIDORES WEB DE PHISHX | 443/TCP (HTTPS) |
 
 ## Portal Administrativo (**PhishX**)
 
@@ -28,7 +28,7 @@ Todos los servidores Web de PhishX utilizan certificados SSL.
 | :----------------------- | :----------------------- | :-------------: |
 | USUARIOS ADMINISTRATIVOS | SERVIDORES WEB DE PHISHX | 443/TCP (HTTPS) |
 
-## Portal de los Usuarios (**My PhishX**)
+## Portal de Usuarios (**My PhishX**)
 
 <br>
 

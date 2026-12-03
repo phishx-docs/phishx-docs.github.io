@@ -1,62 +1,62 @@
 ---
 layout: TableLayout-2-25_75
-title: Utilização
+title: Uso
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Workspace
   - Gmail
 ---
 
-# Utilização
+# Uso
 
-::: tip Ajude seu time de segurança
-PhishX Assistant ajuda as pessoas a analisar ameaças e reportá-las à equipe de cibersegurança.
+::: tip Ayude a su equipo de seguridad
+PhishX Assistant ayuda a las personas a analizar amenazas y reportarlas al equipo de ciberseguridad.
 :::
 
 ## Módulos
 
-| Módulo                      | Descrição                                                   |
-| :-------------------------- | :---------------------------------------------------------- |
-| [Informações](#informacoes) | Informações adicionais de certificados e links da mensagem. |
-| [Analisar](#analisar)       | Solicitar análise dos links pela PhishX.                    |
-| [Relatar](#relatar)         | Relatar mensagem suspeita ao seu time de cibersegurança.    |
-| [Baixar](#baixar)           | Baixar o conteúdo ou cabeçalhos da mensagem para análise.   |
+| Módulo                      | Descripción                                                         |
+| :-------------------------- | :------------------------------------------------------------------ |
+| [Información](#informacion) | Información adicional sobre certificados y enlaces del mensaje.     |
+| [Analizar](#analizar)       | Solicitar el análisis de los enlaces por parte de PhishX.           |
+| [Reportar](#reportar)       | Reportar un mensaje sospechoso a su equipo de ciberseguridad.       |
+| [Descargar](#descargar)     | Descargar el contenido o los encabezados del mensaje para análisis. |
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_11.png)
 
-## Informações
+## Información
 
-Você pode obter **informações adicionais** dos links e certificados da mensagem.
+Puede obtener **información adicional** sobre los enlaces y certificados del mensaje.
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_12.png)
 
-## Analisar
+## Analizar
 
-Você pode **solicitar a análise** dos links da mensagem para a **PhishX**.
+Puede **solicitar el análisis** de los enlaces del mensaje a **PhishX**.
 
-Executamos uma **análise na reputação** e **boas práticas de segurança** para recomendar se você deveria **confiar ou não** na mensagem.
+Realizamos un **análisis de reputación** y de **buenas prácticas de seguridad** para recomendarle si debe **confiar o no** en el mensaje.
 
-**Observação**: Esta ação consultará online a PhishX, enviando somente os dados necessários da mensagem.
+**Nota**: Esta acción consultará en línea a PhishX, enviando únicamente los datos necesarios del mensaje.
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_13.png)
 
-## Relatar
+## Reportar
 
-Você pode relatar **mensagens suspeitas** para o seu time analisar.
+Puede reportar **mensajes sospechosos** para que su equipo los analice.
 
-Caso mensagem seja uma **simulação aprovada**, você receberá um **agradecimento especial** por ter identificado e relatado a mensagem.
+Si el mensaje es una **simulación aprobada**, recibirá un **agradecimiento especial** por haber identificado y reportado el mensaje.
 
-**Observação**: Esta ação consultará online a PhishX, enviando somente os dados necessários da mensagem.
+**Nota**: Esta acción consultará en línea a PhishX, enviando únicamente los datos necesarios del mensaje.
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_14.png)
 
-## Baixar
+## Descargar
 
-Para baixar o conteúdo da mensagem no formato HTML, clicar em **Código**.
+Para descargar el contenido del mensaje en formato HTML, haga clic en **Código**.
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_16.png)
 
-Para baixar os cabeçalhos da mensagem no formato JSON, clicar em **Cabeçalhos**.
+Para descargar los encabezados del mensaje en formato JSON, haga clic en **Encabezados**.
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_17.png)

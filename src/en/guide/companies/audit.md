@@ -7,20 +7,20 @@ tags:
 
 # Audit
 
-::: tip Complete audit
-You can access your complete audit directly on the platform, export as a report or access through our API.
+::: tip Full audit
+You can access your complete audit log directly on the platform, export it as a report, or access it through our API.
 :::
 
-Monitor the audit.
+Monitor the audit log.
 
-1. Access the menu **Settings** -> **Companies** -> **Audit**.
+1. Access the **Settings** -> **Companies** -> **Audit** menu.
 
    ![Audit](https://cdn.phishx.io/phishx-docs/images/phishx_companies_audit_01.webp)
 
-2. Filter your audit by **Type** or **Search**.
+2. Filter your audit log by **Type** or in **Search**.
 
    ![Audit](https://cdn.phishx.io/phishx-docs/images/phishx_companies_audit_02.webp)
 
-   Click **...** for more details.
+   Click **...** to view more details.
 
    ![Audit](https://cdn.phishx.io/phishx-docs/images/phishx_companies_audit_03.webp)

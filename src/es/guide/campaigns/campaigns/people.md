@@ -7,15 +7,15 @@ tags:
 
 ## Personas
 
-::: tip Múltiplas listas
-Puedes tener múltiplas listas de contactos como público objetivo de tu campaña.<br>
-PhishX no enviará ningún mensaje duplicado a contactos con la misma dirección de correo electrónico única.
+::: tip Múltiples listas
+Puede tener múltiples listas de contactos como público objetivo de su campaña.<br>
+PhishX no enviará ningún mensaje duplicado a contactos con el mismo correo electrónico único.
 :::
 
 Gestione las listas de contactos.
 
-1. En **Configuraciones** -> **Personas**.
+1. En **Configuración** -> **Personas**.
 
-   Definir cuales listas de contactos recibirán tu campaña.
+   Defina qué listas de contactos recibirán su campaña.
 
    ![Personas](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_people_01.webp)

@@ -36,11 +36,35 @@
       <template #top>
         <!-- EXTRA LAYOUT BEGIN -->
         <style>
-          tr td:nth-child(1), tr th:nth-child(1) {
+          /* 2-column tables */
+          tr td:nth-child(1):nth-last-child(2), tr th:nth-child(1):nth-last-child(2) {
             width: 25%;
           }
-          tr td:nth-child(2), tr th:nth-child(2) {
+          tr td:nth-child(2):nth-last-child(1), tr th:nth-child(2):nth-last-child(1) {
             width: 75%;
+          }
+          /* 3-column tables (e.g. Ordem das Principais Ações, Principais Objetivos das Ações) */
+          tr td:nth-child(1):nth-last-child(3), tr th:nth-child(1):nth-last-child(3) {
+            width: 40%;
+          }
+          tr td:nth-child(2):nth-last-child(2), tr th:nth-child(2):nth-last-child(2) {
+            width: 26%;
+          }
+          tr td:nth-child(3):nth-last-child(1), tr th:nth-child(3):nth-last-child(1) {
+            width: 34%;
+          }
+          /* 4-column tables (e.g. Principais Exemplos de Modelos de Campanhas) */
+          tr td:nth-child(1):nth-last-child(4), tr th:nth-child(1):nth-last-child(4) {
+            width: 22%;
+          }
+          tr td:nth-child(2):nth-last-child(3), tr th:nth-child(2):nth-last-child(3) {
+            width: 20%;
+          }
+          tr td:nth-child(3):nth-last-child(2), tr th:nth-child(3):nth-last-child(2) {
+            width: 25%;
+          }
+          tr td:nth-child(4):nth-last-child(1), tr th:nth-child(4):nth-last-child(1) {
+            width: 33%;
           }
         </style>
         <!-- EXTRA LAYOUT END -->

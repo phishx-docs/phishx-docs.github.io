@@ -1,28 +1,28 @@
 ---
-title: Microsoft Outlook - Cliente
+title: Microsoft Outlook - Client
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Office
   - Outlook
   - 365
 ---
 
-# Microsoft Outlook - Cliente
+# Microsoft Outlook - Client
 
-::: tip Clientes Web e Desktop
-Os clientes Web, Desktop e Novo Desktop tem interfaces diferentes.
+::: tip Web and Desktop Clients
+The Web, Desktop, and New Desktop clients have different interfaces.
 :::
 
-## Configurações
+## Settings
 
-1. Acessar o **Microsoft Outlook**.
+1. Access **Microsoft Outlook**.
 
-2. Escolher uma **mensagem**.
+2. Choose a **message**.
 
-   Clicar no ícone da **PhishX**.
+   Click the **PhishX** icon.
 
-   **Observação: Os clientes Web, Desktop e Novo Desktop tem interfaces diferentes.**
+   **Note: The Web, Desktop, and New Desktop clients have different interfaces.**
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_201.png)
 
@@ -32,4 +32,4 @@ Os clientes Web, Desktop e Novo Desktop tem interfaces diferentes.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_204.png)
 
-3. Clicar em **Fechar** para encerrar o relato da mensagem.
+3. Click **Close** to close the message report.

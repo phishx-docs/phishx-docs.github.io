@@ -2,20 +2,20 @@
 layout: TableLayout-2-25_75
 title: Google Sync
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Workspace
   - Gsuite
 ---
 
-# Sincronização de Contatos da Google
+# Sincronización de Contactos de Google
 
-## Configurações
+## Configuración
 
-1. **Converse com seu time interno** e **escolha a melhor maneira** de configurar sua **Sincronização de Contatos da Google**.
+1. **Converse con su equipo interno** y **elija la mejor manera** de configurar su **Sincronización de Contactos de Google**.
 
-| Método                     | Descrição                  |
-| :------------------------- | :------------------------- |
-| [Configurações](settings/) | Gerencie as configurações. |
+| Método                     | Descripción                  |
+| :------------------------- | :--------------------------- |
+| [Configuración](settings/) | Administre la configuración. |
 
 <br>

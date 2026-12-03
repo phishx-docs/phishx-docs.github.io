@@ -11,11 +11,11 @@ tags:
 
 ## Resumen
 
-1. Acceder **Microsoft 365 Exchange admin center**. [Exchange Admin Center](https://outlook.office365.com/ecp/)
+1. Acceda al **Microsoft 365 Exchange admin center**. [Exchange Admin Center](https://outlook.office365.com/ecp/)
 
-## Configuraciones
+## Configuración
 
-1. Acceder **Microsoft 365 Exchange admin center**.
+1. Acceda al **Microsoft 365 Exchange admin center**.
 
    [Exchange Admin Center](https://outlook.office365.com/ecp/)
 

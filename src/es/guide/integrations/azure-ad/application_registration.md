@@ -1,5 +1,5 @@
 ---
-title: Registro de aplicaciones
+title: Registros de aplicaciones
 tags:
   # - Integraciones
   - Microsoft
@@ -7,100 +7,100 @@ tags:
   - AD
 ---
 
-# Registro de Aplicaciones
+# Registros de aplicaciones
 
 ## Resumen
 
-1. Crear un nuevo Registro de Aplicaciones. [Registro de Aplicaciones](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps)
+1. Crear un nuevo Registro de Aplicaciones. [Registros de aplicaciones](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps)
 
-2. Copiar tus **arrendatario**, **id del cliente** y **secreto del cliente**.
+2. Copiar su **inquilino**, **id. de cliente** y **secreto de cliente**.
 
-## Configuraciones
+## Configuración
 
-1. Acceder **Registro de Aplicaciones**.
+1. Acceder a **Registros de aplicaciones**.
 
-   [Registro de Aplicaciones](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps)
+   [Registros de aplicaciones](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps)
 
-   ![Registro de Aplicaciones](https://cdn.phishx.io/phishx-docs/images/azure_ad_03.webp)
+   ![Registros de aplicaciones](https://cdn.phishx.io/phishx-docs/images/azure_ad_03.webp)
 
-2. Hacer clic en **Nuevo Registro**.
+2. Hacer clic en **Nuevo registro**.
 
 3. En **Registrar una aplicación**:
 
-   En **Nombre** insertar **PhishX**.
+   En **Nombre**, ingresar **PhishX**.
 
-   En **Tipos de cuenta con soporte** seleccionar **Cuentas solamente en este directorio organizacional (... solamente - arrendatario único)**.
+   En **Tipos de cuenta admitidos**, seleccionar **Solo cuentas de este directorio organizativo (... solo: inquilino único)**.
 
-   En **URI de redirección (opcional)** insertar tu **URL de PhishX**: **https://mi_subdominio.phishx.io/azuread**.
+   En **URI de redirección (opcional)**, ingresar su **URL de PhishX**: **https://mi_subdominio.phishx.io/azuread**.
 
    Hacer clic en **Registrar**.
 
-   ![Nuevo Registro](https://cdn.phishx.io/phishx-docs/images/azure_ad_04.webp)
+   ![Nuevo registro](https://cdn.phishx.io/phishx-docs/images/azure_ad_04.webp)
 
-4. Editar tu **Aplicação PhishX**.
+4. Editar su **Aplicación PhishX**.
 
    ![Aplicación PhishX](https://cdn.phishx.io/phishx-docs/images/azure_ad_05.webp)
 
-5. En **Visión general**:
+5. En **Información general**:
 
-   Copia tu **ID de la aplicación (cliente)**.
+   Copiar su **Id. de aplicación (cliente)**.
 
-   Copia tu **ID del diretório (arrendatario)**.
+   Copiar su **Id. de directorio (inquilino)**.
 
-   ![Visión general](https://cdn.phishx.io/phishx-docs/images/azure_ad_06.webp)
+   ![Información general](https://cdn.phishx.io/phishx-docs/images/azure_ad_06.webp)
 
 6. En **Marca**:
 
-   En **Nombre** insertar **PhishX**.
+   En **Nombre**, ingresar **PhishX**.
 
-   En **URL de la Página inicial** insertar **https://www.phishx.io/**.
+   En **URL de la página principal**, ingresar **https://www.phishx.io/**.
 
-   En **URL de los términos de servicio** insertar **https://terms.phishx.io/**.
+   En **URL de los términos de servicio**, ingresar **https://terms.phishx.io/**.
 
-   En **URL de la declaración de privacidad** insertar **https://terms.phishx.io/**.
+   En **URL de la declaración de privacidad**, ingresar **https://terms.phishx.io/**.
 
-   Hacer clic en **Salvar**.
+   Hacer clic en **Guardar**.
 
    ![Marca](https://cdn.phishx.io/phishx-docs/images/azure_ad_07.webp)
 
 7. En **Autenticación**:
 
-   En **URL de logout** insertar tu **URL de PhishX**: **https://mi_subdominio.phishx.io/azuread**.
+   En **URL de cierre de sesión**, ingresar su **URL de PhishX**: **https://mi_subdominio.phishx.io/azuread**.
 
-   En **Concesión implícita** seleccionar **tokens de ID**.
+   En **Concesión implícita**, seleccionar **Tokens de id.**.
 
-   Hacer clic en **Salvar**.
+   Hacer clic en **Guardar**.
 
    ![Autenticación](https://cdn.phishx.io/phishx-docs/images/azure_ad_08.webp)
 
-8. En **Certificados y Secretos**:
+8. En **Certificados y secretos**:
 
-   Hacer clic en **Nuevo secreto del cliente**.
+   Hacer clic en **Nuevo secreto de cliente**.
 
-   ![Certificados y Secretos](https://cdn.phishx.io/phishx-docs/images/azure_ad_09.webp)
+   ![Certificados y secretos](https://cdn.phishx.io/phishx-docs/images/azure_ad_09.webp)
 
-   En **Descripción** insertar **PhishX**.
+   En **Descripción**, ingresar **PhishX**.
 
-   En**Expira** seleccionar **En 1 año**.
-
-   Hacer clic en **Agregar**.
-
-   ![Certificados y Secretos](https://cdn.phishx.io/phishx-docs/images/azure_ad_10.webp)
-
-   Copiar tu **Secreto del Cliente**.
-
-   ![Certificados y Secretos](https://cdn.phishx.io/phishx-docs/images/azure_ad_11.webp)
-
-9. En **Configuración de Token**:
-
-   Hacer clic en **Agregar reivindicación opcional**.
-
-   ![Configuración de Token](https://cdn.phishx.io/phishx-docs/images/azure_ad_12.webp)
-
-   En **Tipo del token** seleccionar **ID**.
-
-   En **Reivindicación** seleccionar **correo electrónico**, **given_name**, **family_name**, **sid** y **upn**.
+   En **Expira**, seleccionar **En 1 año**.
 
    Hacer clic en **Agregar**.
 
-   ![Configuración de Token](https://cdn.phishx.io/phishx-docs/images/azure_ad_13.webp)
+   ![Certificados y secretos](https://cdn.phishx.io/phishx-docs/images/azure_ad_10.webp)
+
+   Copiar su **Secreto de cliente**.
+
+   ![Certificados y secretos](https://cdn.phishx.io/phishx-docs/images/azure_ad_11.webp)
+
+9. En **Configuración de token**:
+
+   Hacer clic en **Agregar notificación opcional**.
+
+   ![Configuración de token](https://cdn.phishx.io/phishx-docs/images/azure_ad_12.webp)
+
+   En **Tipo de token**, seleccionar **Id.**.
+
+   En **Notificación**, seleccionar **email**, **given_name**, **family_name**, **sid** y **upn**.
+
+   Hacer clic en **Agregar**.
+
+   ![Configuración de token](https://cdn.phishx.io/phishx-docs/images/azure_ad_13.webp)

@@ -8,7 +8,7 @@ tags:
 # Communications
 
 ::: tip Tip
-All PhishX Web Servers uses SSL Certificates.
+All PhishX Web servers use SSL certificates.
 :::
 
 ## Campaigns (**Messages**)
@@ -20,13 +20,13 @@ All PhishX Web Servers uses SSL Certificates.
 | PHISHX PROVIDERS | USERS              |        -        |
 | USERS            | PHISHX WEB SERVERS | 443/TCP (HTTPS) |
 
-## Administration Portal (**PhishX**)
+## Administrative Portal (**PhishX**)
 
 <br>
 
-| SOURCE      | DESTINATION        |     SERVICE     |
-| :---------- | :----------------- | :-------------: |
-| ADMIN USERS | PHISHX WEB SERVERS | 443/TCP (HTTPS) |
+| SOURCE               | DESTINATION        |     SERVICE     |
+| :------------------- | :----------------- | :-------------: |
+| ADMINISTRATIVE USERS | PHISHX WEB SERVERS | 443/TCP (HTTPS) |
 
 ## Users Portal (**My PhishX**)
 

@@ -4,7 +4,7 @@ title: Resumen
 tags:
   - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
@@ -21,10 +21,10 @@ Gestionar listas, contactos y archivos.
 | [Listas](lists/)           | Gestionar listas de contactos.                                                     |
 | [Almacenamiento](storage/) | Gestionar los archivos de las listas.                                              |
 | [Contactos](contacts/)     | Gestionar todos los contactos.                                                     |
-| [Dinámica](dynamic/)       | Gestionar listas basadas en reglas de negocios.                                    |
+| [Dinámica](dynamic/)       | Gestionar listas basadas en reglas de negocio.                                     |
 | [Inteligente](smart/)      | Gestionar qué atributos de los contactos serán monitoreados en listas automáticas. |
-| [Resultados](results/)     | Gestionar listas basadas en resultados de las campañas.                            |
-| [Exclusiones](exclusions/) | contactos que fueron excluidos en el entorno.                                      |
+| [Resultados](results/)     | Gestionar listas basadas en los resultados de las campañas.                        |
+| [Exclusiones](exclusions/) | Gestionar los contactos que fueron excluidos en el entorno.                        |
 
 <br>
 

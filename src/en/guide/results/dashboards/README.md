@@ -1,35 +1,35 @@
 ---
 layout: TableLayout-2-25_75
-title: Resumo
+title: Summary
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Resumo
+# Summary
 
-Visualizar os resultados em painéis e indicadores.
+View the results in dashboards and indicators.
 
-| Painel                              | Descrição                                                                                                         |
-| :---------------------------------- | :---------------------------------------------------------------------------------------------------------------- |
-| [Tipos de indicadores](charts)      | Opções para visualizar os seus indicadores.                                                                       |
-| [Filtros](filters)                  | Como filtrar os seus indicadores.                                                                                 |
-| [Mudar os indicadores](change_kpis) | Como mudar o layout de seus indicadores.                                                                          |
-| [Exportar](export)                  | Como exportar os seus indicadores.                                                                                |
-| [Drilldown](drilldown)              | Como fazer o drilldown em seus indicadores.                                                                       |
-| [Mudar o grupo](change_group)       | Como mudar o grupo do seus indicadores.                                                                           |
-| [Principal](main)                   | Painel com os principais indicadores.                                                                             |
-| [Tempo real](realtime)              | Painel para acompanhamento de resultados em tempo real.                                                           |
-| [Grupos](groups)                    | Painel para comparar resultados com o histórico da empresa e global.                                              |
-| [Respostas](answers)                | Painel com todas as respostas dos usuários para os feedbacks, pesquisas, aceite de políticas e demais interações. |
-| [Eventos](events)                   | Painel para o drilldown dos eventos do painel principal.                                                          |
-| [Dispositivos](devices)             | Painel com os indicadores dos dispositivos das pessoas.                                                           |
-| [Localidades](locations)            | Painel com os indicadores das localidades das pessoas.                                                            |
-| [Segurança](security)               | Painel com os riscos tecnológicos nos dispositivos.                                                               |
-| [Others](others)                    | Demais painéis e indicadores.                                                                                     |
+| Dashboard                        | Description                                                                                        |
+| :------------------------------- | :------------------------------------------------------------------------------------------------- |
+| [Indicator types](charts)        | Options for viewing your indicators.                                                               |
+| [Filters](filters)               | How to filter your indicators.                                                                     |
+| [Change indicators](change_kpis) | How to change the layout of your indicators.                                                       |
+| [Export](export)                 | How to export your indicators.                                                                     |
+| [Drilldown](drilldown)           | How to drill down into your indicators.                                                            |
+| [Change group](change_group)     | How to change the group of your indicators.                                                        |
+| [Main](main)                     | Dashboard with the main indicators.                                                                |
+| [Real-time](realtime)            | Dashboard for monitoring results in real time.                                                     |
+| [Groups](groups)                 | Dashboard for comparing results with your company's historical average and the global average.     |
+| [Answers](answers)               | Dashboard with all user answers for feedback, surveys, policy acceptances, and other interactions. |
+| [Events](events)                 | Dashboard for drilling down into events from the main dashboard.                                   |
+| [Devices](devices)               | Dashboard with indicators for people's devices.                                                    |
+| [Locations](locations)           | Dashboard with indicators for people's locations.                                                  |
+| [Security](security)             | Dashboard with technological risks on devices.                                                     |
+| [Others](others)                 | Other dashboards and indicators.                                                                   |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_menu_02_dashboards.webp)

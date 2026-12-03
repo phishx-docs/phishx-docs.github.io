@@ -1,29 +1,29 @@
 ---
-title: Mensagens Individuais
+title: Individual Messages
 tags:
-  - Integrações
+  - Integrations
   - Slack
-  - Usuários
+  - Users
 ---
 
-# Mensagens Individuais
+# Individual Messages
 
-::: tip Campanhas para o Slack
-Você pode enviar normalmente campanhas tradicionais com trilhas de conhecimento para o seu ambiente do Slack.
+::: tip Campaigns for Slack
+You can normally send traditional campaigns with learning paths to your Slack environment.
 :::
 
-Enviar mensagem para um usuário do Slack.
+Send a message to a Slack user.
 
-1. Acessar o menu **Configurações** -> **Integrações** -> **Slack** -> **Usuários**.
+1. Access the **Settings** -> **Integrations** -> **Slack** -> **Users** menu.
 
-2. No menu do **Usuário**.
+2. In the **User** menu.
 
-   Clicar **Enviar**.
+   Click **Send**.
 
-   ![Usuários](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_users_02.webp)
+   ![Users](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_users_02.webp)
 
-3. Enviar uma mensagem individual.
+3. Send an individual message.
 
-   Clicar **Enviar**.
+   Click **Send**.
 
-   ![Usuários](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_users_03.webp)
+   ![Users](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_users_03.webp)

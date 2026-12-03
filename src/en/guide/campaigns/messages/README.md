@@ -12,15 +12,15 @@ tags:
 You can resend any message if necessary.
 :::
 
-Manage outgoing messages.
+Manage sent messages.
 
 | Action               | Description                 |
 | :------------------- | :-------------------------- |
 | View                 | View the message.           |
 | [Edit](edit_message) | Edit the message.           |
 | Disable              | Disable the message.        |
-| Delete               | Delete the message.         |
-| Delete all           | Remove all unsent messages. |
+| Remove               | Remove the message.         |
+| Remove all           | Remove all unsent messages. |
 
 <br>
 
@@ -28,7 +28,7 @@ Manage outgoing messages.
 
 ## View Message
 
-1. Access the menu **Campaigns** -> **Messages**.
+1. Access the **Campaigns** -> **Messages** menu.
 
 2. In the **Message** menu.
 
@@ -36,6 +36,6 @@ Manage outgoing messages.
 
    ![View](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_messages_03.webp)
 
-   Optionally click to expand in full screen.
+   Optionally, click to expand to full screen.
 
    ![View](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_messages_04.webp)

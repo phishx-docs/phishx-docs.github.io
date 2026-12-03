@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Otros
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -12,7 +12,7 @@ tags:
 
 # Otros
 
-Otros paneles y indicadores.
+Otros paneles e indicadores.
 
 ## Puntuación de salud
 
@@ -64,7 +64,7 @@ INTRO
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_benchmarking_01.webp)
 
-## Historia
+## Historial
 
 INTRO
 

@@ -1,26 +1,26 @@
 ---
-title: Dispositivos
+title: Devices
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Dispositivos
+# Devices
 
-::: tip Relatórios detalhados
-Caso precise analisar com detalhes as centenas ou milhares de resultados de suas campanhas, recomendamos exportar um dos nossos relatórios detalhados. Saiba mais em: [Relatórios](../reports/)
+::: tip Detailed reports
+If you need to analyze the hundreds or thousands of results from your campaigns in detail, we recommend exporting one of our detailed reports. Learn more at: [Reports](../reports/)
 :::
 
-Visualizar os principais dispositivos.
+View top devices.
 
-1. Acessar o menu **Resultados** -> **Eventos** -> **Dispositivos**.
+1. Access the **Results** -> **Events** -> **Devices** menu.
 
-   Opcionalmente clicar em **Filtros** para filtrar os resultados.
+   Optionally click **Filters** to filter the results.
 
-   Opcionalmente clicar em **...** para expandir as informações.
+   Optionally click **...** to expand the information.
 
-   ![Dispositivos](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_devices_01.webp)
+   ![Devices](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_devices_01.webp)

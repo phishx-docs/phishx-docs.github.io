@@ -4,7 +4,7 @@ title: Resumen
 tags:
   - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
@@ -12,15 +12,15 @@ tags:
 
 Gestionar listas de contactos.
 
-## Ações
+## Acciones
 
 <br>
 
 | Acción                            | Descripción                                             |
 | :-------------------------------- | :------------------------------------------------------ |
 | Contactos                         | Visualizar los contactos de una lista.                  |
-| [Agregar contactos](add_contacts) | Agregar manualmente contactos a una lista.              |
-| [Editar]()                        | Editar las informaciones de una lista.                  |
+| [Agregar contactos](add_contacts) | Agregar contactos manualmente a una lista.              |
+| [Editar](<>)                      | Editar la información de una lista.                     |
 | [Lista aleatoria](random)         | Generar nuevas listas aleatorias a partir de una lista. |
 | [Exportar](export)                | Exportar los contactos de una lista.                    |
 | Deshabilitar                      | Deshabilitar una lista.                                 |

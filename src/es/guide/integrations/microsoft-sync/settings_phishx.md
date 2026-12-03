@@ -1,48 +1,48 @@
 ---
-title: Microsoft Sync - Configurações na PhishX
+title: Microsoft Sync - Configuración en PhishX
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Sincronização de Contatos da Microsoft - Configurações na PhishX
+# Sincronización de Contactos de Microsoft - Configuración en PhishX
 
-## Configurações
+## Configuración
 
-1. Acessar o seu ambiente **PhishX**. [PhishX](https://phishx.phishx.io/).
+1. Acceder a su entorno **PhishX**. [PhishX](https://phishx.phishx.io/).
 
-   OBS: Alterar **subdomain** pelo subdomínio do seu ambiente PhishX.
+   NOTA: Reemplazar **subdomain** por el subdominio de su entorno PhishX.
 
-2. Ir em **Pessoas** e **Sincronia**.
+2. Ir a **Personas** y **Sincronización**.
 
-   Ir em **Microsoft**.
+   Ir a **Microsoft**.
 
-   Caso não tenha sido concluído com sucesso, as informações iniciais estarão indisponíveis.
+   En caso de que no se haya completado con éxito, la información inicial no estará disponible.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_301.png)
 
-   Caso tenha sido concluído com sucesso, as informações iniciais estarão disponíveis.
+   En caso de que se haya completado con éxito, la información inicial estará disponible.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_302.png)
 
-3. (Opcionalmente) Clicar em **Ações** e **Verificar** para validar suas configurações.
+3. (Opcional) Hacer clic en **Acciones** y **Verificar** para validar su configuración.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_311.png)
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_312.png)
 
-4. Clicar em **Ações** e **Importar** para fazer a sincronia inicial.
+4. Hacer clic en **Acciones** e **Importar** para realizar la sincronización inicial.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_303.png)
 
-   OBS: A sincronia pode levar um tempo de acordo com o tamanho do ambiente e quantidade de usuários, domínios e grupos.
+   NOTA: La sincronización puede demorar un tiempo según el tamaño del entorno y la cantidad de usuarios, dominios y grupos.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_304.png)
 
-5. Após a sincronia inicial, clicar em **Ações** e **Editar** para escolher domínios, grupos e frequência de sincronização.
+5. Después de la sincronización inicial, hacer clic en **Acciones** y **Editar** para elegir dominios, grupos y frecuencia de sincronización.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_305.png)
 
@@ -52,20 +52,20 @@ tags:
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_308.png)
 
-6. Clicar em **Ações** e **Atualizar Listas** para gerar as listas baseadas nas configurações de domínios e grupos.
+6. Hacer clic en **Acciones** y **Actualizar Listas** para generar las listas basadas en la configuración de dominios y grupos.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_314.png)
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_310.png)
 
-   OBS: A sincronia pode levar um tempo de acordo com o tamanho do ambiente e quantidade de usuários, domínios e grupos.
+   NOTA: La sincronización puede demorar un tiempo según el tamaño del entorno y la cantidad de usuarios, dominios y grupos.
 
-7. Ir em **Pessoas** e **Listas**.
+7. Ir a **Personas** y **Listas**.
 
-   Filtrar por nome: **Microsoft -**
+   Filtrar por nombre: **Microsoft -**
 
-   Visualizar as listas sincronizadas.
+   Visualizar las listas sincronizadas.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_313.png)
 
-   OBS: Em ambientes com múltiplas organizações, opcionalmente após a seleção de domínios e grupos, você pode excluir a lista geral "Microsoft - All".
+   NOTA: En entornos con múltiples organizaciones, opcionalmente después de seleccionar dominios y grupos, puede eliminar la lista general "Microsoft - All".

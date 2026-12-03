@@ -1,19 +1,19 @@
 ---
-title: Canais do Slack
+title: Slack Channels
 tags:
-  - Integrações
+  - Integrations
   - Slack
-  - Canais
+  - Channels
 ---
 
-# Canais do Slack
+# Slack Channels
 
-::: tip Teste de mensagem
-Você pode enviar mensagens para qualquer usuário direto na plataform. Para saber mais: [Mensagem](message)
+::: tip Test message
+You can send messages to any user directly from the platform. To learn more: [Message](message)
 :::
 
-Visualizar os canais do Slack.
+View Slack channels.
 
-1. Acessar o menu **Configurações** -> **Integrações** -> **Slack** -> **Canias**.
+1. Access the **Settings** -> **Integrations** -> **Slack** -> **Channels** menu.
 
-   ![Usuários](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_channels_01.webp)
+   ![Users](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_channels_01.webp)

@@ -2,7 +2,7 @@
 layout: TableLayout-2-25_75
 title: Google Gmail
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Workspace
   - Gmail
@@ -10,27 +10,27 @@ tags:
 
 # Google Gmail
 
-::: tip Ajude seu time de segurança
-PhishX Assistant ajuda as pessoas a analisar ameaças e reportá-las à equipe de cibersegurança.
+::: tip Ayude a su equipo de seguridad
+PhishX Assistant ayuda a las personas a analizar amenazas y reportarlas al equipo de ciberseguridad.
 :::
 
-## Resumo
+## Resumen
 
-1. **Converse com seu time interno** e **escolha a melhor maneira** de configurar seu complemento **PhishX Assistant**.
+1. **Converse con su equipo interno** y **elija la mejor manera** de configurar su complemento **PhishX Assistant**.
 
    [Google Workspace Add-ons](https://workspace.google.com/products/add-ons/)
 
    [Google Workspace Marketplace](https://workspace.google.com/marketplace/)
 
-| Método                      | Descrição                                                                                   |
-| :-------------------------- | :------------------------------------------------------------------------------------------ |
-| [Pessoal](single/)          | Cada pessoa pode adicionar o complemento manualmente.                                       |
-| [Global](global/)           | O administrador pode disponibilizar e instalar automaticamente para todos os colaboradores. |
-| [Requisitos](requirements/) | Requisitos para utilizar o complemento.                                                     |
-| [Utilização](user/)         | Como usar o complemento.                                                                    |
+| Método                      | Descripción                                                                                   |
+| :-------------------------- | :-------------------------------------------------------------------------------------------- |
+| [Personal](single/)         | Cada persona puede agregar el complemento manualmente.                                        |
+| [Global](global/)           | El administrador puede habilitarlo e instalarlo automáticamente para todos los colaboradores. |
+| [Requisitos](requirements/) | Requisitos para utilizar el complemento.                                                      |
+| [Uso](user/)                | Cómo usar el complemento.                                                                     |
 
 <br>
 
-2. **Verifique seu complemento** no Google Gmail.
+2. **Verifique su complemento** en Google Gmail.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_11.png)

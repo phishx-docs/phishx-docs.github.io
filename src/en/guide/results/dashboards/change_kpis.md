@@ -1,49 +1,49 @@
 ---
 layout: TableLayout-2-25_75
-title: Mudar os indicadores
+title: Change indicators
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Mudar os indicadores
+# Change indicators
 
-::: tip Múltiplos tipos e layout
-Você pode customizar os tipos, cores e etiquetas de dados dos resultados.<br>
-Além disso, você pode exportar o indicador para trabalhar na sua ferramenta interna.<br>
-Se precisar de tipo de indicador diferente, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Multiple types and layouts
+You can customize the types, colors, and data labels of the results.<br>
+In addition, you can export the indicator to work with it in your internal tool.<br>
+If you need a different indicator type, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Como mudar o layout de seus indicadores.
+How to change the layout of your indicators.
 
-| Indicador       | Descrição                                      |
-| :-------------- | :--------------------------------------------- |
-| Tema            | Mudar as cores do gráfico.                     |
-| Tipo de Gráfico | Mudar o tipo do gráfico.                       |
-| Etiquetas       | Apresentar os resultados numéricos no gráfico. |
+| Indicator  | Description                             |
+| :--------- | :-------------------------------------- |
+| Theme      | Change the chart colors.                |
+| Chart Type | Change the chart type.                  |
+| Labels     | Display numerical results on the chart. |
 
-1. Em qualquer painel.
+1. In any dashboard.
 
-   Expandir os **Filtros**.
+   Expand **Filters**.
 
-2. Em **Tema**.
+2. In **Theme**.
 
-   Escolher as cores dos gráficos.
+   Select the chart colors.
 
-   ![Indicadores](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_07_change_theme.webp)
+   ![Indicators](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_07_change_theme.webp)
 
-3. Em **Tipo de Gráfico**.
+3. In **Chart Type**.
 
-   Escolher o tipo de gráfico.
+   Select the chart type.
 
-   ![Indicadores](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_09_change_type.webp)
+   ![Indicators](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_09_change_type.webp)
 
-4. Em **Etiqueta de Dados**.
+4. In **Data Label**.
 
-   Escolher se mostrará as etiquetas de dados.
+   Choose whether to display data labels.
 
-   ![Indicadores](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_10_change_labels.webp)
+   ![Indicators](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_10_change_labels.webp)

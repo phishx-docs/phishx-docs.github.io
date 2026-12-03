@@ -1,56 +1,56 @@
 ---
-title: Instalação Global
+title: Instalación Global
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Workspace
   - Gmail
 ---
 
-# Instalação Global
+# Instalación Global
 
-::: tip Abordagem recomendada
-Abordagem recomendada para a implantação de complementos é segmentar em fases, distribuindo inicialmente para um pequeno conjunto de membros do departamento de TI, e após avalar os resultados, continuar com outros departamentos e adoção completa para todos os usuários.
+::: tip Enfoque recomendado
+El enfoque recomendado para la implementación de complementos es segmentar en fases, distribuyendo inicialmente a un pequeño grupo de miembros del departamento de TI y, después de evaluar los resultados, continuar con otros departamentos y la adopción completa para todos los usuarios.
 :::
 
-## Resumo
+## Resumen
 
-1. Instalar para todo o domínio o complemento **PhishX Assistant** através do Google Workspace Marketplace. [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
+1. Instale para todo el dominio el complemento **PhishX Assistant** a través de Google Workspace Marketplace. [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
 
-## Configurações
+## Configuración
 
-1. Acessar o **Google Gmail**.
+1. Acceda a **Google Gmail**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_01.png)
 
-2. Na barra lateral da direita, clicar em **+**.
+2. En la barra lateral derecha, haga clic en **+**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_02.png)
 
-3. Pesquisar por **PhishX Assistant**.
+3. Busque **PhishX Assistant**.
 
    [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_03.png)
 
-4. Clicar em **Instalação para todo o domínio**.
+4. Haga clic en **Instalación para todo el dominio**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_04.png)
 
-5. Clicar em **Continuar**.
+5. Haga clic en **Continuar**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_18.png)
 
-   **Observação**: a replicação para todos os usuários pode demorar algumas horas.
+   **Nota**: La replicación para todos los usuarios puede tardar algunas horas.
 
-6. Nas permissões de acesso, aceitar os **termos**.
+6. En los permisos de acceso, acepte los **términos**.
 
-   Clicar em **Permitir**.
+   Haga clic en **Permitir**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_19.png)
 
-7. Verificar o status do complemento **PhishX Assistant**.
+7. Verifique el estado del complemento **PhishX Assistant**.
 
    ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_20.png)
 
-8. Notifique os usuários que um novo aplicativo será disponibilizado no Google Gmail.
+8. Notifique a los usuarios que una nueva aplicación estará disponible en Google Gmail.

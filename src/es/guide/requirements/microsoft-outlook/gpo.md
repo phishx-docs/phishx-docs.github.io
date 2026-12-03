@@ -13,27 +13,27 @@ tags:
 
 ## Resumen
 
-1. **Configurar** e **implementar** una nueva política del Outlook.
+1. **Configurar** e **implementar** una nueva política de Outlook.
 
-## Configuraciones
+## Configuración
 
-1. **Abra** tu **Política de Grupo**.
+1. **Abra** su **Política de Grupo**.
 
-2. **Importar** modelo del Outlook.
+2. **Importe** la plantilla de Outlook.
 
-   Elige el alcance del usuario.
+   Elija el alcance del usuario.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_gpo_safe_senders_list_01.jpg)
 
-3. **Configura** tu nueva política del Outlook..
+3. **Configure** su nueva política de Outlook.
 
-| Política                                                                                                                            | Configuraciones                                                                                                                                                                  |
-| :---------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Reemplazar o adjuntar la lista de importación de bsura electronica                                                                  | Categoria: Basura electronica<br>Camino: Microsoft Outlook 2016\Outlook Options\Preferencias\Basura electronica<br>Configuraciones: no configuradas (Estandar es adjuntar)       |
-| Especifica la ruta a la lista de Remitentes Confiables                                                                              | Categoria: Basura electronica<br>Camino: Microsoft Outlook 2016\Outlook Options\Preferencias\Basura electronica<br>Configuraciones: Habilitado (Tu Camino local)                 |
-| Activador para aplicar la configuración de la lista de correo no deseado                                                            | Categoria: Basura electronica<br>Camino: Microsoft Outlook 2016\Outlook Options\Preferencias\Basura electronica<br>Configuraciones: Habilitado                                   |
-| Bajar automaticamente contenido para correo electrónico de personas en la categoría Listas de remitentes y destinatarios confiables | Categoria: Automatic Picture Download Configuraciones<br>Camino: Microsoft Outlook 2016\Seguridad\Configuraciones de download automático de imaje<br>Configuraciones: Habilitado |
+| Política                                                                                                                       | Configuración                                                                                                                                                                                                |
+| :----------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sobrescribir o anexar lista de importación de correo no deseado                                                                | Categoría: Correo electrónico no deseado<br>Ruta: Microsoft Outlook 2016\Opciones de Outlook\Preferencias\Correo electrónico no deseado<br>Configuración: No configurada (El valor predeterminado es anexar) |
+| Especificar la ruta de acceso a la lista de Remitentes seguros                                                                 | Categoría: Correo electrónico no deseado<br>Ruta: Microsoft Outlook 2016\Opciones de Outlook\Preferencias\Correo electrónico no deseado<br>Configuración: Habilitada (Su ruta local)                         |
+| Desencadenador para aplicar la configuración de la lista de correo electrónico no deseado                                      | Categoría: Correo electrónico no deseado<br>Ruta: Microsoft Outlook 2016\Opciones de Outlook\Preferencias\Correo electrónico no deseado<br>Configuración: Habilitada                                         |
+| Descargar contenido automáticamente para el correo electrónico de personas de las listas de remitentes y destinatarios seguros | Categoría: Configuración de descarga automática de imágenes<br>Ruta: Microsoft Outlook 2016\Seguridad\Configuración de descarga automática de imágenes<br>Configuración: Habilitada                          |
 
 <br>
 
-4. **Prueba** tu política y **distribuya** en tu entorno.
+4. **Pruebe** su política y **distribúyala** en su entorno.

@@ -11,11 +11,11 @@ tags:
 
 ## Resumen
 
-1. Acceder al **Microsoft Azure Active Directory**. [Microsoft Azure Active Directory](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/Overview)
+1. Acceder a **Microsoft Azure Active Directory**. [Microsoft Azure Active Directory](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/Overview)
 
-## Configuraciones
+## Configuración
 
-1. Acceder al **Microsoft Azure Active Directory**.
+1. Acceder a **Microsoft Azure Active Directory**.
 
    [Microsoft Azure Active Directory](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/Overview)
 

@@ -2,7 +2,7 @@
 layout: TableLayout-2-25_75
 title: Requisitos
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Workspace
   - Gmail
@@ -10,28 +10,28 @@ tags:
 
 # Requisitos
 
-::: tip Apenas clientes oficiais
-Os complementos do Google Workspace só funcionam em clientes oficiais da Google. Em linhas gerais, qualquer versão do Google Gmail tende a funcionar.
+::: tip Solo clientes oficiales
+Los complementos de Google Workspace solo funcionan en clientes oficiales de Google. En términos generales, cualquier versión de Google Gmail suele funcionar.
 :::
 
-1. Verifique se o seu aplicativo **Gmail** é suportado oficialmente pela Google.
+1. Verifique si su aplicación **Gmail** cuenta con soporte oficial de Google.
 
    [Google Workspace Add-ons](https://workspace.google.com/products/add-ons/)
 
-| Plataforma              | Versão                     |
+| Plataforma              | Versión                    |
 | :---------------------- | :------------------------- |
-| Desktop (Web)           | Google Gmail.              |
-| Google Gmail no iOS     | Disponível na App Store.   |
-| Google Gmail no Android | Disponível na Google Play. |
+| Escritorio (Web)        | Google Gmail.              |
+| Google Gmail en iOS     | Disponible en App Store.   |
+| Google Gmail en Android | Disponible en Google Play. |
 
 <br>
 
-**Observação**: Algumas funcionalidades podem não estar disponíveis de acordo com a plataforma.
+**Nota**: Algunas funcionalidades pueden no estar disponibles según la plataforma.
 
 ![Google Gmail](https://cdn.phishx.io/phishx-docs/images/google_assistant_11.png)
 
-2. Informar para a PhishX quais **domínios são permitidos**.
+2. Informe a PhishX qué **dominios están permitidos**.
 
-3. Informar para a PhishX qual **caixa postal** receberá as notificações.
+3. Informe a PhishX qué **buzón** recibirá las notificaciones.
 
-4. Assinatura **PhishX** válida e com o módulo do **PhishX Assistant**.
+4. Suscripción **PhishX** válida y con el módulo de **PhishX Assistant**.

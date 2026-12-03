@@ -11,7 +11,7 @@ tags:
 # Comunicaciones
 
 ::: tip CONSEJO
-Todos los servidores Web de PhishX utilizan certificados SSL.
+Todos los servidores web de PhishX utilizan certificados SSL.
 :::
 
 ## Usuarios

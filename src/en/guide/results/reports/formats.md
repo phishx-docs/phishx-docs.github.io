@@ -1,26 +1,26 @@
 ---
 layout: TableLayout-2-25_75
-title: Formatos de relatórios
+title: Report formats
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Formatos de relatórios
+# Report formats
 
-::: tip Seus dados dentro da empresa
-Com nossa API você pode acessar os seus dados em tempo real direto nas plataformas de dados da sua empresa.<br>
-Seus dados na API são exportados no formato JSON.
+::: tip Your data inside your company
+With our API, you can access your data in real time directly from your company's data platforms.<br>
+Your API data is exported in JSON format.
 :::
 
-Vários formatos de relatórios para facilitar sua análise.
+Multiple report formats to facilitate your analysis.
 
-| Formato | Descrição                                                                                         |
-| :------ | :------------------------------------------------------------------------------------------------ |
-| XLSX    | Tabela no formato XLSX. Recomendado para analisar em tabelas dinâmicas.                           |
-| CSV     | Tabela no formato CSV.                                                                            |
-| JSON    | Dados não estruturados no formato JSON. Recomendado para importar em outras ferramentas de dados. |
+| Format | Description                                                                        |
+| :----- | :--------------------------------------------------------------------------------- |
+| XLSX   | Spreadsheet in XLSX format. Recommended for pivot table analysis.                  |
+| CSV    | Table in CSV format.                                                               |
+| JSON   | Unstructured data in JSON format. Recommended for importing into other data tools. |

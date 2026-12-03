@@ -1,48 +1,48 @@
 ---
-title: Create a template
+title: Create a Template
 tags:
   - Templates
   - Editor
 ---
 
-# Create a template
+# Create a Template
 
 ::: tip Need help?
-Our Customer Success team is ready to help you create or collaborate with your team so that you can use the ideal template in your next campaign.<br>
+Our Customer Success team is ready to help create or collaborate with your team so you can use the ideal template in your next campaign.<br>
 Contact [Customer Success](mailto:cs@phishx.io).
 :::
 
 How to create a template.
 
-1. Access the menu **Templates** -> **Company**.
+1. Access the **Templates** -> **Company** menu.
 
    Click **Actions** -> **New**.
 
-2. In **New Template**.
+2. Under **New Template**.
 
-   In **Name** define a unique name for the template.
+   Under **Name**, set a unique name for the template.
 
-   Optionally in **Access** define the access allowed for editing the template.
+   Optionally, under **Access**, set the allowed access for editing the template.
 
-   Optionally in **Enabled** define whether the template will be enabled.
+   Optionally, under **Enabled**, set whether the template will be enabled.
 
-   Optionally in **Visual Editor** choose our simplified visual editor.
+   Optionally, under **Visual Editor**, choose our simplified visual editor.
 
-   In **Language** define the language of the template.
+   Under **Language**, set the template language.
 
-   In **Type** define the type of the template.
+   Under **Type**, set the template type.
 
-   In **Objective** define the objective of the template.
+   Under **Objective**, set the template objective.
 
-   Optionally in **Labels** define labels to categorize your template.
+   Optionally, under **Tags**, set tags to categorize your template.
 
    ![Template](https://cdn.phishx.io/phishx-docs/images/phishx_templates_new_01.webp)
 
-   Optionally select a base template of **Layout** or **Template**.
+   Optionally, select a base template from **Layout** or **Template**.
 
    ![Template](https://cdn.phishx.io/phishx-docs/images/phishx_templates_new_02.webp)
 
-   Insert texts, images and other components.
+   Insert the text, images, and other components.
 
    Click **Submit**.
 

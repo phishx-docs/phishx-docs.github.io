@@ -1,65 +1,65 @@
 ---
 title: Microsoft Sync - Azure
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Sincronização de Contatos da Microsoft - Azure
+# Microsoft Contact Sync - Azure
 
-::: tip Configuração simplificada via Powershell
-As configurações de registro de aplicações são mais fáceis através de comandos em Powershell.
+::: tip Simplified configuration via PowerShell
+App registration settings are easier to configure using PowerShell commands.
 :::
 
-## Configurações
+## Settings
 
-1. **Registrar um novo aplicativo** em: [App registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
+1. **Register a new application** at: [App registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
 
-   Clicar em **New registration**.
+   Click **New registration**.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_201.png)
 
-2. Configurar o novo aplicativo.
+2. Configure the new application.
 
-   Em **Name**, inserir: **PhishX - Azure Contacts Integration - 2026**
+   In **Name**, enter: **PhishX - Azure Contacts Integration - 2026**
 
-   Em **Supported account types**, escolher de acordo com a sua organização: **Accounts in this organizational directory only (phishxmsdev only - Single tenant)**
+   Under **Supported account types**, choose according to your organization: **Accounts in this organizational directory only (phishxmsdev only - Single tenant)**
 
-   Em **Redirect URI (optional)**, escolher o tipo **Web** e inserir a url com o seu subdomínio: **https://{subdomain}.phishx.io/live/en/microsoftgraph**
+   Under **Redirect URI (optional)**, choose the **Web** type and enter the URL with your subdomain: **https://{subdomain}.phishx.io/live/en/microsoftgraph**
 
-   OBS: O seu **subdomínio** da PhishX geralmente é o seu domínio principal do seu site. Consulte nosso suporte para confirmar.
+   NOTE: Your PhishX **subdomain** is usually the main domain of your website. Check with our support to confirm.
 
    ```
    Site: www.phishx.io
    Subdomain: phishx
    ```
 
-   Clicar em **Register**.
+   Click **Register**.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_202.png)
 
-3. Acessar **API permissions**.
+3. Access **API permissions**.
 
-   Verificar as permissões padrão delegadas.
+   Check the default delegated permissions.
 
-   Permissões delegadas.
+   Delegated permissions.
 
    ```
    User.Read
    ```
 
-   Clicar em **Add a permission**.
+   Click **Add a permission**.
 
-   Selecionar **Microsoft Graph**.
+   Select **Microsoft Graph**.
 
-   Selecionar **Application permissions**.
+   Select **Application permissions**.
 
-   Adicionar as seguintes permissões.
+   Add the following permissions.
 
-   Permissões da aplicação.
+   Application permissions.
 
    ```
    User.Read.All
@@ -67,13 +67,13 @@ As configurações de registro de aplicações são mais fáceis através de com
    Application.Read.All
    ```
 
-   Clicar em **Add a permission**.
+   Click **Add a permission**.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_203.png)
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_204.png)
 
-   Suas permissões finais devem ser:
+   Your final permissions should be:
 
    ```
    User.Read
@@ -84,17 +84,17 @@ As configurações de registro de aplicações são mais fáceis através de com
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_205.png)
 
-4. Acessar **Certificates & secrets**.
+4. Access **Certificates & secrets**.
 
-   Clicar em **Client Secrets**.
+   Click **Client Secrets**.
 
-   Clicar em **New Client Secret**.
+   Click **New Client Secret**.
 
-   Em **Description**, inserir: **PhishX-Azure-Contacts-2026**
+   In **Description**, enter: **PhishX-Azure-Contacts-2026**
 
-   Em **Expires**, selecionar **730 days (24 months)**.
+   Under **Expires**, select **730 days (24 months)**.
 
-   Clicar em **Add**.
+   Click **Add**.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_206.png)
 
@@ -102,10 +102,10 @@ As configurações de registro de aplicações são mais fáceis através de com
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_208.png)
 
-   Copiar o **Value** do segredo.
+   Copy the secret **Value**.
 
    ```
    **Secret Value**: Rt78Q~d3bwAdgiOJUPYFeFRv_...
    ```
 
-5. **Montar sua URL** de consentimento em: [Assistente para Consentimento da PhishX](helper/).
+5. **Build your consent URL** in: [PhishX Consent Helper](helper/).

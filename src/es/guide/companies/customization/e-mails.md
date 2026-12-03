@@ -1,22 +1,22 @@
 ---
-title: Correos Electrónicos
+title: Correos electrónicos
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
-# Correos Electrónicos
+# Correos electrónicos
 
-::: tip Notificaciones de entorno
-Configure qué correos electrónicos principales recibirán notificaciones de soporte e informes de usuario.
+::: tip Notificaciones del entorno
+Configure qué direcciones de correo principales recibirán las notificaciones de soporte e informes de los usuarios.
 :::
 
-Gestionar los correos electrónicos que recibirán comunicaciones de PhishX.
+Gestionar los correos electrónicos que recibirán comunicados de PhishX.
 
-1. En **Personalizaciones** -> **Correos Electrónicos**.
+1. En **Personalización** -> **Correos electrónicos**:
 
-   En **Correos Electrónicos de Soporte** ingresar su correo electrónico principal de soporte.
+   En **Correo de Soporte**, ingresar su correo electrónico principal de soporte.
 
-   En **Correos Electrónicos de Informe** ingresar su correo electrónico principal para recibir los informes de los usuarios.
+   En **Correo de Informes**, ingresar su correo electrónico principal para recibir los informes de los usuarios.
 
-   ![E-mails](https://cdn.phishx.io/phishx-docs/images/phishx_companies_emails_01.webp)
+   ![Correos electrónicos](https://cdn.phishx.io/phishx-docs/images/phishx_companies_emails_01.webp)

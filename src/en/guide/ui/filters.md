@@ -10,25 +10,25 @@ tags:
 
 # Filters
 
-::: tip Filters and searches
-You can filter the results of panels and tables, and search for objects.
+::: tip Filters and search
+You can filter dashboard and table results, as well as search for objects.
 :::
 
-## Panel Filters
+## Dashboard Filters
 
-Click on **...** in the Filters section on each page.
+Click **...** in the **Filters** section on each page.
 
-Choose new filters.
+Choose the new filters.
 
    <br>
 
-![Panel Filters](https://cdn.phishx.io/phishx-docs/images/phishx_ui_filter_01.webp)
+![Dashboard Filters](https://cdn.phishx.io/phishx-docs/images/phishx_ui_filter_01.webp)
 
 ## Table Filters
 
-Click on **...** in the Filters section on each page.
+Click **...** in the **Filters** section on each page.
 
-Choose new filters.
+Choose the new filters.
 
    <br>
 

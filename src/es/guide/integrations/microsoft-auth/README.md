@@ -1,112 +1,112 @@
 ---
-title: Microsoft Autenticação
+title: Microsoft Autenticación
 tags:
-  - Integrações
-  - Autenticação
+  - Integraciones
+  - Autenticación
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Microsoft Autenticação - Azure - Método Direto
+# Microsoft Autenticación - Azure - Método Directo
 
-## Aprovar diretamente o Consentimento Administrativo (Administrador Microsoft)
+## Aprobar directamente el Consentimiento de Administrador (Administrador de Microsoft)
 
-OBS: Método direto onde o **Administrador Microsoft** faz tudo previamente.
+NOTA: Método directo donde el **Administrador de Microsoft** realiza todo previamente.
 
-0. Acessar o seu ambiente **PhishX**. [PhishX](https://phishx.phishx.io/).
+0. Acceder a su entorno **PhishX**. [PhishX](https://phishx.phishx.io/).
 
-   OBS: Alterar **subdomain** pelo subdomínio do seu ambiente PhishX.
+   NOTA: Reemplazar **subdomain** por el subdominio de su entorno PhishX.
 
-   Tentar conectar com a sua conta de Administrador Microsoft.
+   Intentar conectarse con su cuenta de Administrador de Microsoft.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_023.png)
 
-   Aprovar o consentimento em nome da sua **Organiação**.
+   Aprobar el consentimiento en nombre de su **Organización**.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_032.png)
 
-   OBS: O login do Administrador Microsoft não será com sucesso pois não há na maioria dos casos a mesma conta criada na Plataforma PhishX. O próximo Usuário PhishX logará normalmente com a sua conta Microsoft, pois o consentimento foi aprovado pelo Administrador Microsoft.
+   NOTA: El inicio de sesión del Administrador de Microsoft no tendrá éxito porque, en la mayoría de los casos, no existe la misma cuenta creada en la Plataforma PhishX. El próximo Usuario de PhishX iniciará sesión normalmente con su cuenta de Microsoft, ya que el consentimiento fue aprobado por el Administrador de Microsoft.
 
-# Microsoft Autenticação - Azure - Método Indireto
+# Microsoft Autenticación - Azure - Método Indirecto
 
-## Configurar o Consentimento e Permissões (Administrador Microsoft)
+## Configurar el Consentimiento y Permisos (Administrador de Microsoft)
 
-OBS: Método indireto onde o **Administrador Microsoft** espera o **Usuário PhishX** solicitar o acesso.
+NOTA: Método indirecto donde el **Administrador de Microsoft** espera a que el **Usuario de PhishX** solicite el acceso.
 
-1. Verificar se o consentimento do administrador é obrigatório e se o usuário pode solicitar via aplicativo para o administrador.
+1. Verificar si el consentimiento del administrador es obligatorio y si el usuario puede solicitarlo al administrador a través de la aplicación.
 
-2. Ir em **Configurações de consentimento do usuário**: [Configurações de consentimento do usuário](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/UserSettings).
+2. Ir a **Configuración de consentimiento de usuario**: [Configuración de consentimiento de usuario](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/UserSettings).
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_021.png)
 
-   Verificar e definir a melhor configuração para o seu ambiente.
+   Verificar y definir la mejor configuración para su entorno.
 
-   **Recomendado**: Deixe a Microsoft gerenciar suas configurações de consentimento (Recomendado)
+   **Recomendado**: Dejar que Microsoft administre la configuración de consentimiento (Recomendado)
 
-   **Restrito**: Não permitir o consentimento do usuário
+   **Restringido**: No permitir el consentimiento del usuario
 
-3. Ir em **Configurações de consentimento do administrador**: [Configurações de consentimento do administrador](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/AdminConsentSettings).
+3. Ir a **Configuración de consentimiento de administrador**: [Configuración de consentimiento de administrador](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/AdminConsentSettings).
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_022.png)
 
-   Verificar e definir a melhor configuração para o seu ambiente.
+   Verificar y definir la mejor configuración para su entorno.
 
-   **Recomendado**: Os usuários podem solicitar o consentimento do administrador para aplicativos que não conseguem permitir.
+   **Recomendado**: Los usuarios pueden solicitar el consentimiento de administrador para las aplicaciones que no pueden permitir.
 
-## Solicitar o Consentimento (Usuário PhishX)
+## Solicitar el Consentimiento (Usuario de PhishX)
 
-4. Acessar o seu ambiente **PhishX**. [PhishX](https://phishx.phishx.io/).
+4. Acceder a su entorno **PhishX**. [PhishX](https://phishx.phishx.io/).
 
-   OBS: Alterar **subdomain** pelo subdomínio do seu ambiente PhishX.
+   NOTA: Reemplazar **subdomain** por el subdominio de su entorno PhishX.
 
-   Tentar conectar com a sua conta Microsoft.
+   Intentar conectarse con su cuenta de Microsoft.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_023.png)
 
-   Enviar solicitação para o seu Administrador Microsoft via formulário.
+   Enviar solicitud a su Administrador de Microsoft mediante el formulario.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_001.png)
 
-   Você receberá uma confirmação via navegador e e-mail de sua solicitação.
+   Recibirá una confirmación de su solicitud por navegador y correo electrónico.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_002.png)
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_011.png)
 
-## Aprovar o Consentimento (Administrador Microsoft)
+## Aprobar el Consentimiento (Administrador de Microsoft)
 
-5. Ir em **Solicitações de consentimento do administrador**: [Solicitações de consentimento do administrador](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AccessRequests).
+5. Ir a **Solicitudes de consentimiento de administrador**: [Solicitudes de consentimiento de administrador](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AccessRequests).
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_003.png)
 
-   Clicar em **PhishX**.
+   Hacer clic en **PhishX**.
 
-   Clicar em **Examinar permissões e consentimento**.
+   Hacer clic en **Revisar permisos y consentimiento**.
 
-   Seguir as **Etapas de Aprovação**.
+   Seguir los **Pasos de Aprobación**.
 
-   Informar o **Usuário Solicitante**.
+   Informar al **Usuario Solicitante**.
 
-   O **Usuário Solicitante** vai receber um **e-mail de confirmação**.
+   El **Usuario Solicitante** recibirá un **correo electrónico de confirmación**.
 
-## Acessar o seu ambiente PhishX (Usuário PhishX)
+## Acceder a su entorno PhishX (Usuario de PhishX)
 
-6. Aguardar a **confirmação** do seu **Administrador Microsoft** ou **mensagem de e-mail**.
+6. Esperar la **confirmación** de su **Administrador de Microsoft** o **mensaje de correo electrónico**.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_012.png)
 
-7. Acessar o seu ambiente **PhishX**. [PhishX](https://phishx.phishx.io/).
+7. Acceder a su entorno **PhishX**. [PhishX](https://phishx.phishx.io/).
 
-   OBS: Alterar **subdomain** pelo subdomínio do seu ambiente PhishX.
+   NOTA: Reemplazar **subdomain** por el subdominio de su entorno PhishX.
 
-   Conectar com a sua conta Microsoft.
+   Conectarse con su cuenta de Microsoft.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_023.png)
 
-   OBS: Precisa de um usuário cadastrado na PhishX com o seu mesmo e-mail Microsoft.
+   NOTA: Se requiere un usuario registrado en PhishX con el mismo correo electrónico de Microsoft.
 
-# (Opcionalmente) Acompanhar os Acessos (Administrador Microsoft)
+# (Opcional) Supervisar los Accesos (Administrador de Microsoft)
 
-8. Ir em **Aplicativos empresariais**. [Aplicativos empresariais](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview).
+8. Ir a **Aplicaciones empresariales**. [Aplicaciones empresariales](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview).

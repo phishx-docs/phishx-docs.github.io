@@ -13,23 +13,23 @@ tags:
 # Reportados
 
 ::: tip PhishX Assistant
-PhishX Assistant es un asistente personal integrado a las plataformas de Microsoft o Google, y permite a la persona reportar mensajes sospechosos para ser analizados por tu equipo.<br>
-Para saber más, habla con [Customer Success](mailto:cs@phishx.io).
+PhishX Assistant es un asistente personal integrado con las plataformas de Microsoft o Google que permite a las personas reportar mensajes sospechosos para que sean analizados por su equipo.<br>
+Para obtener más información, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Visualizar los mensajes Reportados.
+Visualizar los mensajes reportados.
 
 1. Acceder al menú **Resultados** -> **Eventos** -> **Reportados**.
 
    Opcionalmente hacer clic en **Filtros** para filtrar los resultados.
 
-   ![Relatados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_01.webp)
+   ![Reportados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_01.webp)
 
-   Opcionalmente hacer clic en **...** para expandir las informaciones.
+   Opcionalmente hacer clic en **...** para expandir la información.
 
    ![Reportados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_reports_02.webp)
 
-2. Opcionalmente en el menú de la **Acción**.
+2. Opcionalmente, en el menú de **Acción**.
 
    Hacer clic en **Visualizar**.
 

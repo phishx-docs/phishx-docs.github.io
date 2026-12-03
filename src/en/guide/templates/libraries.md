@@ -9,18 +9,18 @@ tags:
 # Libraries
 
 ::: tip Share your templates
-Some templates that you have created in your company's environment can help other companies.<br>
+Some templates you created in your company environment can help other companies.<br>
 Share your templates by publishing them to the global library.
 :::
 
-Templates libraries.
+Types of template libraries.
 
-| Library | Description                              |
-| :------ | :--------------------------------------- |
-| Global  | Global templates that everyone can use.  |
-| Group   | Templates shared in your business group. |
-| Company | Exclusive Templates of your company.     |
+| Library | Description                                  |
+| :------ | :------------------------------------------- |
+| Global  | Global templates that everyone can use.      |
+| Group   | Templates shared within your business group. |
+| Company | Templates exclusive to your company.         |
 
 <br>
 
-![libraries](https://cdn.phishx.io/phishx-docs/images/phishx_templates_global_01.webp)
+![Libraries](https://cdn.phishx.io/phishx-docs/images/phishx_templates_global_01.webp)

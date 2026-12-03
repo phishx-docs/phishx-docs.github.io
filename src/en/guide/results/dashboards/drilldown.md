@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Drilldown
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
@@ -12,20 +12,20 @@ tags:
 
 # Drilldown
 
-::: tip Análise rápida ou detalhada
-Você pode fazer uma análise rápida com poucos resultados fazendo o drilldown direto em nossa plataforma.<br>
-Além disso você pode fazer uma análise detalhada de todos os seus resultados exportando nossos relatórios ou acessando os seus dados através da API.<br>
-Se tiver dúvidas, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Quick or detailed analysis
+You can perform a quick analysis with a few results by drilling down directly in our platform.<br>
+In addition, you can perform a detailed analysis of all your results by exporting our reports or accessing your data through the API.<br>
+If you have any questions, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Como fazer o drilldown em seus indicadores.
+How to drill down into your indicators.
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Principal**.
+1. Access the **Results** -> **Dashboards** -> **Main** menu.
 
-   Clicar em uma **série do indicador**.
+   Click an **indicator series**.
 
    ![Drilldown](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_11_drilldown.webp)
 
-2. Analisar os resultados detalhados do seu drilldown.
+2. Analyze the detailed results of your drilldown.
 
    ![Drilldown](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_12_drilldown.webp)

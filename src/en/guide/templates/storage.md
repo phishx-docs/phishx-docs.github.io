@@ -8,24 +8,24 @@ tags:
 # Storage
 
 ::: tip Faster images and videos
-You can use our CDN (Content delivery network) to deliver your images and videos in your campaigns faster.
+You can use our CDN (Content Delivery Network) to deliver your images and videos faster in your campaigns.
 :::
 
-Manage files on our CDN.
+Manage files in our CDN.
 
-1. Access the menu **Templates** -> **Storage**.
+1. Access the **Templates** -> **Storage** menu.
 
    Click **Actions** -> **New**.
 
    ![Storage](https://cdn.phishx.io/phishx-docs/images/phishx_templates_storage_02.webp)
 
-2. In **Upload**.
+2. Under **Upload**.
 
    Click **🔎**.
 
-   Choose file on your device.
+   Choose a file on your device.
 
-   Optionally in **Name** insert a new friendly name for the file.
+   Optionally, under **Name**, enter a new friendly name for the file.
 
    Click **Submit**.
 
@@ -37,6 +37,6 @@ Manage files on our CDN.
 
    Click **Get**.
 
-   Copy the address of your file in our CDN.
+   Copy your file's address on our CDN.
 
    ![Storage](https://cdn.phishx.io/phishx-docs/images/phishx_templates_storage_06.webp)

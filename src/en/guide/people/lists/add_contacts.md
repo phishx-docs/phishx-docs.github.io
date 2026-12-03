@@ -9,37 +9,37 @@ tags:
 
 # Add contacts
 
-::: tip Multiple contacts
-If you are importing multiple contacts or attributes, we suggest importing via a list in xlsx format.
+::: tip Many contacts
+If you are going to import multiple contacts or attributes, we suggest importing via a list in XLSX format.
 :::
 
 Add contacts to a list.
 
-1. Access the menu **People** -> **Lists**.
+1. Access the **People** -> **Lists** menu.
 
    ![Lists](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_01.webp)
 
 2. In the **List** menu.
 
-   Click **Add Contact**.
+   Click **Add Contacts**.
 
    ![Add List](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_add_01.webp)
 
-3. Add how many contacts in **+**.
+3. Add as many contacts as needed using **+**.
 
-4. In every contact:
+4. For each contact:
 
-   In **E-mail** insert a valid e-mail.
+   In **E-mail**, enter a valid e-mail address.
 
-   Optionally in **Phone** insert a valid phone.
+   Optionally, in **Phone**, enter a valid phone number.
 
    ::: details Phones
-   The phone needs to be informed in the international format. (Ex: +5511951570615)
+   The phone number must be entered in international format. (e.g., +5511951570615)
    :::
 
-   Optionally add as many additional attributes per contact in **+**.
+   Optionally, add as many additional attributes per contact as needed using **+**.
 
-   In each attribute insert **Field** and **Value**. (Ex: name: Pedro Vieira)
+   For each attribute, enter the **Field** and **Value**. (e.g., name: Pedro Vieira)
 
    Click **Submit**.
 

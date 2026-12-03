@@ -37,7 +37,7 @@ Para consultar o detalhamento das principais ações: [Ações](actions)
 | Tipo                                              | Descrição                                                                                                                                            |
 | :------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <b>Total</b> <br> <small>(data.X)</small>         | Bom para saber quantas vezes uma pessoa fez aquela ação. Cálculo Total. Ideal para analisar listas de distribuição ou múltiplos acessos por contato. |
-| <b>Único</b> <br> <small>(data_unique.X )</small> | Bom para saber se a pessoa fez ou não a ação. Cálculo Único. Ideal para somar o quantidade de pessoas. É o padrão da plataforma.                     |
+| <b>Único</b> <br> <small>(data_unique.X)</small> | Bom para saber se a pessoa fez ou não a ação. Cálculo Único. Ideal para somar o quantidade de pessoas. É o padrão da plataforma.                     |
 
 ## Ordem das Principais Ações
 

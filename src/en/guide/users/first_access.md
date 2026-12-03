@@ -8,32 +8,32 @@ tags:
 
 # First access
 
-::: tip Several ways to access
-You can log in with your traditional e-mail or internal company account.<br>
-Talk to your team or to [Customer Success](mailto:cs@phishx.io).
+::: tip Multiple ways to access
+You can log in with your traditional email account or your company's internal account.<br>
+Talk to your team or contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-How to make the first access.
+How to complete first access.
 
-1. Access the welcome e-mail.
+1. Open the welcome email.
 
    Copy your **temporary password**.
 
    Click **Access PhishX**.
 
-   ![E-mail](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_01.webp)
+   ![Email](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_01.webp)
 
 2. On your platform's login page.
 
-   Insert your **e-mail** and **temporary password**.
+   Enter your **email** and **temporary password**.
 
-   Click **Log in** -> **Log in**.
+   Click **Sign In** -> **Sign In**.
 
    ![Temporary Login](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_02.webp)
 
-3. Define a new strong password.
+3. Choose a strong new password.
 
-   Insert a **new password** in both fields **Password**.
+   Enter a **new password** in both **Password** fields.
 
    Click **Submit**.
 
@@ -41,23 +41,23 @@ How to make the first access.
 
    ![New Password](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_04.webp)
 
-4. Make your first login.
+4. Complete your first login.
 
-   Insert your **e-mail** and **new password**.
+   Enter your **email** and **new password**.
 
-   Click **Log in** -> **Log in**.
+   Click **Sign In** -> **Sign In**.
 
    ![First Login](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_05.webp)
 
-5. Read the terms of the platform carefully.
+5. Carefully read the platform terms.
 
    Click **Accept**.
 
    ![Terms](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_06.webp)
 
-6. Read the platform news carefully.
+6. Carefully read the platform news.
 
-   Click **Proceed**.
+   Click **Next**.
 
    ![News](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_07.webp)
 

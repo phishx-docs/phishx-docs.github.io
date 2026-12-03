@@ -1,53 +1,53 @@
 ---
-title: Restablecer tu contraseña
+title: Restablecer su contraseña
 tags:
-  - Usuários
+  - Usuarios
   - Equipos
   - Permisos
 ---
 
-# Restablecer tu contraseña
+# Restablecer su contraseña
 
-::: tip Várias formas de acceder
-Puedes iniciar sesión con la cuenta de correo electrónico tradicional o interna de tu empresa.<br>
-Habla con tu equipo o con [Customer Success](mailto:cs@phishx.io).
+::: tip Varias formas de acceder
+Puede iniciar sesión con su cuenta de correo electrónico tradicional o con la cuenta interna de su empresa.<br>
+Consulte con su equipo o con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Restablecer la contraseña de tu usuario.
+Restablecer la contraseña de su usuario.
 
-1. Acceder a su entorno PhishX.
+1. Acceda a su entorno PhishX.
 
-   Acceder en tu navegador a la dirección **SUBDOMINIO.phishx.io**.
+   Abra en su navegador la dirección **SUBDOMINIO.phishx.io**.
 
    ::: details Subdominio
-   Tu entorno PhishX se identifica por tu subdominio.<br>
-   Generalmente, tu subdominio será el mismo que el dominio principal de la página de tu empresa. (Ej: www.**phishx**.io -> **phishx**.phishx.io)<br>
-   Si tu empresa tiene más de un entorno en PhishX, puedes confirmar con tu equipo o con [Customer Success](mailto:cs@phishx.io), cuál es su dirección de acceso.
+   Su entorno en PhishX se identifica por su subdominio.<br>
+   Generalmente, su subdominio será el mismo que el dominio principal del sitio web de su empresa. (Ej.: www.**phishx**.io -> **phishx**.phishx.io)<br>
+   En caso de que su empresa tenga más de un entorno en PhishX, puede confirmar con su equipo o con [Customer Success](mailto:cs@phishx.io) cuál es su dirección de acceso.
    :::
 
-   ![Login](https://cdn.phishx.io/phishx-docs/images/phishx_login_01.webp)
+   ![Inicio de Sesión](https://cdn.phishx.io/phishx-docs/images/phishx_login_01.webp)
 
-2. Acceder al menú de ayuda en **Ayuda?** y **Olvidé mi contraseña**.
+2. Acceda al menú de ayuda en **Ayuda ?** y haga clic en **Olvidé mi contraseña**.
 
    ![Ayuda](https://cdn.phishx.io/phishx-docs/images/phishx_login_help_01.webp)
 
-3. Insertar tu **correo electrónico**.
+3. Ingrese su **correo electrónico**.
 
-   Hacer clic en **Restablecer**.
+   Haga clic en **Restablecer**.
 
-![Reset](https://cdn.phishx.io/phishx-docs/images/phishx_login_help_02_forgot.webp)
+![Restablecer](https://cdn.phishx.io/phishx-docs/images/phishx_login_help_02_forgot.webp)
 
-4. Acceder al correo electrónic de reset de contraseñas.
+4. Abra el correo electrónico de restablecimiento de contraseña.
 
-   Hacer clic en **Elegir nueva Contraseña**.
+   Haga clic en **Elegir Nueva Contraseña**.
 
    ![Nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_login_reset_02.webp)
 
-5. Elegir una nueva contraseña fuerte.
+5. Elija una nueva contraseña segura.
 
-   Insertar una **nueva contraseña** en ambos los campos **Contraseña**.
+   Ingrese una **nueva contraseña** en ambos campos de **Contraseña**.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_03.webp)
 

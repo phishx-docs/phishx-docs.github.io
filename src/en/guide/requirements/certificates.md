@@ -4,25 +4,25 @@ tags:
   - Requirements
 ---
 
-# Certiticates
+# Certificates
 
-## TL;DR
+## Summary
 
-1. You can test it yourself at **Qualys SSL Labs**: [SSL Server Test](https://www.ssllabs.com/ssltest/)
+1. You can test it yourself on **Qualys SSL Labs**: [SSL Server Test](https://www.ssllabs.com/ssltest/)
 
 ## SSL Certificates
 
 ::: tip Tip
-All PhishX SSL Certificates receives A+ score in **Qualys SSL Labs**.
+All PhishX SSL certificates receive an A+ rating from **Qualys SSL Labs**.
 :::
 
 ## Settings
 
-1. Access the **Qualys SSL Labs**.
+1. Access **Qualys SSL Labs**.
 
    [Qualys SSL Labs](https://www.ssllabs.com/ssltest/)
    ![Qualys SSL Labs](https://cdn.phishx.io/phishx-docs/images/qualys_ssl_labs_01.webp)
 
-2. Verify your PhishX environment.
+2. Check your PhishX environment.
 
    ![SSL Server Test](https://cdn.phishx.io/phishx-docs/images/qualys_ssl_labs_02.webp)

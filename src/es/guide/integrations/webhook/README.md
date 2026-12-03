@@ -1,52 +1,52 @@
 ---
 title: Webhook
 tags:
-  - Integrações
+  - Integraciones
   - API
-  - Auditoria
+  - Auditoría
   - Webhook
 ---
 
 # Webhook
 
-## Configurações
+## Configuración
 
-1. Acessar a plataforma **PhishX**.
+1. Acceder a la plataforma **PhishX**.
 
-No menu lateral, acessar: **Configurações** e **Perfil da Empresa**.
+En el menú lateral, acceder a: **Configuración** y **Perfil de la Empresa**.
 
-No menu interno, acessar: **Segurança**.
+En el menú interno, acceder a: **Seguridad**.
 
 Expandir **Webhook**.
 
 ![Webhook](https://cdn.phishx.io/phishx-docs/images/webhook_001.png)
 
-Habilitar em **Habilitado**.
+Habilitar en **Habilitado**.
 
-Definir um **segredo** em **Segredo**.
+Definir un **secreto** en **Secreto**.
 
-**OBS**: opcionalmente você poderá validar a integridade dos dados ao receber os eventos.
+**Nota**: opcionalmente, podrá validar la integridad de los datos al recibir los eventos.
 
-Em **URL**, definir o endereço de sua estrutura que vai receber os eventos via **POST**.
+En **URL**, definir la dirección de su infraestructura que recibirá los eventos vía **POST**.
 
-Habilitar **todas as auditorias** ou selecionar algumas.
+Habilitar **todas las auditorías** o seleccionar algunas.
 
-| Tópico               | Descrição                                                                                                                                               |
-| :------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Auditoria - API      | Captura chamadas realizadas contra as APIs da plataforma, mapeando endpoints consumidos, chaves utilizadas e status das requisições.                    |
-| Auditoria - Acessos  | Registra tentativas e concessões de acesso a recursos, áreas restritas e funcionalidades dentro da plataforma.                                          |
-| Auditoria - Mudanças | Rastreia o ciclo de vida e modificações em entidades críticas (criação, edição e exclusão de dados), contendo o antes e o depois das alterações.        |
-| Auditoria - Login    | Monitora eventos de autenticação de usuários, registrando tentativas de login com sucesso ou falha, métodos utilizados (MFA/SSO) e contexto de conexão. |
-| Auditoria - Logout   | Notifica o encerramento de sessões ativas por iniciativa do usuário, expiração por inatividade ou revogação administrativa.                             |
-| Auditoria - Erro     | Notifica falhas de processamento, erros de execução ou exceções operacionais para triagem rápida e proativa de anomalias.                               |
+| Tópico                       | Descripción                                                                                                                                                           |
+| :--------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Auditoría - API              | Captura llamadas realizadas contra las API de la plataforma, mapeando endpoints consumidos, claves utilizadas y estado de las solicitudes.                            |
+| Auditoría - Accesos          | Registra intentos y concesiones de acceso a recursos, áreas restringidas y funcionalidades dentro de la plataforma.                                                   |
+| Auditoría - Cambios          | Rastrea el ciclo de vida y modificaciones en entidades críticas (creación, edición y eliminación de datos), incluyendo el estado anterior y posterior de los cambios. |
+| Auditoría - Inicio de Sesión | Monitorea eventos de autenticación de usuarios, registrando intentos de inicio de sesión exitosos o fallidos, métodos utilizados (MFA/SSO) y contexto de conexión.    |
+| Auditoría - Cerrar Sesión    | Notifica el cierre de sesiones activas por iniciativa del usuario, expiración por inactividad o revocación administrativa.                                            |
+| Auditoría - Error            | Notifica fallos de procesamiento, errores de ejecución o excepciones operacionales para una clasificación rápida y proactiva de anomalías.                            |
 
-Clicar em **Atualizar**.
+Hacer clic en **Actualizar**.
 
-**OBS**: recomendamos ter a estrutura para receber os eventos já configurada.
+**Nota**: recomendamos tener ya configurada la infraestructura para recibir los eventos.
 
-## Exemplo de Eventos
+## Ejemplo de Eventos
 
-### Cabeçalho
+### Encabezado
 
 ```json
 [
@@ -58,7 +58,7 @@ Clicar em **Atualizar**.
 ]
 ```
 
-### Dados
+### Datos
 
 ```json
 {
@@ -102,8 +102,8 @@ Clicar em **Atualizar**.
 }
 ```
 
-### Verificação Opcional
+### Verificación Opcional
 
-Você pode opcionalmente verificar a integridade dos dados validando os **dados** com as informações **x-signature** e **x-signature-timestamp**.
+Opcionalmente, puede verificar la integridad de los datos validando los **datos** con la información de **x-signature** y **x-signature-timestamp**.
 
-Caso tenha interesse, nosso time de **Customer Success** pode apoiar.
+En caso de tener interés, nuestro equipo de **Customer Success** puede brindarle apoyo.

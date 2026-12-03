@@ -1,42 +1,42 @@
 ---
 layout: TableLayout-2-25_75
-title: Localidades
+title: Locations
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Localidades
+# Locations
 
-::: tip Localidades detalhadas
-Você pode exportar todos as localidades detalhados através de nossos relatórios ou integração a sua plataforma de dados via nossa API.<br>
-Para saber mais como exportar seu relatório: [Relatórios](../reports/global)
+::: tip Detailed locations
+You can export all detailed locations through our reports or by integrating with your data platform via our API.<br>
+To learn more about how to export your report: [Reports](../reports/global)
 :::
 
-Painel com os indicadores das localidades das pessoas.
+Dashboard with indicators for people's locations.
 
-| Indicador    | Descrição                                                |
-| :----------- | :------------------------------------------------------- |
-| Mapa         | Todos os resultados por país e com drilldown por estado. |
-| Organizações | Todos os resultados por organização.                     |
-| Localidades  | Todos os resultados por localidade.                      |
-| Localidade   | Todos os resultados por tipo de localidade.              |
-| Grupos       | Resultados segmentados pelo filtro Grupos e Localidade.  |
+| Indicator     | Description                                          |
+| :------------ | :--------------------------------------------------- |
+| Map           | All results by country with drilldown by state.      |
+| Organizations | All results by organization.                         |
+| Locations     | All results by location.                             |
+| Location      | All results by location type.                        |
+| Groups        | Results segmented by the Groups and Location filter. |
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Localidades**.
+1. Access the **Results** -> **Dashboards** -> **Locations** menu.
 
-   ![Localidades](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_01.webp)
+   ![Locations](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_01.webp)
 
-   Opcionalmente clique no país para visualizar os resultados por estados.
+   Optionally click the country to view results by state.
 
-   ![Localidades](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_02.webp)
+   ![Locations](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_02.webp)
 
-2. Opcionalmente nos filtros **Grupos** e **Localidades**.
+2. Optionally, in the **Groups** and **Locations** filters.
 
-   Escolher o agrupamento desejado.
+   Select the desired grouping.
 
-   ![Localidades](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_03.webp)
+   ![Locations](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_03.webp)

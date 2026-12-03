@@ -1,26 +1,26 @@
 ---
 layout: TableLayout-2-25_75
-title: Resumo
+title: Summary
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Resumo
+# Summary
 
-Visualizar os resultados em tabelas.
+View results in tables.
 
-| Módulo                   | Descrição                              |
-| :----------------------- | :------------------------------------- |
-| [Ações](actions)         | Visualizar todas as ações.             |
-| [Enviadas](sent)         | Visualizar as mensagens enviadas.      |
-| [Entregues](delivered)   | Visualizar as mensagens entregues.     |
-| [Relatados](reported)    | Visualizar as mensagens relatados.     |
-| [Dispositivos](devices)  | Visualizar os principais dispositivos. |
-| [Localidades](locations) | Visualizar as principais localidades.  |
+| Module                 | Description              |
+| :--------------------- | :----------------------- |
+| [Actions](actions)     | View all actions.        |
+| [Sent](sent)           | View sent messages.      |
+| [Delivered](delivered) | View delivered messages. |
+| [Reported](reported)   | View reported messages.  |
+| [Devices](devices)     | View top devices.        |
+| [Locations](locations) | View top locations.      |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_menu_04_events.webp)

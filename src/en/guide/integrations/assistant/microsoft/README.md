@@ -2,7 +2,7 @@
 layout: TableLayout-2-25_75
 title: Microsoft Outlook
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Office
   - Outlook
@@ -11,31 +11,31 @@ tags:
 
 # Microsoft Outlook
 
-::: tip Ajude seu time de segurança
-PhishX Assistant ajuda as pessoas a analisar ameaças e reportá-las à equipe de cibersegurança.
+::: tip Help your security team
+PhishX Assistant helps people analyze threats and report them to the cybersecurity team.
 :::
 
-## Resumo
+## Summary
 
-1. **Converse com seu time interno** e **escolha a melhor maneira** de configurar seu suplemento **PhishX Assistant**.
+1. **Talk to your internal team** and **choose the best way** to configure your **PhishX Assistant** add-in.
 
-   [Implantar e publicar Suplementos do Office](https://docs.microsoft.com/pt-br/office/dev/add-ins/publish/publish)
+   [Deploy and publish Office Add-ins](https://docs.microsoft.com/en-us/office/dev/add-ins/publish/publish)
 
-   [Requisitos de suplementos do Outlook](https://docs.microsoft.com/pt-br/office/dev/add-ins/outlook/add-in-requirements)
+   [Outlook add-in requirements](https://docs.microsoft.com/en-us/office/dev/add-ins/outlook/add-in-requirements)
 
-   [Implantar suplementos no centro de administração](https://docs.microsoft.com/pt-br/microsoft-365/admin/manage/manage-deployment-of-add-ins?view=o365-worldwide)
+   [Deploy add-ins in the admin center](https://docs.microsoft.com/en-us/microsoft-365/admin/manage/manage-deployment-of-add-ins?view=o365-worldwide)
 
-| Método                      | Descrição                                                                                    |
-| :-------------------------- | :------------------------------------------------------------------------------------------- |
-| [Pessoal](single/)          | Cada pessoa pode adicionar o suplemento manualmente.                                         |
-| [Global](global/)           | O administrador pode disponibilizar e instalara automaticamente para todos os colaboradores. |
-| [Requisitos](requirements/) | Requisitos da Microsoft para utilizar o suplemento.                                          |
-| [Utilização](user/)         | Como usar o suplemento.                                                                      |
+| Method                        | Description                                                                             |
+| :---------------------------- | :-------------------------------------------------------------------------------------- |
+| [Personal](single/)           | Each person can add the add-in manually.                                                |
+| [Global](global/)             | The administrator can make it available and install it automatically for all employees. |
+| [Requirements](requirements/) | Requirements to use the add-in.                                                         |
+| [Usage](user/)                | How to use the add-in.                                                                  |
 
 <br>
 
-2. **Verifique seu suplemento** no Microsoft Outlook.
+2. **Verify your add-in** in Microsoft Outlook.
 
-Acessar **Suplementos** -> **Obter Suplementos** -> **Meus suplementos** -> **Suplementos personalizados**.
+   Go to **Add-ins** -> **Get Add-ins** -> **My add-ins** -> **Custom Addins**.
 
-![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_01.png)
+   ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_01.png)

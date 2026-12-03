@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Eventos
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -13,12 +13,12 @@ tags:
 # Eventos
 
 ::: tip Eventos detallados
-Puedes exportar todos los eventos detallados a través de nuestros informes o integrarlos con su plataforma de datos a través de nuestra API.<br>
-Para saber más como exportar tu informe: [Informes](../reports/global)
+Puede exportar todos los eventos detallados a través de nuestros informes o mediante la integración con su plataforma de datos a través de nuestra API.<br>
+Para saber más sobre cómo exportar su informe: [Informes](../reports/global)
 :::
 
 Panel para el drilldown de los eventos del panel principal.
 
-1. Acceder al menú **Resultados** -> **Paneles** -> **Eventos**.
+1. Acceda al menú **Resultados** -> **Dashboards** -> **Eventos**.
 
    ![Eventos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_events_01.webp)

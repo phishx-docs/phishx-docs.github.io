@@ -1,40 +1,40 @@
 ---
-title: Relatórios globais
+title: Global reports
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Relatórios globais
+# Global reports
 
-::: tip Relatórios da Empresa
-Você pode criar relatórios customizados para sua empresa, adquirindo através dos relatórios globais, com os resultados de um domínio ou de algumas campanhas por exemplo.
+::: tip Company Reports
+You can create customized reports for your company based on global reports, such as results from a specific domain or selected campaigns.
 :::
 
-Como exportar um relatório global disponível.
+How to export an available global report.
 
-1. Acessar o menu **Resultados** -> **Relatórios** -> **Global**.
+1. Access the **Results** -> **Reports** -> **Global** menu.
 
-   ![Relatórios](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_01.webp)
+   ![Reports](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_01.webp)
 
-2. No menu do **Relatório**.
+2. In the **Report** menu:
 
-   Escolher **Exportar** para exportar todos os resultados históricos de seu ambiente.
+   Select **Export** to export all historical results from your environment.
 
-   ![Exportar](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_02.webp)
+   ![Export](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_02.webp)
 
-3. Opcionalmente em **Exportar Avançado**.
+3. Optionally, in **Advanced Export**:
 
-   Filtrar os resultados em **Grupo** e **Filtro**.
+   Filter the results in **Group** and **Filter**.
 
-   Opcionalmente alterar o **Tipo de Arquivo** e opção de **Comprimir**.
+   Optionally change the **File Type** and **Compress** option.
 
-   Clicar **Exportar**.
+   Click **Export**.
 
-   ![Exportar Avançado](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_03.webp)
+   ![Advanced Export](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_03.webp)
 
-4. Obter o arquivo exportado em nosso **Armazanemento**.
+4. Retrieve the exported file in **Storage**.

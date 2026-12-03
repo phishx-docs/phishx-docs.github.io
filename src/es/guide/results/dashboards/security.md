@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Seguridad
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos

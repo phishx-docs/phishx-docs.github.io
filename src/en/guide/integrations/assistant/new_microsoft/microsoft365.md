@@ -1,53 +1,53 @@
 ---
-title: Microsoft Outlook - Configurações Microsoft 365
+title: Microsoft Outlook - Microsoft 365 Settings
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Office
   - Outlook
   - 365
 ---
 
-# Microsoft Outlook - Configurações Microsoft 365
+# Microsoft Outlook - Microsoft 365 Settings
 
-::: tip Replicação para dispositivos
-Após a instalação de um suplemento, ele aparecerá nos dispositivos clientes web e desktop em algumas horas.
+::: tip Replication to devices
+After installing an add-in, it will appear on web and desktop client devices within a few hours.
 :::
 
-## Configurações
+## Settings
 
-1. Acessar o **Microsoft 365 admin center** em: [Microsoft 365 admin center](https://admin.microsoft.com/).
+1. Access the **Microsoft 365 admin center** at: [Microsoft 365 admin center](https://admin.microsoft.com/).
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_102.png)
 
-2. Acessar **Settings**, **Integrated apps** e **Add-ins** em: [Microsoft 365 Add-ins](https://admin.microsoft.com/Adminportal/Home#/Settings/AddIns).
+2. Access **Settings**, **Integrated apps**, and **Add-ins** at: [Microsoft 365 Add-ins](https://admin.microsoft.com/Adminportal/Home#/Settings/AddIns).
 
-   Criar um novo em **Deploy Add-in**.
+   Create a new one in **Deploy Add-in**.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_103.png)
 
-   Clicar em **Next**.
+   Click **Next**.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_104.png)
 
-   Clicar em **Deploy a custom add-in** e **Upload custom apps**.
+   Click **Deploy a custom add-in** and **Upload custom apps**.
 
-   Em **Choose how to upload the add-in**, clicar em **I have a URL for the manifest file**, adicionar a url do [PhishX Assistant](https://cdn.phishx.io/assistant/microsoft365/new_outlook/manifest.xml).
+   In **Choose how to upload the add-in**, click **I have a URL for the manifest file**, and add the [PhishX Assistant](https://cdn.phishx.io/assistant/microsoft365/new_outlook/manifest.xml) URL.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_105.png)
 
-   Clicar em **Upload**.
+   Click **Upload**.
 
-   Em **Configure add-in** e **Assign Users** escolher o público-alvo. Após validações, escolher **Everyone**.
+   In **Configure add-in** and **Assign Users**, choose the target audience. After validation, choose **Everyone**.
 
-   Em **Configure add-in** e **Deployment Method** escolher o **Fixed (default)**.
+   In **Configure add-in** and **Deployment Method**, choose **Fixed (default)**.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_106.png)
 
-   Clicar em **Deploy**.
+   Click **Deploy**.
 
-   **Observação: A implantação pode levar várias horas no Microsoft 365.**
+   **Note: Deployment may take several hours in Microsoft 365.**
 
-3. Visualizar as configurações do **Add-in**.
+3. View the **Add-in** settings.
 
    ![Microsoft Assistant](https://cdn.phishx.io/phishx-docs/images/microsoft_assistant_101.png)

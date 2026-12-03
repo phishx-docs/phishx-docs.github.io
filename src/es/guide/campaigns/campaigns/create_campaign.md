@@ -9,35 +9,35 @@ tags:
 
 ::: tip Nuevas sugerencias
 El equipo de Customer Success de PhishX produce nuevas sugerencias todos los meses.<br>
-Si no has encontrado una sugerencia, o tienes una idea interesante, habla con [Customer Success](mailto:cs@phishx.io).
+Si no encontró una sugerencia o tiene una idea interesante, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Como crear una campaña.
+Cómo crear una campaña.
 
-1. Acceder al menú **Campañas** -> **Campañas**.
+1. Acceda al menú **Campañas** -> **Campañas**.
 
-   Hacer clic **Acciones** -> **Nuevo**.
+   Haga clic en **Acciones** -> **Nuevo**.
 
 2. En **Nueva Campaña**.
 
-   Em **Nombre** definir un nombre único para tu campaña.
+   En **Nombre**, defina un nombre único para su campaña.
 
-   En **Idioma** definir el idioma de la campaña.
+   En **Idioma**, defina el idioma de la campaña.
 
-   En **Tipo** definir el tipo de la campaña.
+   En **Tipo**, defina el tipo de campaña.
 
-   En **De** definir cómo aparecerá tu campaña en el cliente de correo electrónico.
+   En **De**, defina cómo aparecerá su campaña en el cliente de correo electrónico.
 
-   En **Asunto** definir qué asunto aparecerá en el cliente de correo electrónico.
+   En **Asunto**, defina qué asunto aparecerá en el cliente de correo electrónico.
 
-   En **Categoria** definir la categoria de la campaña. (Ej: **Oficial** para campañas oficiales)
+   En **Categoría**, defina la categoría de la campaña. (Ej.: **Oficial** para campañas oficiales)
 
-   Opcionalmente en **Etiquetas** definir etiquetas para categorizar tu campaña.
+   Opcionalmente, en **Etiquetas**, defina etiquetas para categorizar su campaña.
 
-   En **Objetivo** definir el objetivo de la campaña.
+   En **Objetivo**, defina el objetivo de la campaña.
 
-   En **Modelo** definir el modelo de mensaje de la campaña.
+   En **Plantilla**, defina la plantilla del mensaje de la campaña.
 
-   Hacer clic en **Próximo**.
+   Haga clic en **Siguiente**.
 
    ![Nueva Campaña](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_01.webp)

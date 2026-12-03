@@ -1,53 +1,53 @@
 ---
-title: Desbloquear tu usuario
+title: Desbloquear su cuenta
 tags:
-  - Usuários
-  - Times
-  - Permissões
+  - Usuarios
+  - Equipos
+  - Permisos
 ---
 
-# Desbloquear tu usuario
+# Desbloquear su cuenta
 
-::: tip Várias formas de acceder
-Puedes iniciar sesión con la cuenta de correo electrónico tradicional o interna de tu empresa.<br>
-Habla con tu equipo o con [Customer Success](mailto:cs@phishx.io).
+::: tip Varias formas de acceder
+Puede iniciar sesión con su cuenta de correo electrónico tradicional o con la cuenta interna de su empresa.<br>
+Consulte con su equipo o con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Como desbloquear tu usuario.
+Cómo desbloquear su cuenta.
 
-1. Acceder tu entorno PhishX.
+1. Acceda a su entorno PhishX.
 
-   Acceder en tu navegador a la dirección **SUBDOMINIO.phishx.io**.
+   Abra en su navegador la dirección **SUBDOMINIO.phishx.io**.
 
    ::: details Subdominio
-   Tu entorno PhishX se identifica por tu subdominio.<br>
-   Generalmente, tu subdominio será el mismo que el dominio principal de la página de tu empresa. (Ej: www.**phishx**.io -> **phishx**.phishx.io)<br>
-   Si tu empresa tiene más de un entorno en PhishX, puedes confirmar con tu equipo o con [Customer Success](mailto:cs@phishx.io), cuál es su dirección de acceso.
+   Su entorno en PhishX se identifica por su subdominio.<br>
+   Generalmente, su subdominio será el mismo que el dominio principal del sitio web de su empresa. (Ej.: www.**phishx**.io -> **phishx**.phishx.io)<br>
+   En caso de que su empresa tenga más de un entorno en PhishX, puede confirmar con su equipo o con [Customer Success](mailto:cs@phishx.io) cuál es su dirección de acceso.
    :::
 
-   ![Login](https://cdn.phishx.io/phishx-docs/images/phishx_login_01.webp)
+   ![Inicio de Sesión](https://cdn.phishx.io/phishx-docs/images/phishx_login_01.webp)
 
-2. Acceder al menú de ayuda en **Ayuda?** y **Desbloquear Cuenta**.
+2. Acceda al menú de ayuda en **Ayuda ?** y haga clic en **Desbloquear Cuenta**.
 
    ![Ayuda](https://cdn.phishx.io/phishx-docs/images/phishx_login_help_01.webp)
 
-3. Insertar tu **correo electrónico**.
+3. Ingrese su **correo electrónico**.
 
-   Hacer clic en **Desbloquear**.
+   Haga clic en **Desbloquear**.
 
-![Desbloqueo](https://cdn.phishx.io/phishx-docs/images/phishx_login_help_03_unlock.webp)
+![Desbloquear](https://cdn.phishx.io/phishx-docs/images/phishx_login_help_03_unlock.webp)
 
-4. Acceder al correo electrónico de desbloqueoo de cuenta.
+4. Abra el correo electrónico de desbloqueo de cuenta.
 
-   Hacer clic en **Elegir nueva Contraseña**.
+   Haga clic en **Elegir Nueva Contraseña**.
 
    ![Nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_login_unlock_02.webp)
 
-5. Elegir una nueva contraseña fuerte.
+5. Elija una nueva contraseña segura.
 
-   Insertar una **nueva contraseña** em ambos os campos **Senha**.
+   Ingrese una **nueva contraseña** en ambos campos de **Contraseña**.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_03.webp)
 

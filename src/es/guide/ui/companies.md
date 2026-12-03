@@ -1,7 +1,7 @@
 ---
 title: Cambiar empresa
 tags:
-  - Experiência
+  - Experiencia
   - Usuarios
   - Interfaz
   - UI
@@ -11,11 +11,11 @@ tags:
 # Cambiar empresa
 
 ::: tip Empresas y entornos
-Tu empresa puede tener acceso a múltiples entornos.
+Su empresa puede tener acceso a múltiples entornos.
 :::
 
-Dentro del menú del usuario, hacer clicen **Empresa**.
+Dentro del Menú de Usuario, haga clic en **Empresa**.
 
-Elegir la nueva empresa.
+Seleccione la nueva empresa.
 
-![Cambiar la Empresa](https://cdn.phishx.io/phishx-docs/images/phishx_ui_companies_01.webp)
+![Cambiar Empresa](https://cdn.phishx.io/phishx-docs/images/phishx_ui_companies_01.webp)

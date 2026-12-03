@@ -13,26 +13,26 @@ tags:
 
 ## Resumen
 
-1. Descarga imágenes para un **mensaje único** o decide **confiar en un remitente o dominio**.
+1. Descargue imágenes para un **único mensaje** o decida **confiar en un remitente o dominio**.
 
-## Configuraciones
+## Configuración
 
-1. **Abre el mensaje** entu **Microsoft Outlook**.
+1. **Abra el mensaje** en su **Microsoft Outlook**.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_outlook_safe_senders_list_01.jpg)
 
-2. **Decide** hacer el download de un **único mensaje** o **confiar en vários mensajes**.
+2. **Decida** descargar para un **único mensaje** o **confiar en varios mensajes**.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_outlook_safe_senders_list_02.jpg)
 
-| Opción                                                 | Descripción                                                               |
-| :----------------------------------------------------- | :------------------------------------------------------------------------ |
-| Descargar imágenes                                     | Descargar apenas imágenes para este mensaje.                              |
-| Agregar remitente a la lista de Remitentes Confiables  | Descarga y confía en cualquier mensaje de este remitente.                 |
-| Agregar el dominio a la lista de Remitentes Confiables | Descarga y confía en cualquier mensaje de este dominio. **Mejor opción**. |
+| Opción                                              | Descripción                                                                 |
+| :-------------------------------------------------- | :-------------------------------------------------------------------------- |
+| Descargar imágenes                                  | Descargar imágenes únicamente para este mensaje.                            |
+| Agregar remitente a la Lista de Remitentes Seguros  | Descargar y confiar en cualquier mensaje de este remitente.                 |
+| Agregar el dominio a la Lista de Remitentes Seguros | Descargar y confiar en cualquier mensaje de este dominio. **Mejor opción**. |
 
 <br>
 
-3. **Visualiza** tu mensaje con todas las fotos y contenido corregido.
+3. **Visualice** su mensaje con todas las imágenes y el contenido corregido.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_outlook_safe_senders_list_03.jpg)

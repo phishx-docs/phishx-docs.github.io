@@ -8,48 +8,48 @@ tags:
 
 # Crear un usuario
 
-::: tip Otras configuraciones de usuario
-Configuraciones avanzadas, como token de acceso, restablecimiento de contraseña, imagen de usuario, entre otras, que el usuario puede configurar en su perfil.
+::: tip Demás configuraciones del usuario
+Las configuraciones avanzadas, como token de acceso, restablecimiento de contraseñas, imagen del usuario, entre otras, pueden ser configuradas por el propio usuario en su perfil.
 :::
 
-Como crear um nuevo usuario.
+Cómo crear un nuevo usuario.
 
-1. Acceder al menú **Cnfiguraciones** -> **Usuáarios** -> **Usuarios**.
+1. Acceda al menú **Configuración** -> **Usuarios** -> **Usuarios**.
 
-2. Hacer clic en **Nuevo**.
+2. Haga clic en **Nuevo**.
 
    ![Nuevo Usuario](https://cdn.phishx.io/phishx-docs/images/phishx_users_create_01.webp)
 
-3. En **Nuevo Usuari**.
+3. En **Nuevo Usuario**.
 
-   En **Correo electrónico** definire una dirección de correo electrónico válida para el usuario.
+   En **Correo electrónico**, defina un correo electrónico válido para el usuario.
 
-   En **Nombre** definir un nombre para el usuario.
+   En **Nombre**, defina un nombre para el usuario.
 
-   En **Género**, definir un género para el usuario.
+   En **Género**, defina un género para el usuario.
 
-   En**Permisos** definir un permiso para el usuario. [Autorización](authorization/)
+   En **Permisos**, defina un permiso para el usuario. [Autorización](authorization/)
 
-   Opcionalmente en **Teléfono** insertar un teléfono válido.
+   Opcionalmente, en **Teléfono**, ingrese un teléfono válido.
 
    ::: details Teléfonos
-   El teléfono debe ingresarse en formato internacional. (Ej: +5511951570615)
+   El teléfono debe ingresarse en formato internacional. (Ej.: +5511951570615)
    :::
 
-   Opcionalmente en **Nacimiento** insertar la fecha de nacimiento del usuario.
+   Opcionalmente, en **Fecha de Nacimiento**, ingrese la fecha de nacimiento del usuario.
 
-   Opcionalmente en **Comunicaciones** definir qué tipos de comunicaciones PhishX recibirá el usuario.
+   Opcionalmente, en **Comunicaciones**, defina qué tipos de comunicaciones de PhishX recibirá el usuario.
 
-   En **País** definir el país del usuario.
+   En **País**, defina el país del usuario.
 
-   En **Idioma** definir el idioma del usuario.
+   En **Idioma**, defina el idioma del usuario.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Nuevo Usuario](https://cdn.phishx.io/phishx-docs/images/phishx_users_create_02.webp)
 
    ![Nuevo Usuario](https://cdn.phishx.io/phishx-docs/images/phishx_users_create_03.webp)
 
-4. Solicitar al usuario que revise su correo electrónico de bienvenida en su caja de entrada.
+4. Solicite al usuario que verifique en su bandeja de entrada el correo electrónico de bienvenida.
 
-   ![BBienvenida](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_01.webp)
+   ![Bienvenida](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_01.webp)

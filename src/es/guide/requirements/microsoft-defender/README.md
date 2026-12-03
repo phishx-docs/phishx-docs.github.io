@@ -9,13 +9,13 @@ tags:
 
 # Microsoft 365
 
-## Resumo
+## Resumen
 
-1. Acessar o **Microsoft Defender**. [Microsoft Defender](https://security.microsoft.com/antispam)
+1. Acceda a **Microsoft Defender**. [Microsoft Defender](https://security.microsoft.com/antispam)
 
-## Configurações
+## Configuración
 
-1. Acessar o **Microsoft Defender**.
+1. Acceda a **Microsoft Defender**.
 
    [Microsoft Defender](https://security.microsoft.com/antispam)
 

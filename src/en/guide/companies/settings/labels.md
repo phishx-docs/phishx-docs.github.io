@@ -8,15 +8,15 @@ tags:
 # Labels
 
 ::: tip Organize with custom labels
-Your company will be able to organize your content and campaigns with customized labels.
+Your company can organize its content and campaigns with custom labels.
 :::
 
-Manage your company's customized labels.
+Manage your company's custom labels.
 
-1. In **Settings** -> **Labels**.
+1. In **Settings** -> **Labels**:
 
-   Add a new. Click **+**.
+   Add a new one. Click **+**.
 
-   Insert a **Label**.
+   Enter the **label**.
 
    ![Labels](https://cdn.phishx.io/phishx-docs/images/phishx_settings_companies_labels_01.webp)

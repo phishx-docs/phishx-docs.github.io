@@ -11,34 +11,34 @@ tags:
 
 ## Resumen
 
-1. Editar tu Filtro de Conexión estándar en **proteccion** -> **filtro de conexión**. Agregar nuestra lista actual de IPs: [IPs](../ips.html#separado-por-linhas)
+1. Edite su Filtro de Conexión predeterminado en **protección** -> **filtro de conexión**. Agregue nuestra lista actual de IPs: [IPs](../ips.html#separado-por-lineas)
 
-## Configuraciones
+## Configuración
 
-1. Acceder al actual **Microsoft 365 Exchange admin center**.
+1. Acceda al **Microsoft 365 Exchange admin center** actual.
 
    [Exchange Admin Center](https://outlook.office365.com/ecp/)
 
    ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_365_10.webp)
 
-2. Ir para **filtro de conexión** en menú: **proteccion** -> **filtro de conexión**.
+2. Vaya a **filtro de conexión** en el menú: **protección** -> **filtro de conexión**.
 
-   Seleccionar tu Estándar. Hacer clic en **Editar**.
+   Seleccione su política predeterminada. Haga clic en **Editar**.
 
-   [Referencia](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/configure-the-connection-filter-policy)
+   [Referencia](https://docs.microsoft.com/es-es/microsoft-365/security/office-365-security/configure-the-connection-filter-policy)
 
    ![filtro de conexión](https://cdn.phishx.io/phishx-docs/images/microsoft_365_21.webp)
 
-3. En **filtrado de conexión** -> **Lista de IPs Permitidos**.
+3. En **filtrado de conexión** -> **Lista de IP permitidas**.
 
-   Hacer clic en **+**.
+   Haga clic en **+**.
 
-   Agregar nuestra lista actual de IPs: [IPs](../ips.html#separado-por-linhas).
+   Agregue nuestra lista actual de IPs: [IPs](../ips.html#separado-por-lineas).
 
-   ![Lista de IPs Permitidos](https://cdn.phishx.io/phishx-docs/images/microsoft_365_22.webp)
+   ![Lista de IP permitidas](https://cdn.phishx.io/phishx-docs/images/microsoft_365_22.webp)
 
-4. Hacer clic en **Salvar**.
+4. Haga clic en **Guardar**.
 
    ![Información](https://cdn.phishx.io/phishx-docs/images/microsoft_365_23.webp)
 
-5. Hacer clic en **Ok**.
+5. Haga clic en **Aceptar**.

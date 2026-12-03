@@ -1,74 +1,74 @@
 ---
-title: Perfil del usuario
+title: Perfil de usuario
 tags:
-  - Usuários
+  - Usuarios
   - Equipos
   - Permisos
 ---
 
-# Perfil del usuario
+# Perfil de usuario
 
-::: tip Múltiple fator de autenticación
-Te recomendamos habilitar tu Múltiple Fator de Autenticación.<br>
-Sigue el procedimiento con tu aplicación móvil de Autenticación.
+::: tip Autenticación de múltiples factores
+Le recomendamos habilitar su Autenticación de Múltiples Factores.<br>
+Siga el procedimiento con su aplicación móvil de autenticación.
 :::
 
-Como gestionar tu perfil de usuario.
+Cómo administrar su perfil de usuario.
 
-1. En el menúdel **Usuario**.
+1. En el menú de **Usuario**.
 
-   Hacer clic en **Perfil**.
+   Haga clic en **Perfil**.
 
-   ![Perfil del usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_01.webp)
+   ![Perfil de usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_01.webp)
 
 2. En **Perfil de Usuario**.
 
-   En **Nombre** definir tu nombre.
+   En **Nombre**, defina su nombre.
 
-   En **Género** definir uu género.
+   En **Género**, defina su género.
 
-   Opcionalmente en **Contraseña** e **Confirmar Contraseña** cambiar tu contraseña fuerte.
+   Opcionalmente, en **Contraseña** y **Confirmar Contraseña**, cambie su contraseña segura.
 
-   Opcionalmente en **Teléfono** insertar un teléfono válido.
+   Opcionalmente, en **Teléfono**, ingrese un teléfono válido.
 
    ::: details Teléfonos
-   El teléfono debe ingresarse en formato internacional. (Ej: +5511951570615)
+   El teléfono debe ingresarse en formato internacional. (Ej.: +5511951570615)
    :::
 
-   Opcionalmente en **Nacimiento** insertar la fecha de tu nacimiento.
+   Opcionalmente, en **Fecha de Nacimiento**, ingrese su fecha de nacimiento.
 
-   Opcionalmente en **Comunicaciones** definir qué tipo de comunicaciones de PhishX deseas recibir.
+   Opcionalmente, en **Comunicaciones**, defina qué tipos de comunicaciones de PhishX desea recibir.
 
-   En **País** definir tu país.
+   En **País**, defina su país.
 
-   En **Idioma** definir tu idioma.
+   En **Idioma**, defina su idioma.
 
-   Opcionalmente en **Imagen** arrastrar tu foto.
+   Opcionalmente, en **Imagen**, arrastre su foto.
 
-   ![Nuevo Usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_02.webp)
+   ![Perfil de Usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_02.webp)
 
-3. Opcionalmente definir tu Múltiplo Fator de Autenticación.
+3. Opcionalmente, configure su Autenticación de Múltiples Factores.
 
-   Hacer clic en **Autenticador**.
+   Haga clic en **Autenticador**.
 
-   Escanear el QR Code con su aplicación de autenticación móvil.
+   Escanee el código QR con su aplicación móvil de autenticación.
 
-   ::: details Aplicaciones de autenticación móvil
-   Busca en la tienda de aplicaciones por **Google Authenticator** o **Microsoft Authenticator**.
+   ::: details Aplicaciones móviles de autenticación
+   Busque en la tienda de aplicaciones **Google Authenticator** o **Microsoft Authenticator**.
    :::
 
-   Insertar el código temporal que aparecerá en tu aplicación.
+   Ingrese el código temporal que aparecerá en su aplicación.
 
-   Hacer clic en **Verificar**.
+   Haga clic en **Verificar**.
 
-   ![Perfil del usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_03.webp)
+   ![Perfil de usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_03.webp)
 
-   Cuando confirme que se marcó el botón **Habilitado**, hacer clic en **Volver**.
+   Al confirmar que el botón **Habilitado** quedó marcado, haga clic en **Volver**.
 
-   ![Perfil del usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_04.webp)
+   ![Perfil de usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_04.webp)
 
-4. Guardar tu perfil.
+4. Guarde su perfil.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
-   ![Perfil v](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_05.webp)
+   ![Perfil de usuario](https://cdn.phishx.io/phishx-docs/images/phishx_user_profile_05.webp)

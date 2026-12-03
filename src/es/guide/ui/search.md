@@ -1,8 +1,8 @@
 ---
-title: Pesquisar
+title: Buscar
 tags:
-  - Experiência
-  - Usuários
+  - Experiencia
+  - Usuarios
   - Interfaz
   - UI
   - UX
@@ -10,13 +10,13 @@ tags:
 
 # Buscar
 
-::: tip Busca
-Puedes buscar cualquier elemento en tu entorno.
+::: tip Búsqueda
+Puede buscar cualquier elemento de su entorno.
 :::
 
-Hacer clic en la **🔎**.
+Haga clic en **🔎**.
 
-Buscar por algún módulo o objeto.
+Busque algún módulo u objeto.
 
    <br>
 

@@ -1,7 +1,7 @@
 ---
 title: Enterprise applications
 tags:
-  # - Intregrations
+  # - Integrations
   - Microsoft
   - Azure
   - AD
@@ -9,7 +9,7 @@ tags:
 
 # Enterprise applications
 
-## TL;DR
+## Summary
 
 1. Edit your **Enterprise applications**. [Enterprise applications](https://portal.azure.com/#blade/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/AllApps)
 
@@ -25,27 +25,27 @@ tags:
 
 3. Go to **Properties**.
 
-   In **User assignment required?** select **Yes**.
+   Under **User assignment required?**, select **Yes**.
 
-   In **Visible to users?** select **No**.
+   Under **Visible to users?**, select **No**.
 
    Click **Save**.
 
    ![Properties](https://cdn.phishx.io/phishx-docs/images/azure_ad_15.webp)
 
-4. Go to **Users and Groups**.
+4. Go to **Users and groups**.
 
    Click **Add user**.
 
-   ![Users and Groups](https://cdn.phishx.io/phishx-docs/images/azure_ad_16.webp)
+   ![Users and groups](https://cdn.phishx.io/phishx-docs/images/azure_ad_16.webp)
 
-   In **Add Assignment** add your **Users** or **Groups**.
+   Under **Add Assignment**, add your **Users** or **Groups**.
 
    Click **Select**.
 
    Click **Assign**.
 
-   ![Users and Groups](https://cdn.phishx.io/phishx-docs/images/azure_ad_17.webp)
+   ![Users and groups](https://cdn.phishx.io/phishx-docs/images/azure_ad_17.webp)
 
 5. Go to **Permissions**.
 
@@ -53,7 +53,7 @@ tags:
 
    ![Permissions](https://cdn.phishx.io/phishx-docs/images/azure_ad_18.webp)
 
-   Log in with your **administrative account**.
+   Sign in with your **administrative account**.
 
    ![Permissions](https://cdn.phishx.io/phishx-docs/images/azure_ad_19.webp)
 

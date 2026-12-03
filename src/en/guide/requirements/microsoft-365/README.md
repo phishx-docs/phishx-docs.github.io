@@ -9,7 +9,7 @@ tags:
 
 # Microsoft 365
 
-## TL;DR
+## Summary
 
 1. Access the **Microsoft 365 Exchange admin center**. [Exchange Admin Center](https://outlook.office365.com/ecp/)
 

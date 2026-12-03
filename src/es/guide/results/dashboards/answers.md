@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Respuestas
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -13,25 +13,25 @@ tags:
 # Respuestas
 
 ::: tip Respuestas detalladas
-Puedes exportar todas las respuestas detalladas a través de nuestros informes o integrarse con tu plataforma de datos a través de nuestra API.<br>
-Para saber más como exportar tu informe [Informes](../reports/global)
+Puede exportar todas las respuestas detalladas a través de nuestros informes o mediante la integración con su plataforma de datos a través de nuestra API.<br>
+Para saber más sobre cómo exportar su informe: [Informes](../reports/global)
 :::
 
-Panel con todas las respuestas de los usuarios a feedbacks, encuestas, aceptación de políticas y otras interacciones.
+Panel con todas las respuestas de los usuarios para comentarios, encuestas, aceptaciones de políticas y demás interacciones.
 
-| Indicador      | Descripción                                                                                                                 |
-| :------------- | :-------------------------------------------------------------------------------------------------------------------------- |
-| Feedback       | Opinión de las personas basada en sentimientos: Excelente, bueno, regular y malo                                            |
-| NPS            | Opinión de las personas basada en NPS: 0 a 10.                                                                              |
-| Aceptación     | Resultados de la aceptación online de documentos y políticas.                                                               |
-| Simulación Web | Resultados de las páginas falsas.                                                                                           |
-| Cuestionarios  | Resultados de los cuestionarios.                                                                                            |
-| Otros          | Otros resultados basados ​​en las informaciones disponibles en las plantillas de mensajes, como dónde hizo clic la persona. |
+| Indicador      | Descripción                                                                                                           |
+| :------------- | :-------------------------------------------------------------------------------------------------------------------- |
+| Feedback       | Opinión de las personas basada en sentimientos: Excelente, bueno, regular y malo.                                     |
+| NPS            | Opinión de las personas basada en NPS: 0 a 10.                                                                        |
+| Aceptaciones   | Resultados de las aceptaciones en línea de documentos y políticas.                                                    |
+| Simulación Web | Resultados de las páginas falsas.                                                                                     |
+| Cuestionarios  | Resultados de los cuestionarios.                                                                                      |
+| Otros          | Otros resultados basados en la información disponible en las plantillas de mensajes, como dónde hizo clic la persona. |
 
-1. Acceder al menú **Resultados** -> **Paneles** -> **Respuestas**.
+1. Acceda al menú **Resultados** -> **Dashboards** -> **Respuestas**.
 
    ![Respuestas](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_answers_01.webp)
 
-2. Opcionalmente seguir los feedbacks, respuestas y otras informaciones de las interacciones de las personas.
+2. Opcionalmente, supervise los comentarios, las respuestas y demás información de las interacciones de las personas.
 
    ![Respuestas](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_answers_02.webp)

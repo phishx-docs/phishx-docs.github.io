@@ -9,67 +9,67 @@ tags:
 
 # Spam
 
-## Resumo
+## Resumen
 
-1. Adicionar nossa lista atual de domínios em **Spam**: [Domínios](../domains.html#separado-por-espacos)
+1. Agregue nuestra lista actual de dominios en **Spam**: [Dominios](../domains.html#separado-por-espacios)
 
-## Configurações
+## Configuración
 
-1. Ir para **Spam, phishing e malware**.
+1. Vaya a **Spam, phishing y malware**.
 
-   [Spam, phishing e malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
+   [Spam, phishing y malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_005.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_005.png)
 
-2. Editar **Spam**.
+2. Edite **Spam**.
 
-   [Referência](https://support.google.com/a/answer/2368132)
+   [Referencia](https://support.google.com/a/answer/2368132)
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_009.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_009.png)
 
-3. Adicionar a descrição **PhishX Settings**.
+3. Agregue la descripción **PhishX Settings**.
 
-4. Selecionar os checkboxes:
-   - **Ignore filtros de spam para remetentes internos.**
-   - **Ignore filtros de spam para mensagens de remetentes ou domínios em listas selecionadas.**
-   - **Ignore filtros de spam e oculte avisos para mensagens de remetentes ou domínios em listas selecionadas.**.
+4. Seleccione las casillas de verificación:
+   - **Omitir filtros de spam para remitentes internos.**
+   - **Omitir filtros de spam para mensajes de remitentes o dominios en listas seleccionadas.**
+   - **Omitir filtros de spam y ocultar advertencias para mensajes de remitentes o dominios en listas seleccionadas.**.
 
-5. Clicar em **Criar ou Editar Lista**.
+5. Haga clic en **Crear o editar lista**.
 
-   Clicar em **Adicionar Lista**.
+   Haga clic en **Agregar lista**.
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_010.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_010.png)
 
-   Adicionar o nome **PhishX**.
+   Agregue el nombre **PhishX**.
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_011.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_011.png)
 
-   Clicar em **Adicionar Endereços**.
+   Haga clic en **Agregar direcciones**.
 
-   Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-espacos)
+   Agregue nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-espacios)
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_012.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_012.png)
 
-   Clicar em **Adicionar**.
+   Haga clic en **Agregar**.
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_013.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_013.png)
 
-   Clicar **Salvar**.
+   Haga clic en **Guardar**.
 
-6. Em **Ignore filtros de spam para mensagens de remetentes ou domínios em listas selecionadas.**, clicar em **Usar Lista Existente**.
+6. En **Omitir filtros de spam para mensajes de remitentes o dominios en listas seleccionadas.**, haga clic en **Usar lista existente**.
 
-   Selecionar a lista **PhishX**.
+   Seleccione la lista **PhishX**.
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_015.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_015.png)
 
-7. Em **Ignore filtros de spam e oculte avisos para mensagens de remetentes ou domínios em listas selecionadas.**, clicar em **Usar Lista Existente**.
+7. En **Omitir filtros de spam y ocultar advertencias para mensajes de remitentes o dominios en listas seleccionadas.**, haga clic en **Usar lista existente**.
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_015.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_015.png)
 
-   Selecionar a lista **PhishX**.
+   Seleccione la lista **PhishX**.
 
-8. Clicar **Salvar**.
+8. Haga clic en **Guardar**.
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_016.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_016.png)
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_017.png)
+   ![Spam, phishing y malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_017.png)

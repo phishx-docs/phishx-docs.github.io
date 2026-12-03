@@ -1,33 +1,33 @@
 ---
-title: Microsoft Teams - Importar Contatos
+title: Microsoft Teams - Importar Contactos
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Teams
 ---
 
-# Microsoft Teams - Importar Contatos
+# Microsoft Teams - Importar Contactos
 
-::: tip Importação pode levar alguns minutos
-Dependendo do volume de usuários e canais, a importação pode levar alguns minutos para concluir. Você receberá uma notificação e poderá acompanhar as novas listas de contatos.
+::: tip La importación puede tardar algunos minutos
+Dependiendo del volumen de usuarios y canales, la importación puede tardar algunos minutos en completarse. Recibirá una notificación y podrá hacer seguimiento de las nuevas listas de contactos.
 :::
 
-## Configurações
+## Configuración
 
-1. Acessar a **Plataforma PhishX**.
+1. Acceder a la **Plataforma PhishX**.
 
-   Ir em **Integrações**, **Microsoft Teams** e **Ambientes**.
+   Ir a **Integraciones**, **Microsoft Teams** y **Entornos**.
 
-   Escolher o **Ambiente** e clicar no menu de opções em **Importar**.
+   Seleccionar el **Entorno** y hacer clic en **Importar** en el menú de opciones.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_301.png)
 
-2. Após alguns minutos, você receberá a notificação de importação concluída.
+2. Después de unos minutos, recibirá la notificación de importación completada.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_303.png)
 
-3. Você poderá visualizar as novas listas de contatos em **Pessoas** e **Listas**.
+3. Podrá visualizar las nuevas listas de contactos en **Personas** y **Listas**.
 
-   Para facilitar, você pode filtrar pelo nome **Microsoft Teams**.
+   Para facilitar la búsqueda, puede filtrar por el nombre **Microsoft Teams**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_304.png)

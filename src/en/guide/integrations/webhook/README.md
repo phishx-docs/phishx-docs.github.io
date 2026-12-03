@@ -1,52 +1,52 @@
 ---
 title: Webhook
 tags:
-  - Integrações
+  - Integrations
   - API
-  - Auditoria
+  - Audit
   - Webhook
 ---
 
 # Webhook
 
-## Configurações
+## Settings
 
-1. Acessar a plataforma **PhishX**.
+1. Access the **PhishX** platform.
 
-No menu lateral, acessar: **Configurações** e **Perfil da Empresa**.
+In the sidebar menu, go to: **Settings** and **Company Profile**.
 
-No menu interno, acessar: **Segurança**.
+In the inner menu, go to: **Security**.
 
-Expandir **Webhook**.
+Expand **Webhook**.
 
 ![Webhook](https://cdn.phishx.io/phishx-docs/images/webhook_001.png)
 
-Habilitar em **Habilitado**.
+Enable it under **Enabled**.
 
-Definir um **segredo** em **Segredo**.
+Set a **secret** under **Secret**.
 
-**OBS**: opcionalmente você poderá validar a integridade dos dados ao receber os eventos.
+**Note**: optionally, you can validate data integrity when receiving events.
 
-Em **URL**, definir o endereço de sua estrutura que vai receber os eventos via **POST**.
+Under **URL**, set the address of your infrastructure that will receive events via **POST**.
 
-Habilitar **todas as auditorias** ou selecionar algumas.
+Enable **all audits** or select specific ones.
 
-| Tópico               | Descrição                                                                                                                                               |
-| :------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Auditoria - API      | Captura chamadas realizadas contra as APIs da plataforma, mapeando endpoints consumidos, chaves utilizadas e status das requisições.                    |
-| Auditoria - Acessos  | Registra tentativas e concessões de acesso a recursos, áreas restritas e funcionalidades dentro da plataforma.                                          |
-| Auditoria - Mudanças | Rastreia o ciclo de vida e modificações em entidades críticas (criação, edição e exclusão de dados), contendo o antes e o depois das alterações.        |
-| Auditoria - Login    | Monitora eventos de autenticação de usuários, registrando tentativas de login com sucesso ou falha, métodos utilizados (MFA/SSO) e contexto de conexão. |
-| Auditoria - Logout   | Notifica o encerramento de sessões ativas por iniciativa do usuário, expiração por inatividade ou revogação administrativa.                             |
-| Auditoria - Erro     | Notifica falhas de processamento, erros de execução ou exceções operacionais para triagem rápida e proativa de anomalias.                               |
+| Topic           | Description                                                                                                                                              |
+| :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Audit - API     | Captures calls made against the platform's APIs, mapping consumed endpoints, keys used, and request statuses.                                            |
+| Audit - Access  | Logs access attempts and grants to resources, restricted areas, and features within the platform.                                                        |
+| Audit - Changes | Tracks the lifecycle and modifications of critical entities (creation, editing, and deletion of data), including before and after states of the changes. |
+| Audit - Login   | Monitors user authentication events, logging successful or failed login attempts, methods used (MFA/SSO), and connection context.                        |
+| Audit - Logout  | Notifies the termination of active sessions initiated by the user, inactivity expiration, or administrative revocation.                                  |
+| Audit - Error   | Notifies processing failures, execution errors, or operational exceptions for rapid and proactive triage of anomalies.                                   |
 
-Clicar em **Atualizar**.
+Click **Update**.
 
-**OBS**: recomendamos ter a estrutura para receber os eventos já configurada.
+**Note**: we recommend having the infrastructure to receive events already configured.
 
-## Exemplo de Eventos
+## Sample Events
 
-### Cabeçalho
+### Header
 
 ```json
 [
@@ -58,7 +58,7 @@ Clicar em **Atualizar**.
 ]
 ```
 
-### Dados
+### Data
 
 ```json
 {
@@ -102,8 +102,8 @@ Clicar em **Atualizar**.
 }
 ```
 
-### Verificação Opcional
+### Optional Verification
 
-Você pode opcionalmente verificar a integridade dos dados validando os **dados** com as informações **x-signature** e **x-signature-timestamp**.
+You can optionally verify data integrity by validating the **data** with the **x-signature** and **x-signature-timestamp** information.
 
-Caso tenha interesse, nosso time de **Customer Success** pode apoiar.
+If you are interested, our **Customer Success** team can assist you.

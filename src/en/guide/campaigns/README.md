@@ -13,13 +13,13 @@ Manage campaigns.
 
 <br>
 
-| Module                     | Description                                                     |
-| :------------------------- | :-------------------------------------------------------------- |
-| [Campaigns](campaigns/)    | Manage campaigns.                                               |
-| [Schedules](schedules/)    | Manage submitted schedules.                                     |
-| [Messages](messages/)      | Manage outgoing messages.                                       |
-| [Suggestions](suggestions) | Acquire the suggested campaigns from PhishX's Customer Success. |
-| [Approvals](approvals)     | Manage campaign approvals.                                      |
+| Module                     | Description                                             |
+| :------------------------- | :------------------------------------------------------ |
+| [Campaigns](campaigns/)    | Manage campaigns.                                       |
+| [Schedules](schedules/)    | Manage sent schedules.                                  |
+| [Messages](messages/)      | Manage sent messages.                                   |
+| [Suggestions](suggestions) | Acquire campaigns suggested by PhishX Customer Success. |
+| [Approvals](approvals)     | Manage campaign approvals.                              |
 
 <br>
 

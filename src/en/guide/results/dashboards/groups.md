@@ -1,28 +1,28 @@
 ---
 layout: TableLayout-2-25_75
-title: Grupos
+title: Groups
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Grupos
+# Groups
 
-::: tip Avaliação comparativa
-Além de poder comparar a quantidade numérica direta dos resultados de suas campanhas, você pode comparar os resultados de conversão, cliques sobre as interações das mensagens, com a média histórica de sua empresa ou da PhishX.
+::: tip Benchmarking
+In addition to comparing the direct numerical counts of your campaign results, you can compare conversion results—clicks over message interactions—with your company's historical average or PhishX's.
 :::
 
-Painel para comparar resultados com o histórico da empresa e global.
+Dashboard for comparing results with your company's historical average and the global average.
 
-| Indicador | Descrição                                  |
-| :-------- | :----------------------------------------- |
-| Todos     | Todos os resultados consolidados.          |
-| Grupos    | Resultados segmentados pelo filtro Grupos. |
+| Indicator | Description                             |
+| :-------- | :-------------------------------------- |
+| All       | All consolidated results.               |
+| Groups    | Results segmented by the Groups filter. |
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Grupos**.
+1. Access the **Results** -> **Dashboards** -> **Groups** menu.
 
-   ![Grupos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_groups_01.webp)
+   ![Groups](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_groups_01.webp)

@@ -8,36 +8,36 @@ tags:
 ## Programación
 
 ::: tip Programación de la campaña
-Puedes programar tu campaña para el próximo lunes o el próximo mes.<br>
-Además, la programación de campañas permite la segmentación automática en grupos, lo que garantiza una entrega controlada a intervalos periódicos hasta que todas las personas reciban tu campaña.
+Puede programar su campaña para el próximo lunes o para el próximo mes.<br>
+Además, la Programación de la Campaña permite la segmentación automática en grupos, garantizando un envío controlado en intervalos periódicos hasta que todas las personas reciban su campaña.
 :::
 
-Gestione la programación de tu campaña.
+Gestione las programaciones de su campaña.
 
-1. En **Configuraciones** -> **Programación**.
+1. En **Configuración** -> **Programación**.
 
-2. Opcionalmente para programar el inicio de tu campaña.
+2. Opcionalmente, para programar el inicio de su campaña.
 
-   En **Inicio** definir si el módulo estará habilitado.
+   En **Inicio**, defina si el módulo estará habilitado.
 
-   Opcionalmente en **Dividir** definir si habrá más de una programación segmentada en intervalos.
+   Opcionalmente, en **Dividir**, defina si habrá más de una programación segmentada en intervalos.
 
-   En **Fecha** definir el horario global **UTC** para empezar tu programación.
+   En **Fecha**, defina el horario global **UTC** para iniciar su programación.
 
-   Opcionalmente en **Grupos** definir cuántas veces será segmentado tu programación.
+   Opcionalmente, en **Grupos**, defina cuántas veces se segmentará su programación.
 
-   Opcionalmente en **Intervalo** definir el intervalo entre cada segmento de tu programación.
+   Opcionalmente, en **Intervalo**, defina el intervalo entre cada segmento de su programación.
 
-   Opcionalmente en **Unidad** definir la unidad del intervalo entre cada segmento de tu programación.
+   Opcionalmente, en **Unidad**, defina la unidad del intervalo entre cada segmento de su programación.
 
-   ![Comienzo](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_schedule_01.webp)
+   ![Inicio](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_schedule_01.webp)
 
-3. Opcionalmente para programar la terminación automática de tu campaña.
+3. Opcionalmente, para programar la finalización automática de su campaña.
 
-   En **Fin** definir si el módulo estará habilitado.
+   En **Fin**, defina si el módulo estará habilitado.
 
-   En **Intervalo** definir el intervalo de duración de tu campaña.
+   En **Intervalo**, defina el intervalo de duración de su campaña.
 
-   En **Unidad** definir la unidad del intervalo de duración de tu campaña.
+   En **Unidad**, defina la unidad del intervalo de duración de su campaña.
 
    ![Fin](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_schedule_02.webp)

@@ -9,21 +9,21 @@ tags:
 # Summary
 
 ::: tip User permissions
-Each user can have different permissions.<br>
-Your experience on the platform may be different according to your current profile.
+Each user may have different access levels and permissions.<br>
+Your experience on the platform may be tailored according to your current profile.
 :::
 
 Manage campaigns.
 
-| Action                   | Description                                                                  |
-| :----------------------- | :--------------------------------------------------------------------------- |
-| Export                   | Export the campaign results.                                                 |
-| [View](view)             | View the campaign with the public address.                                   |
-| [Authenticate](auth)     | View the campaign with the public address that requires user authentication. |
-| [Clone](create_campaign) | Clone the campaign.                                                          |
-| [Edit](create_campaign)  | Edit the campaign.                                                           |
-| Disable                  | Disable the campaign.                                                        |
-| Delete                   | Remove the campaign.                                                         |
+| Action                   | Description                                                                   |
+| :----------------------- | :---------------------------------------------------------------------------- |
+| Export                   | Export campaign results.                                                      |
+| [View](view)             | View the campaign using its public address.                                   |
+| [Authenticate](auth)     | View the campaign using the public address that requires user authentication. |
+| [Clone](create_campaign) | Clone the campaign.                                                           |
+| [Edit](create_campaign)  | Edit the campaign.                                                            |
+| Disable                  | Disable the campaign.                                                         |
+| Remove                   | Remove the campaign.                                                          |
 
 <br>
 

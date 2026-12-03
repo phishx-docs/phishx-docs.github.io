@@ -2,7 +2,7 @@
 title: Edit settings
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
@@ -11,17 +11,17 @@ tags:
 
 # Edit settings
 
-::: tip Standard dashboards
-The dashboards by default show the results of your official campaigns for the past 3 months in your company's standard colors.<br>
-You can quickly filter on any panel to get the results you want, and optionally export the indicators or reports, or save these settings for use in the future.
+::: tip Default dashboards
+By default, dashboards show the results of your official campaigns from the last 3 months using your company's default colors.<br>
+You can quickly filter any dashboard to obtain the desired results, and optionally export indicators or reports, or save those settings for future use.
 :::
 
-Manage company and user settings.
+Manage your company and user settings.
 
 1. Access the **Results** -> **Settings** menu.
 
-2. In **Company** define the standard filters for the company's dashboards.
+2. Under **Company**, set the default filters for the company dashboards.
 
-3. Optionally in **User** define the default filters for the dashboards for your user.
+3. Optionally, under **User**, set the default filters for your user's dashboards.
 
    ![Settings](https://cdn.phishx.io/phishx-docs/images/phishx_results_settings_02.webp)

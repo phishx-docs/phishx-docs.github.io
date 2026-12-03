@@ -1,54 +1,54 @@
 ---
-title: Google Sync - Configurações
+title: Google Sync - Settings
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Workspace
   - Gsuite
 ---
 
-# Sincronização de Contatos da Google - Configurações
+# Google Contact Sync - Settings
 
-## Configurações
+## Settings
 
-1. Acessar a **Plataforma PhishX**, ir em **Pessoas** -> **Sincronia** e escolher no menu interior **Google**.
+1. Access the **PhishX Platform**, go to **People** -> **Sync**, and select **Google** in the inner menu.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_001.png)
 
-2. Clicar em **Ações** e **Autenticar**.
+2. Click **Actions** and **Authenticate**.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_002.png)
 
-3. Autenticar com uma **Credencial Administrativa**.
+3. Authenticate with an **Administrative Credential**.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_003.png)
 
-4. Conceder o **Consentimento** e aprovar as **Permissões**.
+4. Grant **Consent** and approve the **Permissions**.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_004.png)
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_005.png)
 
-5. Acessar novamente a **Plataforma PhishX**.
+5. Return to the **PhishX Platform**.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_006.png)
 
-6. Ir em **Pessoas** -> **Sincronia** e escolher no menu interior **Google**.
+6. Go to **People** -> **Sync** and select **Google** in the inner menu.
 
-   Clicar em **Ações** e **Editar**.
+   Click **Actions** and **Edit**.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_007.png)
 
-7. Opcionalmente, escolher quais **Domínios** e **Grupos** para sincronizar.
+7. Optionally, choose which **Domains** and **Groups** to synchronize.
 
-   Clicar em **Atualizar**.
+   Click **Update**.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_008.png)
 
-8. Clicar em **Ações** e **Importar** para sincronizar manualmente.
+8. Click **Actions** and **Import** to synchronize manually.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_009.png)
 
-9. Verifique as **Listas** e **Contatos** sincronizados em **Pessoas** -> **Listas**.
+9. Check the synchronized **Lists** and **Contacts** in **People** -> **Lists**.
 
    ![Google Sync](https://cdn.phishx.io/phishx-docs/images/google_sync_010.png)

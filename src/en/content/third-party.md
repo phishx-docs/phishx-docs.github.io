@@ -1,13 +1,13 @@
 ---
 layout: TableLayout-2-75_25
-title: Third-party
+title: Third-Party
 tags:
   - Content
   - Video
   - PDF
 ---
 
-# Third-party
+# Third-Party
 
 ## Videos
 

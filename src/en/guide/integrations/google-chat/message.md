@@ -1,36 +1,33 @@
 ---
-title: Google Chat - Mensagem
+title: Google Chat - Message
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Chat
 ---
 
-# Google Chat - Mensagem
+# Google Chat - Message
 
-::: tip Formatação de Mensagens
-Com o Google Chat, você pode adicionar formatação básica a uma mensagem de texto, incluindo negrito, itálico e tachado, usando um pequeno subconjunto da sintaxe Markdown.
+::: tip New users
+Newly created users may need to wait for internal permission replication in your Google environment. We recommend testing test message delivery on the platform before launching an official campaign. This replication can take up to a few hours.
 :::
 
-## Configurações
+## Settings
 
-1. Acessar a **Plataforma PhishX**.
+1. Access the **PhishX Platform**.
 
-   Ir em **Integrações**, **Google Chat** e **Usuários**.
+   Go to **Integrations**, **Google Chat**, and **Users**.
 
-   Escolher o **Usuário** e clicar no menu de opções em **Mensagem**.
+   Select the **User** and click **Message** in the options menu.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_201.png)
-   ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_201.png)
 
-2. Preencher o **e-mail** da pessoa que vai receber e a **mensagem**.
+2. Fill in the recipient's **email** and the **message**.
 
-   Clicar em **Enviar**.
+   Click **Send**.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_202.png)
-   ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_202.png)
 
-3. A pessoa vai receber a mensagem em seu **Google Chat**.
+3. The person will receive the message in their **Google Chat**.
 
-   ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_203.png)
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_203.png)

@@ -1,41 +1,39 @@
 ---
-title: Google Chat - Usuário
+title: Google Chat - User
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Chat
 ---
 
-# Google Chat - Usuário
+# Google Chat - User
 
-::: tip Múltiplos Usuários e Vozes
-Você pode cadastrar múltiplos usuários que servirão de "vozes" para suas mensagens e campanhas. Usuários podem ser reais, criados para canais de comunicações específicos, como segurança ou privacidade, ou temporários.
+::: tip Multiple Users and Voices
+You can register multiple users that will serve as "voices" for your messages and campaigns. Users can be real, created for specific communication channels such as security or privacy, or temporary.
 :::
 
-## Configurações
+## Settings
 
-1. Acessar a **Plataforma PhishX**.
+1. Access the **PhishX Platform**.
 
-   Ir em **Integrações**, **Google Chat** e **Usuários**.
+   Go to **Integrations**, **Google Chat**, and **Users**.
 
-   Clicar em **Ações** e **Adicionar**.
-   Clicar em **Ações** e **Adicionar**.
+   Click **Actions** and **Add**.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_101.png)
-   ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_101.png)
 
-2. Inserir o **email** do contato a ser utilizado e os **domínios** (separados por espaços) que poderão receber mesnagens desse usuário.
-3. Inserir o **email** do contato a ser utilizado e os **domínios** (separados por espaços) que poderão receber mesnagens desse usuário.
+2. Enter the **email** of the contact to be used and the **domains** (separated by spaces) that will be allowed to receive messages from this user.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_102.png)
-   ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_102.png)
 
-   Clicar em **Atualizar**.
-   Clicar em **Atualizar**.
+   Click **Update**.
 
-4. Opcionalmente, verificar os **usuários** e **domínios** na **Plataforma PhishX**.
-5. Opcionalmente, verificar os **usuários** e **domínios** na **Plataforma PhishX**.
+3. Optionally, verify the **users** and **domains** on the **PhishX Platform**.
 
-   Ir em **Integrações**, **Google Chat** e **Usuários**.
+   Go to **Integrations**, **Google Chat**, and **Users**.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_103.png)
+
+4. **Note**: Newly created users can be added, although sending messages may require waiting for internal replication in your Google environment. We recommend testing test message delivery on the platform before launching an official campaign. This replication can take up to a few hours.
+
+   ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_104.png)

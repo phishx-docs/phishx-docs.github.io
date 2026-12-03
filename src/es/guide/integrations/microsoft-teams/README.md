@@ -2,24 +2,24 @@
 layout: TableLayout-2-25_75
 title: Microsoft Teams
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Teams
 ---
 
 # Microsoft Teams
 
-::: tip Consumo de Assinatura da Microsoft
-Cada usuário cadastrado consome uma assinatura válida do seu contrato com a Microsoft. Usuários podem ser reais, criados para canais de comunicações específicos, como segurança ou privacidade, ou temporários.
+::: tip Consumo de Suscripción de Microsoft
+Cada usuario registrado consume una licencia válida de su contrato con Microsoft. Los usuarios pueden ser reales, creados para canales de comunicación específicos, como seguridad o privacidad, o temporales.
 :::
 
-## Configurações
+## Configuración
 
-| Método                       | Descrição                        |
-| :--------------------------- | :------------------------------- |
-| [Tenant](tenant/)            | Configurações do Tenant.         |
-| [Usuário](user/)             | Configurações dos Usuários.      |
-| [Importar Contatos](import/) | Importação de Contatos do Teams. |
-| [Mensagem](message/)         | Envio de mensagens de teste.     |
+| Método                        | Descripción                        |
+| :---------------------------- | :--------------------------------- |
+| [Tenant](tenant/)             | Configuración del Tenant.          |
+| [Usuario](user/)              | Configuración de Usuarios.         |
+| [Importar Contactos](import/) | Importación de Contactos de Teams. |
+| [Mensaje](message/)           | Envío de mensajes de prueba.       |
 
 <br>

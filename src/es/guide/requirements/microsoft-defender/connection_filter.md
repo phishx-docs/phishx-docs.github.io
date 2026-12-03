@@ -1,5 +1,5 @@
 ---
-title: Filtro de conexão
+title: Filtro de conexión
 tags:
   - Requisitos
   - Microsoft
@@ -7,32 +7,36 @@ tags:
   - Defender
 ---
 
-# Filtro de conexão
+# Filtro de conexión
 
-## Resumo
+::: tip Envíos Directos
+El envío mediante Conectores es opcional cuando no es posible configurar las capas tradicionales de seguridad con nuestras IPs y Dominios en sus respectivas listas de permitidos. Algunas funcionalidades pueden no funcionar correctamente debido a limitaciones del envío directo mediante Conectores.
+:::
 
-1. Editar a **Política de filtro de conexão (Padrão)** em **Políticas e regras** -> **Políticas de ameaças** -> **Políticas de antispam**. Adicionar nossa lista atual de IPs: [IPs](../ips.html#separado-por-linhas)
+## Resumen
 
-## Configurações
+1. Edite la **Política de filtro de conexión (Predeterminada)** en **Políticas y reglas** -> **Políticas de amenazas** -> **Políticas antispam**. Agregue nuestra lista actual de IPs: [IPs](../ips.html#separado-por-lineas)
 
-1. Acessar o atual **Microsoft Defender**.
+## Configuración
+
+1. Acceda al **Microsoft Defender** actual.
 
    [Microsoft Defender](https://security.microsoft.com/antispam)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_01.png)
 
-2. Editar a **Política de filtro de conexão (Padrão)**.
+2. Edite la **Política de filtro de conexión (Predeterminada)**.
 
-   [Referência](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/configure-the-connection-filter-policy)
+   [Referencia](https://docs.microsoft.com/es-es/microsoft-365/security/office-365-security/configure-the-connection-filter-policy)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_02.png)
 
-3. Clicar em **Editar política de filtro de conexão**.
+3. Haga clic en **Editar política de filtro de conexión**.
 
-   Em **Always allow messages from the following IP addresses or address range:** adicionar nossa lista atual de IPs: [IPs](../ips.html#separado-por-linhas).
+   En **Always allow messages from the following IP addresses or address range:** agregue nuestra lista actual de IPs: [IPs](../ips.html#separado-por-lineas).
 
-   Clicar em **Salvar**.
+   Haga clic en **Guardar**.
 
-   Clicar em **Fechar**.
+   Haga clic en **Cerrar**.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_03.png)

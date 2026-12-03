@@ -8,14 +8,14 @@ tags:
 ## Editor
 
 ::: tip Reuse templates
-You can make specific changes to a campaign template or use templates in multiple campaigns.
+You can make specific changes to a campaign's template or use templates across multiple campaigns.
 :::
 
 Manage campaign template customizations.
 
 1. In **Template**.
 
-   Optionally in **Template** define your campaign template customizations.
+   Optionally, in **Template**, define your customizations for the campaign template.
 
    Click **Submit**.
 

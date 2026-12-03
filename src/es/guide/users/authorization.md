@@ -2,38 +2,38 @@
 layout: TableLayout-2-25_75
 title: Autorización
 tags:
-  - Usuários
+  - Usuarios
   - Equipos
   - Permisos
 ---
 
 # Autorización
 
-::: tip Várias perfiles de acceso
-PhishX tiene varios perfiles de acceso, que van desde solo lectura, acceso específico para la creación de contenido, acceso de administrador completo y muchos otros perfiles.
+::: tip Múltiples perfiles de acceso
+PhishX cuenta con varios perfiles de acceso, que van desde solo lectura, accesos específicos para la creación de contenido, acceso total de administrador y muchos otros perfiles.
 :::
 
-Permisos de usuario.
+Permisos de usuarios.
 
 ## Empresa
 
-Permisos de usuarios para el entorno de tu empresa.
+Permisos de usuarios para el entorno de su empresa.
 
-| Permiso                         | Descripción                                                       |
-| :------------------------------ | :---------------------------------------------------------------- |
-| Usuario de la cuenta            | Perfil con acceso de solo lectura.                                |
-| Editor de modelos de la Cuenta  | Perfil con permiso para crear contenido.                          |
-| Editor de personas de la Cuenta | Perfil con permiso para gestionar listas de contactos.            |
-| Editor de campaña de la Cuenta  | Perfil con permiso para crear campañas.                           |
-| Administrador de la Cuenta      | Perfil con permiso administrativa y acceso de escrita.            |
-| Supervisor de la Cuenta         | Perfil Administrador de cuenta con permiso para eliminar objetos. |
+| Permiso                           | Descripción                                                          |
+| :-------------------------------- | :------------------------------------------------------------------- |
+| Usuario de la Cuenta              | Perfil con acceso de solo lectura.                                   |
+| Editor de Plantillas de la Cuenta | Perfil con permiso para crear contenido.                             |
+| Editor de Personas de la Cuenta   | Perfil con permiso para administrar listas de contactos.             |
+| Editor de Campañas de la Cuenta   | Perfil con permiso para crear campañas.                              |
+| Administrador de la Cuenta        | Perfil con permisos administrativos y acceso de escritura.           |
+| Supervisor de la Cuenta           | Perfil de Administrador de cuenta con permiso para eliminar objetos. |
 
 ## Grupo de Negocios
 
-Permisos de usuario para el grupo de negocios de tu empresa.
+Permisos de usuarios para el grupo de negocios de su empresa.
 
-| Permiso                 | Descripción                                                       |
-| :---------------------- | :---------------------------------------------------------------- |
-| Usuario del Grupo       | Perfil con acceso de solo lectura.                                |
-| Administrador del Grupo | Perfil con permiso administrativa y acceso de escrita.            |
-| Supervisor del Grupo    | Perfil Administrador de cuenta con permiso para eliminar objetos. |
+| Permiso                 | Descripción                                                          |
+| :---------------------- | :------------------------------------------------------------------- |
+| Usuario del Grupo       | Perfil con acceso de solo lectura.                                   |
+| Administrador del Grupo | Perfil con permisos administrativos y acceso de escritura.           |
+| Supervisor del Grupo    | Perfil de Administrador de cuenta con permiso para eliminar objetos. |

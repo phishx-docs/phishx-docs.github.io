@@ -3,72 +3,72 @@ title: Importar lista
 tags:
   - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
 # Importar lista
 
-::: tip Agregar nuevas informaciones
-Puedes importar y actualizar informaciones de los contactos existentes con el mismo correo electrónico.
+::: tip Agregar nueva información
+Puede importar y actualizar información de los contactos existentes con el mismo correo electrónico.
 :::
 
-1. Acceder al menú **Personas** -> **Listas**.
+1. Acceda al menú **Personas** -> **Listas**.
 
    ![Listas](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_01.webp)
 
-2. Hacer clic en **Acciones** -> **Nuevo**.
+2. Haga clic en **Acciones** -> **Nuevo**.
 
    ![Agregar Lista](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_new_01.webp)
 
 3. En **Nueva Lista**:
 
-   En **Nombre** definir un nombre único para tu lista.
+   En **Nombre**, defina un nombre único para su lista.
 
-   En **País** definir el país principal de tu lista.
+   En **País**, defina el país principal de su lista.
 
-   En **Idioma** definir el idioma principal para tu lista.
+   En **Idioma**, defina el idioma principal para su lista.
 
-   Opcionalmente en **Etiquetas** definir etiquetas para categorizar tu lista.
+   Opcionalmente, en **Etiquetas**, defina etiquetas para categorizar su lista.
 
-   Opcionalmente en **Estándar** definir el estándar de tu correo electrónico y campos.
+   Opcionalmente, en **Estándar**, defina el estándar de su correo electrónico y campos.
 
-   Hacer clic en **Acciones** -> **Importar Archivo**.
+   Haga clic en **Acciones** -> **Importar Archivo**.
 
    ![Nueva Lista](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_new_02.webp)
 
 4. En **Cargar Lista**:
 
-   En **Archivo** Elegir tu archivo en formato **XLSX**.
+   En **Archivo**, elija su archivo en formato **XLSX**.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ::: details Archivo en formato XLSX
-   Tu archivo solo necesita una pestaña principal.<br>
-   Tu archivo no puede tener ninguna protección por contraseña.<br>
-   Tu archivo debe tener al menos una columna con el encabezado **correo electrónico** y el respectiva **correo electrónico** valido del contacto.<br>
-   Opcionalmente insertar en el encabezado **phone** un teléfono valido.<br>
+   Su archivo debe tener únicamente una pestaña principal.<br>
+   Su archivo no puede tener protección por contraseña.<br>
+   Su archivo debe tener al menos una columna con el encabezado **e-mail** y el respectivo correo electrónico válido del contacto.<br>
+   Opcionalmente, inserte en el encabezado **phone** un teléfono válido.<br>
    No importaremos contactos con correos electrónicos duplicados.
    :::
 
    ::: details Teléfonos
-   El teléfono necesita ser informado en formato internacional. (Ej: +5511951570615)
+   El teléfono debe indicarse en formato internacional. (Ej.: +5511951570615)
    :::
 
    ![Cargar Lista](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_new_03.webp)
 
 5. En **Elegir Columnas**:
 
-   Opcionalmente eliminar las columnas no necesarias.
+   Opcionalmente, elimine las columnas innecesarias.
 
-   Opcionalmente rennombrar las columnas.
+   Opcionalmente, renombre las columnas.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Elegir Columnas](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_new_04.webp)
 
 6. En **Lista de Contactos**:
 
-   Verificar la cantidad de contactos importados.
+   Verifique la cantidad de contactos importados.
 
    ![Lista de Contactos](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_new_05.webp)

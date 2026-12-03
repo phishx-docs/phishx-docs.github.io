@@ -1,7 +1,7 @@
 ---
 title: Google Gmail - Cliente
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Gmail
   - Workspace
@@ -9,22 +9,22 @@ tags:
 
 # Google Gmail - Cliente
 
-::: tip Clientes Web e Mobile
-Os clientes Web e Mobile tem interfaces diferentes.
+::: tip Clientes Web y Móvil
+Los clientes Web y Móvil tienen interfaces diferentes.
 :::
 
-## Configurações
+## Configuración
 
-1. Acessar o **Google Gmail**.
+1. Acceda a **Google Gmail**.
 
-2. Escolher uma **mensagem**.
+2. Elija un **mensaje**.
 
-   Clicar no ícone da **PhishX**.
+   Haga clic en el icono de **PhishX**.
 
-   **Observação: Os clientes Web e Mobile tem interfaces diferentes.**
+   **Nota: Los clientes Web y Móvil tienen interfaces diferentes.**
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_003.png)
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_004.png)
 
-3. Clicar em **X** para encerrar o relato da mensagem.
+3. Haga clic en **X** para cerrar el reporte del mensaje.

@@ -8,13 +8,13 @@ tags:
 # Suggestions
 
 ::: tip New suggestions
-The PhishX Customer Success team produces new suggestions every month.<br>
-If you didn't find a suggestion, or have an interesting idea, talk to [Customer Success](mailto:cs@phishx.io).
+The PhishX Customer Success team creates new suggestions every month.<br>
+If you could not find a suggestion or have an interesting idea, talk to [Customer Success](mailto:cs@phishx.io).
 :::
 
-Acquire the suggested campaigns from PhishX's Customer Success.
+Acquire campaigns suggested by PhishX Customer Success.
 
-1. Access the menu **Campaigns** -> **Suggestions**.
+1. Access the **Campaigns** -> **Suggestions** menu.
 
    ![Suggestions](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_01.webp)
 
@@ -26,32 +26,32 @@ Acquire the suggested campaigns from PhishX's Customer Success.
 
 3. In **Acquire Suggestion**.
 
-   In **Informations** -> **Name** define the unique name for your campaign.
+   In **Information** -> **Name**, define the unique name for your campaign.
 
-   Optionally in the other information, define your campaign customizations.
+   Optionally, in the remaining information fields, define your campaign customizations.
 
    Click **Next**.
 
    ![Acquire Suggestion](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_03.webp)
 
-   In **Settings** -> **People** define the contact lists for your campaign.
+   In **Settings** -> **People**, define the contact lists for your campaign.
 
-   Optionally in the other information, define your campaign customizations.
+   Optionally, in the remaining settings, define your campaign customizations.
 
    Click **Next**.
 
    ![Acquire Suggestion](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_04.webp)
 
-   Optionally in **Template** define your campaign template customizations.
-
-   Click **Submit**.
+   Optionally, in **Template**, define your customizations for the campaign template.
 
    ![Acquire Suggestion](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_05.webp)
 
+   Click **Submit**.
+
 4. In **Campaign Confirmation**.
 
-   Optionally in **Targets** verify the target audience of the campaign.
+   Optionally, in **Contacts**, verify the campaign's target audience.
 
-   In **Actions** choose **Save** (to save your campaign settings), **Schedule** (to save and schedule your campaign) or **Send** (to save and send your campaign).
+   In **Actions**, choose **Save** (saves the campaign settings), **Schedule** (saves and schedules your campaign), or **Send** (saves and sends your campaign).
 
    ![](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_confirmation_03.webp)

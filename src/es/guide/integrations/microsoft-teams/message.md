@@ -1,33 +1,33 @@
 ---
-title: Microsoft Teams - Mensagem
+title: Microsoft Teams - Mensaje
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Teams
 ---
 
-# Microsoft Teams - Mensagem
+# Microsoft Teams - Mensaje
 
-::: tip Usuário e Importação
-Você precisa ter cadastrado pelo menos um usuário e ter importado os contatos para enviar uma mensagem de teste.
+::: tip Usuario e Importación
+Debe haber registrado al menos un usuario e importado los contactos para enviar un mensaje de prueba.
 :::
 
-## Configurações
+## Configuración
 
-1. Acessar a **Plataforma PhishX**.
+1. Acceder a la **Plataforma PhishX**.
 
-   Ir em **Integrações**, **Microsoft Teams** e **Usuários**.
+   Ir a **Integraciones**, **Microsoft Teams** y **Usuarios**.
 
-   Escolher o **Usuário** e clicar no menu de opções em **Mensagem**.
+   Seleccionar el **Usuario** y hacer clic en **Mensaje** en el menú de opciones.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_401.png)
 
-2. Preencher o **e-mail** da pessoa que vai receber e a **mensagem**.
+2. Ingresar el **correo electrónico** del destinatario y el **mensaje**.
 
-   Clicar em **Enviar**.
+   Hacer clic en **Enviar**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_402.png)
 
-3. A pessoa vai receber a mensagem em seu **Microsoft Teams**.
+3. La persona recibirá el mensaje en su **Microsoft Teams**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_403.png)

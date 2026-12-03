@@ -1,47 +1,47 @@
 ---
-title: Relatórios da empresa
+title: Company reports
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Relatórios da empresa
+# Company reports
 
-::: tip Relatórios adicionais
-Você possui algum necessidade de relatório adicional?<br>
-Converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Additional reports
+Do you have any additional reporting needs?<br>
+Contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Como criar um relatório específico para a sua empresa.
+How to create a specific report for your company.
 
-1. Acessar o menu **Resultados** -> **Relatórios** -> **Empresa**.
+1. Access the **Results** -> **Reports** -> **Company** menu.
 
-   Clicar **Novo**.
+   Click **New**.
 
-   ![Novo Relatório](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_company_01.webp)
+   ![New Report](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_company_01.webp)
 
-2. Em **Novo Relatório**.
+2. In **New Report**:
 
-   Em **Nome** definir um nome para o relatório.
+   In **Name**, define a name for the report.
 
-   Opcionalmente em **Acessar** definir o acesso permitido para edição do relatório.
+   Optionally, in **Access**, define the allowed access to edit the report.
 
-   Em **Habilitado** definir se o relatório estará habilitado.
+   In **Enabled**, define whether the report will be enabled.
 
-   Em **Tipo** definir o tipo do relatório.
+   In **Type**, define the report type.
 
-   Em **Tipo do Arquivo** definir o formato do arquivo.
+   In **File Type**, define the file format.
 
-   Opcionalmente em **Comprimir** definir se o arquivo será comprimido.
+   Optionally, in **Compress**, define whether the file will be compressed.
 
-   Opcionalmente em **Nome do Arquivo** definir o nome do arquivo.
+   Optionally, in **File Name**, define the file name.
 
-   Em **Grupo** e **Filtro** definir o filtro para o relatório.
+   In **Group** and **Filter**, define the filter for the report.
 
-   Clicar **Enviar**.
+   Click **Submit**.
 
-   ![Novo Relatório](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_company_02.webp)
+   ![New Report](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_company_02.webp)

@@ -11,15 +11,15 @@ tags:
 
 # Acciones
 
-::: tip Relatórios detallados
-Si necesitas analizar en detalle los cientos o miles de resultados de tus campañas, te recomendamos exportar uno de nuestros informes detallados. Sabe más en: [Informes](../reports/)
+::: tip Informes detallados
+Si necesita analizar en detalle los cientos o miles de resultados de sus campañas, le recomendamos exportar uno de nuestros informes detallados. Obtenga más información en: [Informes](../reports/)
 :::
 
 Visualizar todas las acciones.
 
 1. Acceder al menú **Resultados** -> **Eventos** -> **Acciones**.
 
-   Opcionalmente hacer clic en **...** para expandir las informaciones.
+   Opcionalmente hacer clic en **...** para expandir la información.
 
    ![Acciones](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_actions_01.webp)
 

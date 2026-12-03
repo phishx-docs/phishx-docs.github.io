@@ -1,38 +1,38 @@
 ---
-title: Entregues
+title: Delivered
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Entregues
+# Delivered
 
-::: tip Mensagens não entregues
-Podem haver vários motivos para não entregarmos uma mensagem.<br>
-Os mais comuns são destinos inexistentes, com erro no endereço de e-mail, ou caixa postal cheia, por exemplo.<br>
-Se tiver dúvidas sobre problemas na entrega de uma mensagem, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Undelivered messages
+There may be several reasons why a message is not delivered.<br>
+The most common are nonexistent recipients, email address errors, or a full mailbox, for example.<br>
+If you have questions about message delivery issues, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Visualizar as mensagens entregues.
+View delivered messages.
 
-1. Acessar o menu **Resultados** -> **Eventos** -> **Entregues**.
+1. Access the **Results** -> **Events** -> **Delivered** menu.
 
-   Opcionalmente clicar em **Filtros** para filtrar os resultados.
+   Optionally click **Filters** to filter the results.
 
-   ![Entregues](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_02.webp)
+   ![Delivered](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_02.webp)
 
-2. Opcionalmente clicar em **Resultados** para visualizar as estatísticas consolidadas.
+2. Optionally click **Results** to view consolidated statistics.
 
-   ![Entregues](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_01.webp)
+   ![Delivered](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_01.webp)
 
-3. Opcionalmente no menu da **Ação**.
+3. Optionally, in the **Action** menu:
 
-   Clicar **Detalhes**.
+   Click **Details**.
 
-   ![Entregues](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_03.webp)
+   ![Delivered](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_03.webp)
 
-   ![Entregues](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_04.webp)
+   ![Delivered](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_04.webp)

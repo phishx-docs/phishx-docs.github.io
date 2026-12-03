@@ -8,8 +8,8 @@ tags:
 ## Actions
 
 ::: tip Multiple actions
-You can have multiple steps on your learning path.<br>
-We recommend at the beginning to have campaigns with a main step, such as a training, questionnaire, or policy, and an interaction step with the person's feedback.
+You can have multiple steps in your learning path.<br>
+At the beginning, we recommend having campaigns with one main step—such as a training, quiz, or policy—and one interaction step with the person's feedback.
 :::
 
 Manage the Actions of your learning path.
@@ -18,11 +18,11 @@ Manage the Actions of your learning path.
 
    Add a new one. Click **+**.
 
-   In **Objective** define the objective of the action.
+   In **Objective**, define the action's objective.
 
-   In **Template** define the action template.
+   In **Template**, define the action's template.
 
-   Optionally in **Label** define labels to categorize your action.
+   Optionally, in **Label**, define a label to categorize your action.
 
    Click **Next**.
 

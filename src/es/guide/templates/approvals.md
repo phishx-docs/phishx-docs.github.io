@@ -1,24 +1,24 @@
 ---
 title: Aprobaciones
 tags:
-  - Modelos
+  - Plantillas
   - Editor
 ---
 
 # Aprobaciones
 
 ::: tip Aprobaciones adicionales
-Antes de que un modelo oficial sea utilizado, recomendamos definir un proceso de aprobación formal.<br>
-Este proceso puede ser interno de tu empresa o opcionalmente integrado en la plataforma PhishX.
+Antes de utilizar una plantilla oficial, recomendamos definir un proceso de aprobación formal.<br>
+Este proceso puede ser interno en su empresa o integrarse opcionalmente en la plataforma PhishX.
 :::
 
-Gestionar aprobaciones de modelos.
+Gestionar aprobaciones de plantillas.
 
-1. Acceder al menú **Modelos** -> **Aprobaciones**.
+1. Acceder al menú **Plantillas** -> **Aprobaciones**.
 
    ![Aprobaciones](https://cdn.phishx.io/phishx-docs/images/phishx_templates_approval_01.webp)
 
-2. En el menú del **Modelo**.
+2. En el menú de la **Plantilla**.
 
    Hacer clic en **Aprobar**.
 
@@ -26,17 +26,17 @@ Gestionar aprobaciones de modelos.
 
 3. En **Editar Aprobación**.
 
-   En **Aprobación** definir tu respuesta.
+   En **Aprobación**, definir su respuesta.
 
-   Opcionalmente en **Comentario** insertar un comentario para justificar su respuesta.
+   Opcionalmente, en **Comentario**, ingresar un comentario para justificar su respuesta.
 
    ![Aprobaciones](https://cdn.phishx.io/phishx-docs/images/phishx_templates_approval_03.webp)
 
-   Opcionalmente en **Acciones** -> **Modelo**, visualizar el modelo.
+   Opcionalmente, en **Acciones** -> **Plantilla**, ver la plantilla.
 
-   ![Modelo](https://cdn.phishx.io/phishx-docs/images/phishx_templates_approval_04.webp)
+   ![Plantilla](https://cdn.phishx.io/phishx-docs/images/phishx_templates_approval_04.webp)
 
-   ![Modelo](https://cdn.phishx.io/phishx-docs/images/phishx_templates_approval_05.webp)
+   ![Plantilla](https://cdn.phishx.io/phishx-docs/images/phishx_templates_approval_05.webp)
 
 4. Hacer clic en **Acciones** -> **Aprobar**.
 

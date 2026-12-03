@@ -9,9 +9,9 @@ tags:
 
 # Spam filter
 
-## TL;DR
+## Summary
 
-1. Create a new Spam Filter in **protection** -> **spam filter**. Add our current domains list: [Domains](../domains.html#separated-by-semi-colons)
+1. Create a new Spam Filter under **protection** -> **spam filter**. Add our current list of domains: [Domains](../domains.html#separated-by-semicolons)
 
 ## Settings
 
@@ -21,7 +21,7 @@ tags:
 
    ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_365_10.webp)
 
-2. Go to **spam filter** in menu: **protection** -> **spam filter**.
+2. Go to **spam filter** in the menu: **protection** -> **spam filter**.
 
    Add a new one. Click **+**.
 
@@ -29,33 +29,33 @@ tags:
 
    ![New Connector](https://cdn.phishx.io/phishx-docs/images/microsoft_365_11.webp)
 
-3. In **new spam filter policy** -> **\*Name** fill with "PhishX".
+3. Under **new spam filter policy** -> **\*Name**, enter "PhishX".
 
    ![Name](https://cdn.phishx.io/phishx-docs/images/microsoft_365_12.webp)
 
-4. In **new spam filter policy** -> **Domains allow list** -> **Always deliver e-mail from the following domains to the inbox**.
+4. Under **new spam filter policy** -> **Domain allow list** -> **Always deliver email from the following domains to the inbox**.
 
    Click **+**.
 
-5. In **add allowed domain** add our current domains list: [Domains](../domains.html#separated-by-semi-colons).
+5. Under **add allowed domain**, add our current list of domains: [Domains](../domains.html#separated-by-semicolons).
 
-   Click **Ok**.
+   Click **OK**.
 
    ::: tip Tip
-   Remove any extra spaces after paste.
+   Remove all extra spaces after pasting.
    :::
 
    ![add allowed domain](https://cdn.phishx.io/phishx-docs/images/microsoft_365_13.webp)
 
    ![add allowed domain](https://cdn.phishx.io/phishx-docs/images/microsoft_365_14.webp)
 
-6. In **new spam filter policy** -> **Applied To** select **The recipient domain is** and add your own domains.
+6. In **new spam filter policy** -> **Apply to**, select **The recipient domain is** and add your own domains.
 
-   Click **Ok**.
+   Click **OK**.
 
-   ![Applied To](https://cdn.phishx.io/phishx-docs/images/microsoft_365_15.webp)
+   ![Apply to](https://cdn.phishx.io/phishx-docs/images/microsoft_365_15.webp)
 
-   ![Applied To](https://cdn.phishx.io/phishx-docs/images/microsoft_365_16.webp)
+   ![Apply to](https://cdn.phishx.io/phishx-docs/images/microsoft_365_16.webp)
 
 7. Click **Save**.
 

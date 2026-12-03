@@ -2,29 +2,29 @@
 layout: TableLayout-2-25_75
 title: Microsoft Sync
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Sincronização de Contatos da Microsoft
+# Sincronización de Contactos de Microsoft
 
-::: tip Configuração simplificada via Powershell
-As configurações de registro de aplicações são mais fáceis através de comandos em Powershell.
+::: tip Configuración simplificada mediante PowerShell
+La configuración del registro de aplicaciones es más sencilla mediante comandos en PowerShell.
 :::
 
-## Configurações
+## Configuración
 
-1. **Converse com seu time interno** e **escolha a melhor maneira** de configurar sua **Sincronização de Contatos da Microsoft**.
+1. **Converse con su equipo interno** y **elija la mejor manera** de configurar su **Sincronización de Contactos de Microsoft**.
 
-| Método                                   | Descrição                                        |
-| :--------------------------------------- | :----------------------------------------------- |
-| [Powershell](powershell/)                | Executar as configurações através do Powershell. |
-| [Azure](azure/)                          | Configure através do portal da Azure.            |
-| [Assistente Azure](helper/)              | Assistente para Consentimento da Azure.          |
-| [Configurações Azure](settings/)         | Gerencie as configurações na Azure.              |
-| [Configurações PhishX](settings_phishx/) | Gerencie as configurações na PhishX.             |
+| Método                                      | Descripción                                       |
+| :------------------------------------------ | :------------------------------------------------ |
+| [PowerShell](powershell/)                   | Ejecutar la configuración a través de PowerShell. |
+| [Azure](azure/)                             | Configurar a través del portal de Azure.          |
+| [Asistente de Azure](helper/)               | Asistente para Consentimiento de Azure.           |
+| [Configuración de Azure](settings/)         | Administrar la configuración en Azure.            |
+| [Configuración de PhishX](settings_phishx/) | Administrar la configuración en PhishX.           |
 
 <br>

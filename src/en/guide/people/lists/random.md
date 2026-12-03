@@ -10,12 +10,12 @@ tags:
 # Random lists
 
 ::: tip Multiple campaigns
-Random lists help to segment your contacts to send multiple campaigns in parallel.
+Random lists help you segment your contacts to send multiple campaigns in parallel.
 :::
 
 Generate new random lists from a list.
 
-1. Access the menu **People** -> **Lists**.
+1. Access the **People** -> **Lists** menu.
 
 2. In the **List** menu.
 
@@ -25,11 +25,11 @@ Generate new random lists from a list.
 
 3. In **Random List**.
 
-   Optionally in **Name** define a new unique name standard for your list.
+   Optionally, in **Name**, define a new unique name pattern for your list.
 
-   In **Lists** define the amount of new lists.
+   In **Lists**, define the number of new lists.
 
-   Optionally in **Limit** define the maximum number of contacts per list.
+   Optionally, in **Limit**, define the maximum number of contacts per list.
 
    Click **Submit**.
 

@@ -1,22 +1,22 @@
 ---
-title: E-mails
+title: Emails
 tags:
   - Companies
   - Settings
 ---
 
-# E-mails
+# Emails
 
 ::: tip Environment notifications
-Configure which primary e-mails will receive support and report notifications from users.
+Configure which primary email addresses will receive support notifications and user reports.
 :::
 
-Manage the e-mails that will receive communications from PhishX.
+Manage the email addresses that will receive communications from PhishX.
 
-1. In **Customizations** -> **E-mails**.
+1. In **Customization** -> **Emails**:
 
-   In **Support E-mail** insert your main support e-mail.
+   In **Support Email**, enter your primary support email address.
 
-   In **Report E-mail** insert your main e-mail to receive reports from users.
+   In **Report Email**, enter your primary email address to receive user reports.
 
-   ![E-mails](https://cdn.phishx.io/phishx-docs/images/phishx_companies_emails_01.webp)
+   ![Emails](https://cdn.phishx.io/phishx-docs/images/phishx_companies_emails_01.webp)

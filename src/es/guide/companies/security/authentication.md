@@ -2,28 +2,28 @@
 title: Autenticación
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # Autenticación
 
 ::: tip Autenticación segura
-Puedes obtener información sobre todas las formas de autenticación segura disponibles en: [Autenticação](../../users/authentication)<br>
-Si tu empresa tiene una necesidad adicional, habla con [Customer Success](mailto:cs@phishx.io).
+Puede conocer todas las formas de autenticación segura disponibles en: [Autenticación](../../users/authentication)<br>
+Si su empresa tiene una necesidad adicional, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
 Gestionar las opciones de autenticación disponibles en el entorno.
 
-1. En **Seguridad** -> **Autenticación**.
+1. En **Seguridad** -> **Autenticación**:
 
-   Elegir **Mágico** para permitir la autenticación a través de correo electrónico con un enlace mágico.
+   Seleccionar **Mágico** para permitir la autenticación por correo electrónico con enlace mágico.
 
-   Elegir **Google** para permitir la autenticación a través de una cuenta Google. Sepa más en: [Google](../../requirements/google-gsuite/)
+   Seleccionar **Google** para permitir la autenticación mediante una cuenta de Google. Más información en: [Google](../../requirements/google-gsuite/)
 
-   Elegir **Microsoft** para permitir la autenticación a través de una cuenta Microsoft. Sepa más en: [Microsoft 365](../../requirements/microsoft-365/)
+   Seleccionar **Microsoft** para permitir la autenticación mediante una cuenta de Microsoft. Más información en: [Microsoft 365](../../requirements/microsoft-365/)
 
-   Elegir **Active Directory** para permitir la autenticación a través de una cuenta Microsoft Active Directory. Sepa más en: [ADFS](../../integrations/adfs/)
+   Seleccionar **Active Directory** para permitir la autenticación mediante una cuenta de Microsoft Active Directory. Más información en: [ADFS](../../integrations/adfs/)
 
-   Elegir **Azure AD** para permitir la autenticación a través de una cuenta Microsoft Azure AD. Sepa más en: [Azure AD](../../integrations/azure-ad/)
+   Seleccionar **Azure AD** para permitir la autenticación mediante una cuenta de Microsoft Azure AD. Más información en: [Azure AD](../../integrations/azure-ad/)
 
    ![Autenticación](https://cdn.phishx.io/phishx-docs/images/phishx_companies_auth_01.webp)

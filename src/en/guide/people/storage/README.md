@@ -9,15 +9,15 @@ tags:
 
 # Storage
 
-::: tip Remove files
-You can remove specific files or all of your files.
+::: tip Delete files
+You can delete specific files or all of your files.
 :::
 
-Manage the list files.
+Manage list files.
 
-1. Access the menu **People** -> **Storage**.
+1. Access the **People** -> **Storage** menu.
 
-2. In the specific file.
+2. On the specific file.
 
    Click **Get** or **Delete**.
 

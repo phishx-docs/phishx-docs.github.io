@@ -8,50 +8,50 @@ tags:
 # Sugerencias
 
 ::: tip Nuevas sugerencias
-El equipo de Customer Success da PhishX produce nuevas sugerencias todos los meses.<br>
-Si no has encontrado una sugerencia o tienes una idea interesante, habla con [Customer Success](mailto:cs@phishx.io).
+El equipo de Customer Success de PhishX produce nuevas sugerencias todos los meses.<br>
+Si no encontró una sugerencia o tiene una idea interesante, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Adquirir las campañas sugeridas por el Customer Success de PhishX.
+Adquirir las campañas sugeridas por Customer Success de PhishX.
 
-1. Acceder al menú **Campañas** -> **Sugerencias**.
+1. Acceda al menú **Campañas** -> **Sugerencias**.
 
    ![Sugerencias](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_01.webp)
 
 2. En el menú de la **Sugerencia**.
 
-   Hacer cliq en **Adquirir**.
+   Haga clic en **Adquirir**.
 
    ![Sugerencias](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_02.webp)
 
 3. En **Adquirir Sugerencia**.
 
-   En **Informaciones** -> **Nombre** definir el nombre único para tu campaña.
+   En **Información** -> **Nombre**, defina el nombre único para su campaña.
 
-   Opcionalmente en las otras informaciones definir tus personalizaciones de la campaña.
+   Opcionalmente, en la demás información, defina sus personalizaciones de la campaña.
 
-   Hacer cliq en **Próximo**.
+   Haga clic en **Siguiente**.
 
    ![Adquirir Sugerencia](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_03.webp)
 
-   En **Configuraciones** -> **Pessoas** definir as listas de contatos para sua campanha.
+   En **Configuración** -> **Personas**, defina las listas de contactos para su campaña.
 
-   Opcionalmente en las otras configuraciones definir tus personalizaciones de la campaña.
+   Opcionalmente, en la demás configuración, defina sus personalizaciones de la campaña.
 
-   Hacer cliq en **Próximo**.
+   Haga clic en **Siguiente**.
 
    ![Adquirir Sugerencia](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_04.webp)
 
-   Opcionalmente en **Modelo** definir tus personalizaciones del modelo de la campanha.
+   Opcionalmente, en **Plantilla**, defina sus personalizaciones de la plantilla de la campaña.
 
    ![Adquirir Sugerencia](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_suggestions_05.webp)
 
-   Hacer cliq en **Enviar**.
+   Haga clic en **Enviar**.
 
-4. En **Confirmación de Campaña**.
+4. En **Confirmación de la Campaña**.
 
-   Opcionalmente en **Contactos** verificar el público objetivo de la campaña.
+   Opcionalmente, en **Contactos**, verifique el público objetivo de la campaña.
 
-   En **Acciones** elegir **Guardar** (guarda las configuraciones de la campaña), **Programar** (guarda y programa tu campaña) o **Enviar** (guarda y envia tu campaña).
+   En **Acciones**, elija **Guardar** (guarda la configuración de la campaña), **Programar** (guarda y programa su campaña) o **Enviar** (guarda y envía su campaña).
 
    ![](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_confirmation_03.webp)

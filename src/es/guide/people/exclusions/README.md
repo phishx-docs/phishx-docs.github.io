@@ -1,23 +1,23 @@
 ---
 title: Exclusiones
 tags:
-  - Personoas
+  - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
 # Exclusiones
 
-::: tip Exclusiones y tu suscripción
-Los contactos eliminados no cuentan en tu suscripción ni aparecen en los resultados.<br>
-Puedes solicitar nuevas exclusiones para personas que han dejado tu empresa, liberando tu suscripción a nuevas personas.
+::: tip Exclusiones y su suscripción
+Los contactos excluidos no cuentan en su suscripción ni aparecen en los resultados.<br>
+Puede solicitar nuevas exclusiones de personas que hayan salido de su empresa, liberando su suscripción para nuevas personas.
 :::
 
-Gestionar contactos que fueron eliminados del entorno.
+Gestione los contactos que fueron excluidos en el entorno.
 
-Si tienes preguntas adicionales, podemos hacer una conferencia o puedes enviar un correo electrónico a [Customer Success](mailto:cs@phishx.io).
+Si tiene preguntas adicionales, podemos programar una conferencia o enviar un correo electrónico a [Customer Success](mailto:cs@phishx.io).
 
-1. Acceder al menú **Personas** -> **Exclusiones**.
+1. Acceda al menú **Personas** -> **Exclusiones**.
 
    ![Exclusiones](https://cdn.phishx.io/phishx-docs/images/phishx_lists_exclusions_01.webp)

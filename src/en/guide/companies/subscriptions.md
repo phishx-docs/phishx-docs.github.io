@@ -8,18 +8,18 @@ tags:
 # Subscriptions
 
 ::: tip Your subscription can grow at any time
-If your company needs more subscription, either because you have hired more people, a new company has joined your business group or needs to use the other features, such as new communication channels, contact [Customer Success](mailto:cs@phishx.io).
+If your company needs a larger subscription—whether because you hired more people, a new company joined your business group, or you need to use additional features such as new communication channels—contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Monitor the use of your subscriptions.
+Monitor the usage of your subscriptions.
 
-1. Access the menu **Settings** -> **Companies** -> **Subscriptions**.
+1. Access the **Settings** -> **Companies** -> **Subscriptions** menu.
 
    ![Subscriptions](https://cdn.phishx.io/phishx-docs/images/phishx_companies_subs_01.webp)
 
-2. In your subscription.
+2. In your subscription:
 
-   Monitor the validity in **Validity**.
+   Monitor the expiration date in **Validity**.
 
    Click **...**.
 
@@ -27,7 +27,7 @@ Monitor the use of your subscriptions.
 
    ![Subscriptions](https://cdn.phishx.io/phishx-docs/images/phishx_companies_subs_04.webp)
 
-3. Optionally in your **Subscription** menu.
+3. Optionally, in your **Subscription** menu:
 
    Click **Details**.
 

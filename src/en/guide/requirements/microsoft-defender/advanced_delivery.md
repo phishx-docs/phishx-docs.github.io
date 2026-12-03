@@ -1,63 +1,65 @@
 ---
-title: Política de entrega avançada
+title: Advanced delivery policy
 tags:
-  - Requisitos
+  - Requirements
   - Microsoft
   - Office
   - Defender
 ---
 
-# Política de entrega avançada
+# Advanced delivery policy
 
-::: tip Política de entrega avançada
-Para manter sua organização segura por padrão, o Exchange Online Protection (EOP) não permite listas seguras ou desvio de filtragem para mensagens suspeitas ou identificadas como malware ou phishing. Porém, existem cenários específicos que exigem a entrega de mensagens não filtradas, como simulações de phishing de terceiros. A política de entrega avançada no EOP evita que mensagens de entrada nesses cenários específicos sejam filtradas.
+::: tip Advanced delivery policy
+To keep your organization secure by default, Exchange Online Protection (EOP) does not allow safe lists or bypassing filtering for messages that are suspicious or identified as malware or phishing. However, there are specific scenarios that require delivering unfiltered messages, such as third-party phishing simulations. The advanced delivery policy in EOP prevents inbound messages in these specific scenarios from being filtered.
 :::
 
-## Resumo
+## Summary
 
-1. Editar a **Política de entrega avançada** em **Políticas e regras** -> **Políticas de ameaças** -> **Entrega avançada**. Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-linhas) e IPs [IPs](../ips.html#separado-por-linhas)
+1. Edit the **Advanced delivery policy** under **Policies & rules** -> **Threat policies** -> **Advanced delivery**. Add our current list of domains: [Domains](../domains.html#separated-by-lines) and IPs [IPs](../ips.html#separated-by-lines)
 
-## Configurações
+## Settings
 
-1. Acessar o atual **Microsoft Defender**.
+1. Access the current **Microsoft Defender**.
 
-   Acessar a **Política de entrega avançada** em **Políticas e regras** -> **Políticas de ameaças** -> **Entrega avançada**.
+   Access the **Advanced delivery policy** under **Policies & rules** -> **Threat policies** -> **Advanced delivery**.
+
+   Note: We have a sample script that can help. [Script](https://cdn.phishx.io/test/advanceddelivery.txt).
 
    [Microsoft Defender](https://security.microsoft.com/advanceddelivery)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_001.png)
 
-2. Editar a **Política de Entrega avançada**.
+2. Edit the **Advanced delivery policy**.
 
-   Clicar em **Simulação de Phishing**.
+   Click **Phishing simulation**.
 
-   Clicar em **Adicionar**.
+   Click **Add**.
 
-   [Referência](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/advanced-delivery-policy-configure?view=o365-worldwide)
+   [Reference](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/advanced-delivery-policy-configure?view=o365-worldwide)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_002.png)
 
-3. Adicionar os **Domínios**.
+3. Add the **Domains**.
 
-   Adicionar nossa lista atual de domínios FQDN - Mail From: [FQDN - MAIL FROM](../domains.html#fqdn-mail-from)
+   Add our current list of FQDN - Mail From domains: [FQDN - MAIL FROM](../domains.html#fqdn-mail-from)
 
-   **Observação**: É necessário entrar um domínio por vez no formato **phishx.io**. Pressionar **enter** para inserir o domínio.
+   **Note**: You must enter one domain at a time in the format **phishx.io**. Press **Enter** to insert the domain.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_003.png)
 
-4. Adicionar os **IPs de Envio**.
+4. Add the **Sending IPs**.
 
-   Adicionar nossa lista atual de IPs: [IPs](../ips.html#separado-por-linhas)
+   Add our current list of IPs: [IPs](../ips.html#separated-by-lines)
 
-   **Observação**: É necessário entrar um IP por vez. Pressionar **enter** para inserir o domínio.
+   **Note**: You must enter one IP at a time. Press **Enter** to insert the IP.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_004.png)
 
-5. Finalizar as configurações.
+5. Finish the settings.
 
-   Clicar em **Salvar**.
+   Click **Save**.
 
-   Clicar em **Fechar**.
+   Click **Close**.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_005.png)
 

@@ -3,25 +3,25 @@ title: Contactos
 tags:
   - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
-# Contatos
+# Contactos
 
-::: tip Informaciones consolidadas
-Los contactos siempre se identifican con todos los atributos consolidados más recientes, sin importar el momento y la lista de contactos.<br>
-Todos los atributos disponibles pueden ser utilizados en tus campañas o filtrados en los resultados.
+::: tip Información consolidada
+Los contactos siempre se identifican con todos sus últimos atributos consolidados, sin importar el momento ni la lista de contactos.<br>
+Todos los atributos disponibles pueden utilizarse en sus campañas o filtrarse en los resultados.
 :::
 
-Gestionar todos los contactos.
+Gestione todos los contactos.
 
-1. Acceder al menú **Personas** -> **Contactos**.
+1. Acceda al menú **Personas** -> **Contactos**.
 
    ![Contactos](https://cdn.phishx.io/phishx-docs/images/phishx_lists_contacts_01.webp)
 
-2. Filtrar el contacto.
+2. Filtre el contacto.
 
-3. Visualizar las informaciones o realizar una acción en el contacto.
+3. Visualice la información o realice una acción sobre el contacto.
 
    ![Contactos](https://cdn.phishx.io/phishx-docs/images/phishx_lists_contacts_02.webp)

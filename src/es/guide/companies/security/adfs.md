@@ -2,24 +2,24 @@
 title: Active Directory
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # Active Directory
 
 ::: tip Microsoft ADFS
-Puedes permitir la autenticación segura a través del Microsoft Active Directory Federation Services. Sabe más en: [ADFS](../../integrations/adfs/)<br>
-Si necesitas ayuda adicional, habla con [Customer Success](mailto:cs@phishx.io).
+Puede permitir la autenticación segura a través de Microsoft Active Directory Federation Services. Más información en: [ADFS](../../integrations/adfs/)<br>
+Si necesita apoyo adicional, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Gestionar la autenticación segura con tu Active Directory.
+Gestionar la autenticación segura con su Active Directory.
 
-1. En **Seguridad** -> **Active Directory**.
+1. En **Seguridad** -> **Active Directory**:
 
-   En **URL** definir la dirección pública de tu entorno.
+   En **URL**, definir la dirección pública de su entorno.
 
-   En **ID del Cliente** definir tu ID del Cliente.
+   En **ID de Cliente**, definir su ID de Cliente.
 
-   En **Secreto del cliente** definir tu Secreto del Cliente.
+   En **Secreto del Cliente**, definir su Secreto del Cliente.
 
    ![Active Directory](https://cdn.phishx.io/phishx-docs/images/phishx_companies_adfs_01.webp)

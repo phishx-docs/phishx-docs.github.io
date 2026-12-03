@@ -2,7 +2,7 @@
 layout: TableLayout-2-25_75
 title: Requisitos
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Office
   - Outlook
@@ -11,30 +11,30 @@ tags:
 
 # Requisitos
 
-::: tip Apenas clientes oficiais
-Os suplementos do Office só funcionam em clientes oficiais da Microsoft. Em linhas gerais, qualquer versão do Microsoft Office 2016 ou superior tende a funcionar.
+::: tip Solo clientes oficiales
+Los complementos de Office solo funcionan en clientes oficiales de Microsoft. En términos generales, cualquier versión de Microsoft Office 2016 o superior suele funcionar.
 :::
 
-1. Verifique se o seu **Microsoft Outlook** é suportado oficialmente pela Microsoft.
+1. Verifique que su **Microsoft Outlook** cuente con soporte oficial de Microsoft.
 
-   [Requisitos de suplementos do Outlook](https://docs.microsoft.com/pt-br/office/dev/add-ins/outlook/add-in-requirements)
+   [Requisitos de los complementos de Outlook](https://docs.microsoft.com/es-es/office/dev/add-ins/outlook/add-in-requirements)
 
-| Plataforma         | Versão                                      |
-| :----------------- | :------------------------------------------ |
-| Desktop (PC)       | Outlook 2016 ou posterior.                  |
-| Desktop (Mac)      | Outlook 2016 ou posterior.                  |
-| Outlook na Web     | Exchange 2016 / Microsoft 365 ou posterior. |
-| Outlook no iOS     | Disponível na App Store.                    |
-| Outlook no Android | Disponível na Google Play.                  |
+| Plataforma         | Versión                                    |
+| :----------------- | :----------------------------------------- |
+| Escritorio (PC)    | Outlook 2016 o posterior.                  |
+| Escritorio (Mac)   | Outlook 2016 o posterior.                  |
+| Outlook en la Web  | Exchange 2016 / Microsoft 365 o posterior. |
+| Outlook en iOS     | Disponible en App Store.                   |
+| Outlook en Android | Disponible en Google Play.                 |
 
 <br>
 
-**Observação**: Algumas funcionalidades podem não estar disponíveis de acordo com a plataforma.
+**Nota**: Algunas funcionalidades pueden no estar disponibles según la plataforma.
 
 ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_12.png)
 
-2. Informar para a PhishX quais **domínios são permitidos**.
+2. Informe a PhishX qué **dominios están permitidos**.
 
-3. Informar para a PhishX qual **caixa postal** receberá as notificações.
+3. Informe a PhishX qué **buzón** recibirá las notificaciones.
 
-4. Assinatura **PhishX** válida e com o módulo do **PhishX Assistant**.
+4. Suscripción **PhishX** válida y con el módulo de **PhishX Assistant**.

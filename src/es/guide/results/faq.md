@@ -1,47 +1,47 @@
 ---
-title: Preguntas y respuestas
+title: Preguntas frecuentes
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
   - Exportar
 ---
 
-# Preguntas y respuestas
+# Preguntas frecuentes
 
 ::: tip Dudas adicionales
-Tienes alguna duda adicional sobre la plataforma o para analizar los resultados?<br>
-Ayuda a otros usuarios de la plataforma compartiendo tu duda con [Customer Success](mailto:cs@phishx.io).
+¿Tiene alguna duda adicional sobre la plataforma o sobre cómo analizar los resultados?<br>
+Ayude a otros usuarios de la plataforma compartiendo su consulta con [Customer Success](mailto:cs@phishx.io).
 :::
 
 Principales dudas y sus respuestas.
 
-## ¿Cómo accedo a resultados detallados?
+## ¿Cómo accedo a los resultados detallados?
 
-Puede consultar los datos online directamente en nuestros paneles en la plataforma, exportar informes en diferentes formatos o integrar nuestros datos a través de API.
+Puede consultar los datos en línea directamente en nuestros dashboards en la plataforma, exportar informes en diversos formatos o integrar nuestros datos mediante la API.
 
 ## ¿Qué acciones se recomiendan de forma predeterminada para mi campaña?
 
-Recomendamos para tu ruta de conocimiento una acción principal, como entrenamiento, cuestionario, política, etc., y una acción de interacción, como feedback o NPS.
+Para su ruta de conocimiento recomendamos una acción principal, como una capacitación, cuestionario, política, etc., y una acción de interacción, como una opinión o NPS.
 
-Todos los modelos pueden personalizarse y adaptarse a tu planificación.
+Todas las plantillas pueden personalizarse y adaptarse a su planificación.
 
-## ¿Cuáles y cuántas personas hicieron clic en cualquier link del mensaje (cayeron en la simulación)?
+## ¿Qué personas y cuántas hicieron clic en algún enlace del mensaje (cayeron en la simulación)?
 
-Son las personas que llegaron a la primera acción según la campaña, luego de interactuar (hacer clic) en cualquier link del mensaje.
+Son las personas que alcanzaron la primera acción según la campaña, después de interactuar (hacer clic) en algún enlace del mensaje.
 
-En campañas que tengan entrenamiento en la primera acción, el resultado será **data.1** o **data.training**.
+En campañas que tienen una capacitación como primera acción, el resultado será **data.1** o **data.training**.
 
-## ¿Cuáles y cuántas personas han completado el entrenamiento por completo?
+## ¿Qué personas y cuántas completaron la capacitación por completo?
 
-Son las personas que terminaron la primera acción de acuerdo con la campaña y fueron referidas a la segunda acción.
+Son las personas que terminaron la primera acción según la campaña y fueron dirigidas a la segunda acción.
 
-En campañas que tengan dos o más acciones, siendo el entrenamiento la primera acción y un cierre en la segunda acción, el resultado será **data.2** o **data.closure**.
+En campañas que tienen dos o más acciones, siendo la capacitación la primera acción y un cierre la segunda acción, el resultado será **data.2** o **data.closure**.
 
-## ¿Cuáles y cuántas personas terminaron todas las acciones de una campaña?
+## ¿Qué personas y cuántas terminaron todas las acciones de una campaña?
 
-Son las personas que terminaron todas las acciones de acuerdo con la campaña, y fueron enviadas a la página configurada (por patrón el sitio web de la empresa).
+Son las personas que terminaron todas las acciones según la campaña y fueron dirigidas a la página configurada (de forma predeterminada, el sitio web de la empresa).
 
-En campañas que no tienen una acción final formal, como un redireccionamiento a otra página, el resultado será **data.last**.
+En campañas que no tienen una acción formal final, como una redirección a otra página, el resultado será **data.last**.

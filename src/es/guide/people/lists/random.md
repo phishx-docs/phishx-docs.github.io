@@ -3,34 +3,34 @@ title: Listas aleatorias
 tags:
   - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
 # Listas aleatorias
 
-::: tip Múltiplas campañhas
-Las listas aleatorias ayudan a segmentar tus contactos para enviar múltiples campañas en paralelo.
+::: tip Múltiples campañas
+Las listas aleatorias le ayudan a segmentar sus contactos para enviar múltiples campañas en paralelo.
 :::
 
-Generar nuevas listas aleatorias a partir de una lista.
+Genere nuevas listas aleatorias a partir de una lista.
 
-1. Acceder al menú **Personas** -> **Listas**.
+1. Acceda al menú **Personas** -> **Listas**.
 
 2. En el menú de la **Lista**.
 
-   Hacer clic en **Listas Aleatórias**.
+   Haga clic en **Listas Aleatorias**.
 
-   ![Listas aleatorias](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_random_01.webp)
+   ![Listas Aleatorias](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_random_01.webp)
 
-3. En **Lista aleatoria**.
+3. En **Lista Aleatoria**.
 
-   Opcionalmente en **Nombre** definir un nuevo estándar de nombre único para su lista.
+   Opcionalmente, en **Nombre**, defina un nuevo patrón de nombre único para su lista.
 
-   En **Listas** definir la cantidad de nuevas listas.
+   En **Listas**, defina la cantidad de nuevas listas.
 
-   Opcionalmente en **\* Límite \*\*** definir la cantidad máxima de contactos por lista.
+   Opcionalmente, en **Límite**, defina la cantidad máxima de contactos por lista.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Listas Aleatorias](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_random_02.webp)

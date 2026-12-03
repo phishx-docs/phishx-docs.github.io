@@ -2,7 +2,7 @@
 layout: TableLayout-2-25_75
 title: Microsoft Outlook
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Office
   - Outlook
@@ -11,16 +11,16 @@ tags:
 
 # Microsoft Outlook
 
-::: tip Ajude seu time de segurança
-PhishX Assistant ajuda as pessoas a reportar ameaças à equipe de cibersegurança.
+::: tip Help your security team
+PhishX Assistant helps people report threats to the cybersecurity team.
 :::
 
-## Resumo
+## Summary
 
-| Método                            | Descrição                           |
-| :-------------------------------- | :---------------------------------- |
-| [Configurações PhishX](settings/) | Configurações da plataforma PhishX. |
-| [Microsoft 365](microsoft365/)    | Configurações do Microsoft 365.     |
-| [Outlook](outlook/)               | Como usar o suplemento.             |
+| Method                         | Description               |
+| :----------------------------- | :------------------------ |
+| [PhishX Settings](settings/)   | PhishX platform settings. |
+| [Microsoft 365](microsoft365/) | Microsoft 365 settings.   |
+| [Outlook](outlook/)            | How to use the add-in.    |
 
 <br>

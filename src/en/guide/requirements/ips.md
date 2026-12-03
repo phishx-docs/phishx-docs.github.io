@@ -11,9 +11,9 @@ tags:
 All PhishX IPs are exclusive and secure.
 :::
 
-## E-mail Providers
+## Email Providers
 
-### Comma separated
+### Separated by commas
 
 <br>
 
@@ -36,7 +36,7 @@ All PhishX IPs are exclusive and secure.
 
 ## Web Servers
 
-### Comma separated
+### Separated by commas
 
 <br>
 
@@ -55,18 +55,18 @@ All PhishX IPs are exclusive and secure.
 2600:1900:40f0:c652:8000:4::
 ```
 
-## Providers Information
+## Provider Information
 
 <br>
 
 | IP                           | PROVIDER              | SERVICE               |
 | :--------------------------- | :-------------------- | :-------------------- |
-| 168.245.39.85/32             | SENDGRID              | E-MAIL                |
-| 149.72.191.22/32             | SENDGRID              | E-MAIL                |
-| 159.183.145.48/32            | SENDGRID              | E-MAIL                |
-| 149.72.40.80/32              | SENDGRID              | E-MAIL                |
-| 134.128.91.198/32            | SENDGRID              | E-MAIL                |
-| 149.72.164.83/32             | SENDGRID              | E-MAIL                |
+| 168.245.39.85/32             | SENDGRID              | EMAIL                 |
+| 149.72.191.22/32             | SENDGRID              | EMAIL                 |
+| 159.183.145.48/32            | SENDGRID              | EMAIL                 |
+| 149.72.40.80/32              | SENDGRID              | EMAIL                 |
+| 134.128.91.198/32            | SENDGRID              | EMAIL                 |
+| 149.72.164.83/32             | SENDGRID              | EMAIL                 |
 | 35.244.220.112/32            | GOOGLE CLOUD PLATFORM | CDN LOAD BALANCER     |
 | 35.244.220.66/32             | GOOGLE CLOUD PLATFORM | CDN LOAD BALANCER     |
 | 34.151.199.55/32             | GOOGLE CLOUD PLATFORM | CLUSTER LOAD BALANCER |

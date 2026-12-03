@@ -1,52 +1,52 @@
 ---
-title: Login
+title: Inicio de Sesión
 tags:
-  - Usuários
+  - Usuarios
   - Equipos
   - Permisos
 ---
 
-# Login
+# Inicio de Sesión
 
-::: tip Várias formas de acceder
-Puedes iniciar sesión con la cuenta de correo electrónico tradicional o interna de tu empresa.<br>
-Hablacon tu equipo o con [Customer Success](mailto:cs@phishx.io).
+::: tip Varias formas de acceder
+Puede iniciar sesión con su cuenta de correo electrónico tradicional o con la cuenta interna de su empresa.<br>
+Consulte con su equipo o con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Cómo acceder a tu plataforma.
+Cómo acceder a su plataforma.
 
-1. Acceder a tu entorno PhishX.
+1. Acceda a su entorno PhishX.
 
-   Acceder en tu navegador a la dirección **SUBDOMINIO.phishx.io**.
+   Abra en su navegador la dirección **SUBDOMINIO.phishx.io**.
 
    ::: details Subdominio
-   Tu entorno PhishX se identifica por su subdominio.<br>
-   Generalmente, tu subdominio será el mismo que el dominio principal de la página de tu empresa. (Ej: www.**phishx**.io -> **phishx**.phishx.io)<br>
-   Si tu empresa tiene más de un entorno en PhishX, puedes confirmar con tu equipo o con [Customer Success](mailto:cs@phishx.io), cuál es su dirección de acceso.
+   Su entorno en PhishX se identifica por su subdominio.<br>
+   Generalmente, su subdominio será el mismo que el dominio principal del sitio web de su empresa. (Ej.: www.**phishx**.io -> **phishx**.phishx.io)<br>
+   En caso de que su empresa tenga más de un entorno en PhishX, puede confirmar con su equipo o con [Customer Success](mailto:cs@phishx.io) cuál es su dirección de acceso.
    :::
 
-   ![Login](https://cdn.phishx.io/phishx-docs/images/phishx_login_01.webp)
+   ![Inicio de Sesión](https://cdn.phishx.io/phishx-docs/images/phishx_login_01.webp)
 
-2. Elegir la opción de **autenticación** disponible.
+2. Elija la opción de **autenticación** disponible.
 
-   ![Login](https://cdn.phishx.io/phishx-docs/images/phishx_login_02.webp)
+   ![Inicio de Sesión](https://cdn.phishx.io/phishx-docs/images/phishx_login_02.webp)
 
-   Si utilizas **autenticación PhishX**, insertar tu **correo electrónico** y **contraseña**.
+   Si utiliza **autenticación de PhishX**, ingrese su **correo electrónico** y **contraseña**.
 
-   Hacer clic en **Entrar** -> **Entrar**.
+   Haga clic en **Iniciar Sesión** -> **Iniciar Sesión**.
 
    ![Interno](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_05.webp)
 
-   Si utilizas un **múltiple factor de autenticación de PhishX**, insertar tu **token temporal**.
+   Si utiliza **autenticación de múltiples factores de PhishX**, ingrese su **token temporal**.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Token](https://cdn.phishx.io/phishx-docs/images/phishx_user_login_token_01.webp)
 
-   Si utilizas una **autenticación integrada con nuestros socios**, será dirigido al **respectivo portal de autenticación**.
+   Si utiliza **autenticación integrada con nuestros socios**, será redirigido al **respectivo portal de autenticación**.
 
-   ::: details Accesos externo
-   Debes autenticarte con una cuenta externa con la misma dirección de correo electrónico que tu cuenta PhishX.
+   ::: details Accesos externos
+   Debe autenticarse con una cuenta externa que tenga el mismo correo electrónico que su cuenta de PhishX.
    :::
    <br>
 
@@ -54,6 +54,6 @@ Cómo acceder a tu plataforma.
 
    ![Microsoft](https://cdn.phishx.io/phishx-docs/images/phishx_login_external_02.webp)
 
-3. Sea **bienvenido** a plataforma.
+3. **Bienvenido** a la plataforma.
 
    ![Bienvenido](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_08.webp)

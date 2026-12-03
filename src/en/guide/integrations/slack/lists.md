@@ -1,21 +1,21 @@
 ---
-title: Listas dos Canais do Slack
+title: Slack Channel Lists
 tags:
-  - Integrações
+  - Integrations
   - Slack
-  - Listas
+  - Lists
 ---
 
-# Listas dos Canais do Slack
+# Slack Channel Lists
 
-::: tip Campanhas para o Slack
-Você pode enviar normalmente campanhas tradicionais com trilhas de conhecimento para o seu ambiente do Slack.
+::: tip Campaigns for Slack
+You can normally send traditional campaigns with learning paths to your Slack environment.
 :::
 
-Gerenciar as listas de contatos dos canais do Slack.
+Manage contact lists for Slack channels.
 
-1. Acessar o menu **Pessoas** -> **Listas**.
+1. Access the **People** -> **Lists** menu.
 
-   Filtrar por um **Canal**, **Time** ou procurar por **Slack**.
+   Filter by a **Channel**, **Team**, or search for **Slack**.
 
-   ![Usuários](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_lists_01.webp)
+   ![Users](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_lists_01.webp)

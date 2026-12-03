@@ -1,19 +1,19 @@
 ---
-title: Usuários do Slack
+title: Slack Users
 tags:
-  - Integrações
+  - Integrations
   - Slack
-  - Usuários
+  - Users
 ---
 
-# Usuários do Slack
+# Slack Users
 
-::: tip Teste de mensagem
-Você pode enviar mensagens para qualquer usuário direto na plataform. Para saber mais: [Mensagem](message)
+::: tip Test message
+You can send messages to any user directly from the platform. To learn more: [Message](message)
 :::
 
-Visualizar os usuários do Slack.
+View Slack users.
 
-1. Acessar o menu **Configurações** -> **Integrações** -> **Slack** -> **Usuários**.
+1. Access the **Settings** -> **Integrations** -> **Slack** -> **Users** menu.
 
-   ![Usuários](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_users_01.webp)
+   ![Users](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_users_01.webp)

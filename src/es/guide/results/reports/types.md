@@ -13,20 +13,20 @@ tags:
 # Tipos de informes
 
 ::: tip Informes adicionales
-Tienes alguna necesidad de informe adicional?<br>
-Habla con [Customer Success](mailto:cs@phishx.io).
+¿Tiene alguna necesidad de informe adicional?<br>
+Comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
-informes com datos específicos para tu análisis.
+Informes con datos específicos para su análisis.
 
 | Tipo                     | Descripción                                                                              |
 | :----------------------- | :--------------------------------------------------------------------------------------- |
-| Todas las estadísticas   | Datos consolidados por persona y campaña. Recomendado para analizar en tablas dinámicas. |
-| Todas las acciones       | Datos detallados por acción.                                                             |
-| Todos los datos enviados | Respuestas de las personas a las acciones de tu campaña.                                 |
-| Todos los activos        | Datos detallados de las orígenes de los accesos.                                         |
+| Todas las Estadísticas   | Datos consolidados por persona y campaña. Recomendado para analizar en tablas dinámicas. |
+| Todas las Acciones       | Datos detallados por acción.                                                             |
+| Todos los Datos Enviados | Respuestas de las personas a las acciones de su campaña.                                 |
+| Todos los Activos        | Datos detallados sobre el origen de los accesos.                                         |
 | Todos los Dispositivos   | Datos detallados de los dispositivos.                                                    |
 | Todas las Entregas       | Datos detallados de los mensajes entregados.                                             |
-| Todos los Contactos      | Datos detallados de las personas                                                         |
+| Todos los Contactos      | Datos detallados de las personas.                                                        |
 | Todos los Usuarios       | Datos detallados de los usuarios de la plataforma.                                       |
-| Todas as Auditorías      | Datos de auditoría de plataforma detallados.                                             |
+| Todas las Auditorías     | Datos detallados de auditoría de la plataforma.                                          |

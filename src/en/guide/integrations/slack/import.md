@@ -1,32 +1,32 @@
 ---
-title: Importar os contatos de um Time do Slack
+title: Import Contacts from a Slack Team
 tags:
-  - Integrações
+  - Integrations
   - Slack
 ---
 
-# Importar os contatos de um Time do Slack
+# Import Contacts from a Slack Team
 
-::: tip Atualize sempre os contatos
-Você precisa atualizar periodicamente os seus contatos importando novamente do seu Slack.
+::: tip Always keep contacts updated
+You need to periodically update your contacts by re-importing them from your Slack workspace.
 :::
 
-Importar canais e usuários do time do Slack.
+Import channels and users from a Slack team.
 
-1. Acessar o menu **Configurações** -> **Integrações** -> **Slack** -> **Times**.
+1. Access the **Settings** -> **Integrations** -> **Slack** -> **Teams** menu.
 
-   ![Times](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_01.webp)
+   ![Teams](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_01.webp)
 
-2. No menu do **Time**.
+2. In the **Team** menu.
 
-   Clicar **Importar Contatos**.
+   Click **Import Contacts**.
 
-   ![Importar](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_contacts_01.webp)
+   ![Import](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_contacts_01.webp)
 
-   Clicar **Sim**.
+   Click **Yes**.
 
-   ![Importar](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_contacts_02.webp)
+   ![Import](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_contacts_02.webp)
 
-3. Após alguns seguntos seu canais e usuários do Slack estará disponível na plataforma.
+3. After a few seconds, your Slack channels and users will be available on the platform.
 
-   Você receberá um e-mail ou pode consultar direto na plataforma em: [Usuários](users)
+   You will receive an email or you can check directly on the platform at: [Users](users)

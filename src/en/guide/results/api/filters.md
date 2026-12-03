@@ -1,74 +1,74 @@
 ---
 layout: TableLayout-2-25_75
-title: Filtros na API
+title: API Filters
 tags:
-  - Resultados
-  - Painéis
-  - Indicadores
-  - Relatórios
-  - Eventos
-  - Exportar
+  - Results
+  - Dashboards
+  - Indicators
+  - Reports
+  - Events
+  - Export
   - API
 ---
 
-# Filtros na API
+# API Filters
 
-::: tip Agende uma conversa com nossos especialistas
-Para acelerar a sua integração interna com a PhishX API, agende uma conversa com nossos especialistas para enteder as suas necessidades e direcionar os melhores relatórios e ações.
+::: tip Schedule a call with our specialists
+To accelerate your internal integration with the PhishX API, schedule a call with our specialists to understand your needs and recommend the best reports and actions.
 :::
 
-Como filtrar os resultados na API.
+How to filter results in the API.
 
-| Filtro    | Descrição                                                                                            |
+| Filter    | Description                                                                                          |
 | :-------- | :--------------------------------------------------------------------------------------------------- |
-| report    | Identificador do relatório. Padrão é o **Relatório Simplificado** (**report_simple_1**).             |
-| date      | Filtro de data das campanhas. Padrão é **1 mês completo** (**C30**).                                 |
-| objective | Objetivo da campanha. Pode ser **Simulação** (**simulation**) ou **Comunicação** (**communication**) |
-| category  | Categoria da campanha. Pode ser **Oficial** (**official**) ou **Validação** (**validation**)         |
+| report    | Report identifier. Default is **Simplified Report** (**report_simple_1**).                           |
+| date      | Campaign date filter. Default is **1 full month** (**C30**).                                         |
+| objective | Campaign objective. Can be **Simulation** (**simulation**) or **Communication** (**communication**). |
+| category  | Campaign category. Can be **Official** (**official**) or **Validation** (**validation**).            |
 
-## Relatório (report)
+## Report (report)
 
-Outros relatórios podem ser solicitados via API.
+Other reports can be requested via the API.
 
-| Identificador                    | Descrição                                                             |
-| :------------------------------- | :-------------------------------------------------------------------- |
-| report_simple_1                  | Relatório simplificado de ações por campanha e pessoa.                |
-| report_simple_1_pre              | Relatório pré-processado simplificado de ações por campanha e pessoa. |
-| report_campaigns                 | Relatório com todas as campanhas.                                     |
-| report_details_1                 | Relatório detalhado de todos os acessos.                              |
-| report_all_stats                 | Relatório estatístico com todas as ações de uma pessoa e campanha.    |
-| report_multitenancy_isp_complete | Relatório detalhados com filtrados de todos os acessos e provedores.  |
+| Identifier                       | Description                                                        |
+| :------------------------------- | :----------------------------------------------------------------- |
+| report_simple_1                  | Simplified report of actions by campaign and person.               |
+| report_simple_1_pre              | Pre-processed simplified report of actions by campaign and person. |
+| report_campaigns                 | Report with all campaigns.                                         |
+| report_details_1                 | Detailed report of all accesses.                                   |
+| report_all_stats                 | Statistical report with all actions of a person and campaign.      |
+| report_multitenancy_isp_complete | Detailed filtered report of all accesses and ISPs.                 |
 
-## Data (date)
+## Date (date)
 
-| Identificador      | Descrição                                                                                                              |
-| :----------------- | :--------------------------------------------------------------------------------------------------------------------- |
-| 20240101\|20241231 | Dados de campanhas entre 01/01/2024 até 31/12/2024. Pode ser utilizado com qualquer data no formato YYYYMMDD\|YYYYMMDD |
-| A0                 | Mês atual                                                                                                              |
-| 30                 | 1 mês                                                                                                                  |
-| L30                | Último mês                                                                                                             |
-| C30                | 1 mês completo                                                                                                         |
-| 60                 | 2 meses                                                                                                                |
-| C60                | 2 meses completos                                                                                                      |
-| A90                | Trimestre atual                                                                                                        |
-| 90                 | 3 meses                                                                                                                |
-| C90                | 3 meses completos                                                                                                      |
-| L90                | Último trimestre                                                                                                       |
-| 120                | 4 meses                                                                                                                |
-| C120               | 4 meses completos                                                                                                      |
-| A180               | Semestre atual                                                                                                         |
-| 180                | 6 meses                                                                                                                |
-| C180               | 6 meses completos                                                                                                      |
-| L180               | Último semestre                                                                                                        |
-| A365               | Ano atual                                                                                                              |
-| 365                | 1 ano                                                                                                                  |
-| C365               | 1 ano completo                                                                                                         |
-| L365               | Último ano                                                                                                             |
-| 730                | 2 anos                                                                                                                 |
-| C730               | 2 anos completos                                                                                                       |
-| 1095               | 3 anos                                                                                                                 |
-| C1095              | 3 anos completos                                                                                                       |
-| 1825               | 4 anos                                                                                                                 |
-| C1825              | 4 anos completos                                                                                                       |
-| 2190               | 5 anos                                                                                                                 |
-| C2190              | 5 anos completos                                                                                                       |
+| Identifier         | Description                                                                                              |
+| :----------------- | :------------------------------------------------------------------------------------------------------- |
+| 20240101\|20241231 | Campaign data from 01/01/2024 to 12/31/2024. Can be used with any date in the YYYYMMDD\|YYYYMMDD format. |
+| A0                 | Current month                                                                                            |
+| 30                 | 1 month                                                                                                  |
+| L30                | Last month                                                                                               |
+| C30                | 1 full month                                                                                             |
+| 60                 | 2 months                                                                                                 |
+| C60                | 2 full months                                                                                            |
+| A90                | Current quarter                                                                                          |
+| 90                 | 3 months                                                                                                 |
+| C90                | 3 full months                                                                                            |
+| L90                | Last quarter                                                                                             |
+| 120                | 4 months                                                                                                 |
+| C120               | 4 full months                                                                                            |
+| A180               | Current semester                                                                                         |
+| 180                | 6 months                                                                                                 |
+| C180               | 6 full months                                                                                            |
+| L180               | Last semester                                                                                            |
+| A365               | Current year                                                                                             |
+| 365                | 1 year                                                                                                   |
+| C365               | 1 full year                                                                                              |
+| L365               | Last year                                                                                                |
+| 730                | 2 years                                                                                                  |
+| C730               | 2 full years                                                                                             |
+| 1095               | 3 years                                                                                                  |
+| C1095              | 3 full years                                                                                             |
+| 1825               | 4 years                                                                                                  |
+| C1825              | 4 full years                                                                                             |
+| 2190               | 5 years                                                                                                  |
+| C2190              | 5 full years                                                                                             |

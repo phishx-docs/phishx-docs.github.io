@@ -11,10 +11,10 @@ tags:
 # Logout
 
 ::: tip Logout
-We recommend that you always logout before ending a session.
+We recommend that you always log out of the platform before ending a session.
 :::
 
-Within the User Menu, click **Logout**.
+In the User Menu, click **Logout**.
 
 Click **Logout**.
 

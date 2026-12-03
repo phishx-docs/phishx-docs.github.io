@@ -1,38 +1,38 @@
 ---
-title: Conectar um Time do Slack
+title: Connect a Slack Team
 tags:
-  - Integrações
+  - Integrations
   - Slack
 ---
 
-# Conectar um Time do Slack
+# Connect a Slack Team
 
-::: tip Múltiplos times
-Você pode importar múltiplos times e ambientes do Slack para se comunicar com todos.
+::: tip Multiple teams
+You can import multiple Slack teams and environments to communicate with all of them.
 :::
 
-Conectar a um time do Slack.
+Connect to a Slack team.
 
-1. Acessar o menu **Configurações** -> **Integrações** -> **Slack** -> **Times**.
+1. Access the **Settings** -> **Integrations** -> **Slack** -> **Teams** menu.
 
-   ![Times](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_01.webp)
+   ![Teams](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_01.webp)
 
-2. Clicar **Ações** -> **Novo**.
+2. Click **Actions** -> **New**.
 
-   Informar o endereço do seu ambiente.
+   Enter the address of your environment.
 
-   ![Times](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_03.webp)
+   ![Teams](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_03.webp)
 
-   Autenticar com uma conta de administrador do seu ambiente.
+   Authenticate with an administrator account from your environment.
 
-   ![Times](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_04.webp)
+   ![Teams](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_04.webp)
 
-   Permitir a comunicação entre o seu ambiente e a plataforma.
+   Allow communication between your environment and the platform.
 
-   Clicar **Permirir**.
+   Click **Allow**.
 
-   ![Times](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_05.webp)
+   ![Teams](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_05.webp)
 
-3. Após alguns seguntos seu Time do Slack estará disponível na plataforma.
+3. After a few seconds, your Slack Team will be available on the platform.
 
-   ![Times](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_06.webp)
+   ![Teams](https://cdn.phishx.io/phishx-docs/images/phishx_integrations_slack_import_06.webp)

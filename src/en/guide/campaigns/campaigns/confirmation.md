@@ -8,14 +8,14 @@ tags:
 ## Confirmation
 
 ::: tip Confirm an action
-Some important actions, like sending a campaign or removing an object, will need to confirm your action.
+For some important actions, such as sending a campaign or removing an object, you will need to confirm your action.
 :::
 
 1. In **Campaign Confirmation**.
 
-   Optionally in **Targets** verify the target audience of the campaign.
+   Optionally, in **Contacts**, verify the campaign's target audience.
 
-   In **Actions** choose **Save** (to save your campaign settings), **Schedule** (to save and schedule your campaign) or **Send** (to save and send your campaign).
+   In **Actions**, choose **Save** (saves the campaign settings), **Schedule** (saves and schedules your campaign), or **Send** (saves and sends your campaign).
 
    ![Confirmation](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_confirmation_03.webp)
 

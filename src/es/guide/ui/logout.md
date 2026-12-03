@@ -1,21 +1,21 @@
 ---
-title: Sair
+title: Cerrar Sesión
 tags:
-  - Experiência
-  - Usuários
+  - Experiencia
+  - Usuarios
   - Interfaz
   - UI
   - UX
 ---
 
-# Sair
+# Cerrar Sesión
 
-::: tip Sair
-Te recomendamos que siempre salgas de la plataforma antes de finalizar una sesión.
+::: tip Cerrar Sesión
+Le recomendamos que siempre cierre sesión en la plataforma antes de finalizar una sesión.
 :::
 
-Dentro del Menú del Usuário, hacer clic en **Salir**.
+Dentro del Menú de Usuario, haga clic en **Cerrar Sesión**.
 
-Hacer clic en **Salir**.
+Haga clic en **Cerrar Sesión**.
 
-![Salir](https://cdn.phishx.io/phishx-docs/images/phishx_ui_logout_01.webp)
+![Cerrar Sesión](https://cdn.phishx.io/phishx-docs/images/phishx_ui_logout_01.webp)

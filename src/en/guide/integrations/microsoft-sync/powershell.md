@@ -1,26 +1,26 @@
 ---
-title: Microsoft Sync - Powershell
+title: Microsoft Sync - PowerShell
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Sincronização de Contatos da Microsoft - Powershell
+# Microsoft Contact Sync - PowerShell
 
-::: tip Você pode fazer o download ou copiar os scripts
-Para facilitar, você pode fazer o download dos scripts em [Scripts Powershell](https://cdn.phishx.io/phishx-docs/microsoft_sync.zip), ou copiar os comandos e executar através de arquivos similares dentro do seu ambiente.
+::: tip You can download or copy the scripts
+For convenience, you can download the scripts at [PowerShell Scripts](https://cdn.phishx.io/phishx-docs/microsoft_sync.zip), or copy the commands and run them through similar files inside your environment.
 :::
 
-## Configurações
+## Settings
 
-0. **Baixar os Scripts** no arquivo: [Scripts Powershell](https://cdn.phishx.io/phishx-docs/microsoft_sync.zip)
+0. **Download the Scripts** from the file: [PowerShell Scripts](https://cdn.phishx.io/phishx-docs/microsoft_sync.zip)
 
-1. **Configure as suas informações** no arquivo **settings.json**.
+1. **Configure your information** in the **settings.json** file.
 
-   Altere o seu subdomínio e o seu domínio principal.
+   Change your subdomain and your main domain.
 
 <br>
 
@@ -37,9 +37,9 @@ Para facilitar, você pode fazer o download dos scripts em [Scripts Powershell](
 }
 ```
 
-2. Abrir o **Windows Powershell** como administrador local.
+2. Open **Windows PowerShell** as a local administrator.
 
-   Permitir **Scripts locais na sessão**.
+   Allow **local scripts in the session**.
 
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
@@ -47,29 +47,29 @@ Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 
 ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_401.png)
 
-Rodar o **Script de instalação**.
+Run the **installation script**.
 
 ```powershell
 .\install.ps1
 ```
 
-OBS: A instalação de módulos locais pode demorar um tempo.
+NOTE: Installing local modules may take a while.
 
 ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_402.png)
 
-3. Conceda o **consentimento** através do link gerado.
+3. Grant **consent** through the generated link.
 
-   Acessar o link: **Admin Consent URL**
+   Access the link: **Admin Consent URL**
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_403.png)
 
-   Acessar o link e clicar em **Aceitar**.
+   Access the link and click **Accept**.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_008.png)
 
-4. Visualize as **configurações**.
+4. View the **settings**.
 
-   Acessar o link: **Admin Console URL**
+   Access the link: **Admin Console URL**
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_403.png)
 

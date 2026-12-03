@@ -1,50 +1,50 @@
 ---
-title: Vídeos
+title: Videos
 tags:
   - Templates
   - Editor
   - Wizards
 ---
 
-# Vídeos
+# Videos
 
-::: tip Video files or Youtube
-You can publish videos through MP4 video files, with the possibility of using our CDN, or YouTube addresses.
+::: tip Video files or YouTube
+You can publish videos using MP4 video files, with the option to use our CDN, or YouTube URLs.
 :::
 
 Templates for videos.
 
-1. Access the menu **Templates** -> **Company**.
+1. Access the **Templates** -> **Company** menu.
 
-   Click **Actions** -> **Wizards**.
+   Click **Actions** -> **Wizard**.
 
-2. In **New Wizard**.
+2. Under **New Wizard**.
 
-   In **Type** select **Video**.
+   Under **Type**, select **Video**.
 
-   In **URL** insert the file address (**HTTPS**) or **Youtube**.
+   Under **URL**, enter the file address (**HTTPS**) or **YouTube**.
 
    ![Wizards](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_video_01.webp)
 
-   Optionally in **Verify** test your template.
+   Optionally, under **Verify**, test your template.
 
    ![Verify](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_video_03.webp)
 
    ![Verify](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_video_04.webp)
 
-3. Optionally in **Settings**.
+3. Optionally, under **Settings**.
 
-   In **Language** select the template language.
+   Under **Language**, select the template language.
 
-   In **Mininum Duration** select the minimum duration for the template to be accepted.
+   Under **Minimum Duration**, select the minimum duration for accepting the template.
 
-   In **Title** insert the title of the template.
+   Under **Title**, enter the template title.
 
-   In **Introduction** insert the template introduction.
+   Under **Introduction**, enter the template introduction.
 
-   In **Conclusion** insert the template conclusion.
+   Under **Conclusion**, enter the template conclusion.
 
-   In **Accept** insert the template accept.
+   Under **Accept**, enter the template acceptance action.
 
    ![Settings](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_video_02.webp)
 

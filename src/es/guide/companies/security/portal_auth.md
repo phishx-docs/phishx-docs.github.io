@@ -2,30 +2,30 @@
 title: Autenticación del portal
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # Autenticación del portal
 
-::: tip Identificación del usuário
-Puedes permitir que el usuario sin una cuenta o correo electrónico acceda al contenido, identificándose con un ID como una insignia o otro registro único.<br>
-Si necesitas ayuda adicional, habla con [Customer Success](mailto:cs@phishx.io).
+::: tip Identificación del usuario
+Puede permitir que un usuario sin cuenta ni correo electrónico acceda a su contenido identificándose con un ID, como su credencial o cualquier otro registro único.<br>
+Si necesita apoyo adicional, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
 Gestionar la autenticación del portal de conocimiento en campañas.
 
-1. En **Seguridad** -> **Autenticación del portal**.
+1. En **Seguridad** -> **Autenticación del Portal**:
 
-   En **Habilitado** definir si el módulo estará habilitado.
+   En **Habilitado**, definir si el módulo estará habilitado.
 
-   En **Proveedores** definir qué proveedores estarán disponibles. Necesitas habilitar los proveedores también en las opciones de Autenticación. [Autenticación](authentication)
+   En **Proveedores**, definir qué proveedores estarán disponibles. También debe habilitar los proveedores en las opciones de Autenticación. [Autenticación](authentication)
 
-   ![Autenticación del portal](https://cdn.phishx.io/phishx-docs/images/phishx_companies_portal_auth_01.webp)
+   ![Autenticación del Portal](https://cdn.phishx.io/phishx-docs/images/phishx_companies_portal_auth_01.webp)
 
-2. Opcionalmente si el proveedor **Usuario** está habilitado.
+2. Opcionalmente, si el proveedor **Usuario** está habilitado:
 
-   En **Tamaño Mínimo del Usuario** definir el tamaño mínimo de la identificación.
+   En **Longitud Mínima de Usuario**, definir la longitud mínima de la identificación.
 
-   En **Tamaño Máximo del Usuario** definir el tamaño máximo de la identificación.
+   En **Longitud Máxima de Usuario**, definir la longitud máxima de la identificación.
 
-   Opcionalmente en **Máscara** definir la máscara para la identificación en el formato **REGEX**.
+   Opcionalmente, en **Máscara**, definir la máscara para la identificación en formato **REGEX**.

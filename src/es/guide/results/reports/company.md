@@ -12,11 +12,11 @@ tags:
 # Informes de la empresa
 
 ::: tip Informes adicionales
-Tienes alguna necesidad de informes adicionales?<br>
-Habla con [Customer Success](mailto:cs@phishx.io).
+¿Tiene alguna necesidad de informe adicional?<br>
+Comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Cómo crear un informe específico para tu empresa.
+Cómo crear un informe específico para su empresa.
 
 1. Acceder al menú **Resultados** -> **Informes** -> **Empresa**.
 
@@ -26,21 +26,21 @@ Cómo crear un informe específico para tu empresa.
 
 2. En **Nuevo Informe**.
 
-   En **Nombre** definir un nombre para el informe.
+   En **Nombre**, definir un nombre para el informe.
 
-   Opcionalmente en **Acceder** definir el acceso permitido para editar el informe.
+   Opcionalmente, en **Acceso**, definir el acceso permitido para editar el informe.
 
-   En **Habilitado** definir si el informe estará habilitado.
+   En **Habilitado**, definir si el informe estará habilitado.
 
-   En **Tipo** definir el tipo del informe.
+   En **Tipo**, definir el tipo de informe.
 
-   En **Tipo do Archivo** definir el formato del archivo.
+   En **Tipo de Archivo**, definir el formato del archivo.
 
-   Opcionalmente en **Comprimir** definir si el archivo será comprimido.
+   Opcionalmente, en **Comprimir**, definir si el archivo será comprimido.
 
-   Opcionalmente en **Nombre del Archivo** definir el nombre del archivo.
+   Opcionalmente, en **Nombre del Archivo**, definir el nombre del archivo.
 
-   En **Grupo** y **Filtro** definir el filtro para el informe.
+   En **Grupo** y **Filtro**, definir el filtro para el informe.
 
    Hacer clic en **Enviar**.
 

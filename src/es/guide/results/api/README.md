@@ -1,21 +1,21 @@
 ---
 layout: TableLayout-2-25_75
-title: Resumo
+title: Resumen
 tags:
   - Resultados
-  - Painéis
+  - Dashboards
   - Indicadores
-  - Relatórios
+  - Informes
   - Eventos
   - Exportar
   - API
 ---
 
-# Resumo
+# Resumen
 
-Integrar os resultados via API.
+Integrar los resultados mediante la API.
 
-| Painel             | Descrição                               |
-|:-------------------|:----------------------------------------|
-| [Filtros](filters) | Como filtrar os seus resultados.        |
-| [Ações](actions)   | Exemplo de resposta e principais ações. |
+| Dashboard           | Descripción                                  |
+| :------------------ | :------------------------------------------- |
+| [Filtros](filters)  | Cómo filtrar sus resultados.                 |
+| [Acciones](actions) | Ejemplo de respuesta y acciones principales. |

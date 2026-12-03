@@ -11,10 +11,10 @@ tags:
 # Change company
 
 ::: tip Companies and environments
-Your company can have access to multiple environments.
+Your company may have access to multiple environments.
 :::
 
-Within the User Menu, click on **Company**.
+In the User Menu, click **Company**.
 
 Choose the new company.
 

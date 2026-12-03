@@ -1,112 +1,112 @@
 ---
-title: Microsoft Autenticação
+title: Microsoft Authentication
 tags:
-  - Integrações
-  - Autenticação
+  - Integrations
+  - Authentication
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Microsoft Autenticação - Azure - Método Direto
+# Microsoft Authentication - Azure - Direct Method
 
-## Aprovar diretamente o Consentimento Administrativo (Administrador Microsoft)
+## Directly Approve Admin Consent (Microsoft Administrator)
 
-OBS: Método direto onde o **Administrador Microsoft** faz tudo previamente.
+NOTE: Direct method where the **Microsoft Administrator** completes everything in advance.
 
-0. Acessar o seu ambiente **PhishX**. [PhishX](https://phishx.phishx.io/).
+0. Access your **PhishX** environment. [PhishX](https://phishx.phishx.io/).
 
-   OBS: Alterar **subdomain** pelo subdomínio do seu ambiente PhishX.
+   NOTE: Replace **subdomain** with the subdomain of your PhishX environment.
 
-   Tentar conectar com a sua conta de Administrador Microsoft.
+   Try to connect with your Microsoft Administrator account.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_023.png)
 
-   Aprovar o consentimento em nome da sua **Organiação**.
+   Approve consent on behalf of your **Organization**.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_032.png)
 
-   OBS: O login do Administrador Microsoft não será com sucesso pois não há na maioria dos casos a mesma conta criada na Plataforma PhishX. O próximo Usuário PhishX logará normalmente com a sua conta Microsoft, pois o consentimento foi aprovado pelo Administrador Microsoft.
+   NOTE: The Microsoft Administrator login will not succeed because, in most cases, the same account is not created on the PhishX Platform. The next PhishX User will log in normally with their Microsoft account, since consent has been approved by the Microsoft Administrator.
 
-# Microsoft Autenticação - Azure - Método Indireto
+# Microsoft Authentication - Azure - Indirect Method
 
-## Configurar o Consentimento e Permissões (Administrador Microsoft)
+## Configure Consent and Permissions (Microsoft Administrator)
 
-OBS: Método indireto onde o **Administrador Microsoft** espera o **Usuário PhishX** solicitar o acesso.
+NOTE: Indirect method where the **Microsoft Administrator** waits for the **PhishX User** to request access.
 
-1. Verificar se o consentimento do administrador é obrigatório e se o usuário pode solicitar via aplicativo para o administrador.
+1. Verify whether admin consent is required and whether the user can request it from the administrator through the application.
 
-2. Ir em **Configurações de consentimento do usuário**: [Configurações de consentimento do usuário](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/UserSettings).
+2. Go to **User consent settings**: [User consent settings](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/UserSettings).
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_021.png)
 
-   Verificar e definir a melhor configuração para o seu ambiente.
+   Check and set the best configuration for your environment.
 
-   **Recomendado**: Deixe a Microsoft gerenciar suas configurações de consentimento (Recomendado)
+   **Recommended**: Let Microsoft manage your consent settings (Recommended)
 
-   **Restrito**: Não permitir o consentimento do usuário
+   **Restricted**: Do not allow user consent
 
-3. Ir em **Configurações de consentimento do administrador**: [Configurações de consentimento do administrador](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/AdminConsentSettings).
+3. Go to **Admin consent settings**: [Admin consent settings](https://portal.azure.com/#view/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/~/AdminConsentSettings).
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_022.png)
 
-   Verificar e definir a melhor configuração para o seu ambiente.
+   Check and set the best configuration for your environment.
 
-   **Recomendado**: Os usuários podem solicitar o consentimento do administrador para aplicativos que não conseguem permitir.
+   **Recommended**: Users can request admin consent to apps they are unable to consent to.
 
-## Solicitar o Consentimento (Usuário PhishX)
+## Request Consent (PhishX User)
 
-4. Acessar o seu ambiente **PhishX**. [PhishX](https://phishx.phishx.io/).
+4. Access your **PhishX** environment. [PhishX](https://phishx.phishx.io/).
 
-   OBS: Alterar **subdomain** pelo subdomínio do seu ambiente PhishX.
+   NOTE: Replace **subdomain** with the subdomain of your PhishX environment.
 
-   Tentar conectar com a sua conta Microsoft.
+   Try to connect with your Microsoft account.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_023.png)
 
-   Enviar solicitação para o seu Administrador Microsoft via formulário.
+   Send a request to your Microsoft Administrator via the form.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_001.png)
 
-   Você receberá uma confirmação via navegador e e-mail de sua solicitação.
+   You will receive a confirmation of your request via browser and email.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_002.png)
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_011.png)
 
-## Aprovar o Consentimento (Administrador Microsoft)
+## Approve Consent (Microsoft Administrator)
 
-5. Ir em **Solicitações de consentimento do administrador**: [Solicitações de consentimento do administrador](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AccessRequests).
+5. Go to **Admin consent requests**: [Admin consent requests](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AccessRequests).
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_003.png)
 
-   Clicar em **PhishX**.
+   Click **PhishX**.
 
-   Clicar em **Examinar permissões e consentimento**.
+   Click **Review permissions and consent**.
 
-   Seguir as **Etapas de Aprovação**.
+   Follow the **Approval Steps**.
 
-   Informar o **Usuário Solicitante**.
+   Notify the **Requesting User**.
 
-   O **Usuário Solicitante** vai receber um **e-mail de confirmação**.
+   The **Requesting User** will receive a **confirmation email**.
 
-## Acessar o seu ambiente PhishX (Usuário PhishX)
+## Access Your PhishX Environment (PhishX User)
 
-6. Aguardar a **confirmação** do seu **Administrador Microsoft** ou **mensagem de e-mail**.
+6. Wait for **confirmation** from your **Microsoft Administrator** or **email message**.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_012.png)
 
-7. Acessar o seu ambiente **PhishX**. [PhishX](https://phishx.phishx.io/).
+7. Access your **PhishX** environment. [PhishX](https://phishx.phishx.io/).
 
-   OBS: Alterar **subdomain** pelo subdomínio do seu ambiente PhishX.
+   NOTE: Replace **subdomain** with the subdomain of your PhishX environment.
 
-   Conectar com a sua conta Microsoft.
+   Connect with your Microsoft account.
 
    ![Microsoft Auth](https://cdn.phishx.io/phishx-docs/images/microsoft_auth_sso_023.png)
 
-   OBS: Precisa de um usuário cadastrado na PhishX com o seu mesmo e-mail Microsoft.
+   NOTE: A user registered in PhishX with the same Microsoft email address is required.
 
-# (Opcionalmente) Acompanhar os Acessos (Administrador Microsoft)
+# (Optional) Monitor Access (Microsoft Administrator)
 
-8. Ir em **Aplicativos empresariais**. [Aplicativos empresariais](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview).
+8. Go to **Enterprise applications**. [Enterprise applications](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview).

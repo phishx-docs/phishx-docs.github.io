@@ -2,21 +2,21 @@
 title: Dominios
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
-# Domínios
+# Dominios
 
 ::: tip Varios dominios
-Tu empresa podrá utilizar tantos dominios como sea necesario.
+Su empresa podrá utilizar tantos dominios como sean necesarios.
 :::
 
-Gestionar los dominios de tu empresa.
+Gestionar los dominios de su empresa.
 
-1. En **Configuraciones** -> **Dominios**.
+1. En **Configuración** -> **Dominios**:
 
-   Agregar uno nuevo. Hacer clic **+**.
+   Agregar uno nuevo. Hacer clic en **+**.
 
-   Insertar el **dominio**.
+   Ingresar el **dominio**.
 
    ![Dominios](https://cdn.phishx.io/phishx-docs/images/phishx_companies_domains_01.webp)

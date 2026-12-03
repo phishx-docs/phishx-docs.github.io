@@ -2,34 +2,34 @@
 title: API
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # API
 
-::: tip Tus datos dentro de la empresa
-Con nuestra API puedes acceder a tus datos en tiempo real directamente en las plataformas de datos de tu empresa.
+::: tip Sus datos dentro de la empresa
+Con nuestra API puede acceder a sus datos en tiempo real directamente en las plataformas de datos de su empresa.
 :::
 
-Gestionar tu token de acceso a la API.
+Gestionar su token de acceso a la API.
 
-1. En el perfil de la empresa en **API**.
+1. En el perfil de la empresa, ir a **API**.
 
    ![API](https://cdn.phishx.io/phishx-docs/images/phishx_settings_companies_api_01.webp)
 
-2. Hacer clicen **Nuevo** para generar un nuevo token de acceso.
+2. Hacer clic en **Nuevo** para generar un nuevo token de acceso.
 
-   ::: tip Validez del token de API
-   Tu token de la API es válido por un año<br>
-   Puedes renovar o revocar tus tokens. Sabe más en: [Tokens](tokens)
+   ::: tip Validez del token de la API
+   Su token de la API es válido por un año.<br>
+   Puede renovar o revocar sus tokens. Más información en: [Tokens](tokens)
    :::
 
-   Copiar tu token de acceso.
+   Copiar su token de acceso.
 
    ![API](https://cdn.phishx.io/phishx-docs/images/phishx_settings_companies_api_02.webp)
 
-3. Hacer clic en **Habilitar** para habilitar tu token de acceso.
+3. Hacer clic en **Habilitar** para habilitar su token de acceso.
 
    ![API](https://cdn.phishx.io/phishx-docs/images/phishx_settings_companies_api_03.webp)
 
-4. Hacer clic en **Volver** e continuar las configuraciones de la empresa.
+4. Hacer clic en **Volver** y continuar con la configuración de la empresa.

@@ -1,36 +1,36 @@
 ---
 title: Microsoft Teams - Tenant
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Teams
 ---
 
 # Microsoft Teams - Tenant
 
-::: tip Conta administrativa
-Para alterar as configurações do Tenant e registrar uma nova aplicação, você precisa utilizar uma conta administrativa.
+::: tip Administrative account
+To modify Tenant settings and register a new application, you need to use an administrative account.
 :::
 
-## Configurações
+## Settings
 
-1. Acessar o **Portal da Azure.** em: [Portal Azure](https://portal.azure.com/).
+1. Access the **Azure Portal** at: [Azure Portal](https://portal.azure.com/).
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_001.png)
 
-2. Acessar **Tenant Properties** em: [Tenant Properties](https://portal.azure.com/#view/Microsoft_AAD_IAM/TenantProperties.ReactView).
+2. Access **Tenant Properties** at: [Tenant Properties](https://portal.azure.com/#view/Microsoft_AAD_IAM/TenantProperties.ReactView).
 
-   Copiar o **Nome do Tenant**.
+   Copy the **Tenant Name**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_002.png)
 
-3. Acessar **App registrations** em: [App registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
+3. Access **App registrations** at: [App registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_003.png)
 
-   Ir em **All aplications**.
+   Go to **All applications**.
 
-   Criar um novo em **New registration**.
+   Create a new one in **New registration**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_004.png)
 
@@ -40,33 +40,33 @@ Para alterar as configurações do Tenant e registrar uma nova aplicação, voc�
 
    **Redirect URI (optional)**: Web - https://{subdomain}.phishx.io/live/api/v1/msteams
 
-   Clicar em **Register**.
+   Click **Register**.
 
-4. Ir em **Certificates & secrets** e **Client secrets**.
+4. Go to **Certificates & secrets** and **Client secrets**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_006.png)
 
-   Criar um novo em **New client secret**.
+   Create a new one in **New client secret**.
 
    **Description**: PhishX-Teams-2024
 
    **Expires**: 730 days (24 months)
 
-   Clicar em **Add**.
+   Click **Add**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_007.png)
 
-   Copiar o **Valor do Segredo do Cliente**.
+   Copy the **Client Secret Value**.
 
-   Copiar a **Data de Expiração do Segredo**.
+   Copy the **Secret Expiration Date**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_006.png)
 
-5. Ir em **API permissions**.
+5. Go to **API permissions**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_008.png)
 
-   Adicionar as permissões de aplicação do Microsoft Graph em **Add a permission**.
+   Add the Microsoft Graph application permissions in **Add a permission**.
 
    ChannelMember.Read.All
 
@@ -76,36 +76,36 @@ Para alterar as configurações do Tenant e registrar uma nova aplicação, voc�
 
    User.ReadBasic.All
 
-   Dar o consentimento administrativo em **Grant admin consent for ...**.
+   Grant admin consent in **Grant admin consent for ...**.
 
-6. Ir em **Overview**.
+6. Go to **Overview**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_009.png)
 
-   Copiar o **ID do Cliente** em **Application (client) ID**.
+   Copy the **Client ID** from **Application (client) ID**.
 
-   Copiar o **ID do Tenant** em **Directory (tenant) ID**.
+   Copy the **Tenant ID** from **Directory (tenant) ID**.
 
-7. Acessar a **Plataforma PhishX**.
+7. Access the **PhishX Platform**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_101.png)
 
-   Ir em **Integrações**, **Microsoft Teams** e **Ambientes**.
+   Go to **Integrations**, **Microsoft Teams**, and **Environments**.
 
-   Clicar em **Ações** e **Editar**.
+   Click **Actions** and **Edit**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_102.png)
 
-   Inserir os dados copiados da Azure.
+   Enter the data copied from Azure.
 
-   **Nome do Tenant**
-   **Valor do Segredo do Cliente**
-   **Data de Expiração do Segredo**
-   **ID do Cliente**
-   **ID do Tenant**
+   **Tenant Name**
+   **Client Secret Value**
+   **Secret Expiration Date**
+   **Client ID**
+   **Tenant ID**
 
-   Definir quais **domínios** serão permitidos.
+   Define which **domains** will be allowed.
 
-   Clicar em **Atualizar**.
+   Click **Update**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_103.png)

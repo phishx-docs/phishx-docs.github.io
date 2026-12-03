@@ -8,16 +8,16 @@ tags:
 # Providers
 
 ::: tip Other providers
-If you have problems using the standard PhishX providers, we will help your team to solve the problem or add new official providers.<br>
-If you need additional support, talk to [Customer Success](mailto:cs@phishx.io).
+If you experience issues using PhishX's default providers, we will help your team resolve the issue or add new official providers.<br>
+If you need additional support, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Manage messaging providers.
+Manage message delivery providers.
 
-1. In **Settings** -> **Providers**.
+1. In **Security** -> **Providers**:
 
-   Optionally in **E-mail Provider** select a provider.
+   Optionally, in **Email Provider**, select a provider.
 
-   Optionally in **Message Provider** select a provider.
+   Optionally, in **Message Provider**, select a provider.
 
    ![Providers](https://cdn.phishx.io/phishx-docs/images/phishx_companies_providers_01.webp)

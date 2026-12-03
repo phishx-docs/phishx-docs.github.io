@@ -1,39 +1,39 @@
 ---
-title: Microsoft Teams - Usuário
+title: Microsoft Teams - Usuario
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Teams
 ---
 
-# Microsoft Teams - Usuário
+# Microsoft Teams - Usuario
 
-::: tip Múltiplos Usuários e Vozes
-Você pode cadastrar múltiplos usuários que servirão de "vozes" para suas mensagens e campanhas. Usuários podem ser reais, criados para canais de comunicações específicos, como segurança ou privacidade, ou temporários.
+::: tip Múltiples Usuarios y Voces
+Puede registrar múltiples usuarios que servirán como "voces" para sus mensajes y campañas. Los usuarios pueden ser reales, creados para canales de comunicación específicos, como seguridad o privacidad, o temporales.
 :::
 
-## Configurações
+## Configuración
 
-1. Acessar a **Plataforma PhishX**.
+1. Acceder a la **Plataforma PhishX**.
 
-   Ir em **Integrações**, **Microsoft Teams** e **Usuários**.
+   Ir a **Integraciones**, **Microsoft Teams** y **Usuarios**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_201.png)
 
-   Clicar em **Ações** e **Autenticar**.
+   Hacer clic en **Acciones** y **Autenticar**.
 
-2. Autenticar com o **usuário** que vai enviar as mensagens e campanhas.
+2. Autenticarse con el **usuario** que enviará los mensajes y campañas.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_202.png)
 
-   Clicar em **Aceitar**.
+   Hacer clic en **Aceptar**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_203.png)
 
-3. Acessar a **Plataforma PhishX**.
+3. Acceder a la **Plataforma PhishX**.
 
-   Ir em **Integrações**, **Microsoft Teams** e **Usuários**.
+   Ir a **Integraciones**, **Microsoft Teams** y **Usuarios**.
 
-   Visualizar o novo **usuário**.
+   Visualizar el nuevo **usuario**.
 
    ![Microsoft Teams](https://cdn.phishx.io/phishx-docs/images/microsoft_teams_204.png)

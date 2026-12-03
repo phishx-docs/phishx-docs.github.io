@@ -8,13 +8,13 @@ tags:
 # Approvals
 
 ::: tip Additional approvals
-Before an official campaign is sent, we recommend setting up a formal approval process.<br>
-This process can be internal to your company, or optionally integrated into the PhishX platform.
+Before an official campaign is sent, we recommend defining a formal approval process.<br>
+This process can be internal to your company or optionally integrated into the PhishX platform.
 :::
 
 Manage campaign approvals.
 
-1. Access the menu **Campaigns** -> **Approvals**.
+1. Access the **Campaigns** -> **Approvals** menu.
 
    ![Approvals](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_approvals_01.webp)
 
@@ -26,13 +26,13 @@ Manage campaign approvals.
 
 3. In **Edit Approval**.
 
-   In **Approval** define your answer.
+   In **Approval**, define your response.
 
-   Optionally in **Comment** insert a comment to justify your answer.
+   Optionally, in **Comment**, enter a comment to justify your response.
 
    ![Approvals](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_approvals_03.webp)
 
-   Optionally in **Actions** -> **Templates**, view the templates.
+   Optionally, in **Actions** -> **Templates**, view the templates.
 
    ![Templates](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_approvals_04.webp)
 

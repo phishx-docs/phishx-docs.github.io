@@ -13,9 +13,9 @@ tags:
 Smart lists help you send new campaigns to people in a specific department or group.
 :::
 
-Manage which contacts attributes will be monitored in automatic lists.
+Manage which contact attributes will be monitored in automatic lists.
 
-1. Access the menu **People** -> **Smart**.
+1. Access the **People** -> **Smart** menu.
 
    ![Smart](https://cdn.phishx.io/phishx-docs/images/phishx_lists_smart_01.webp)
 
@@ -23,9 +23,9 @@ Manage which contacts attributes will be monitored in automatic lists.
 
 3. In **Edit List**:
 
-   In **Group** define which attributes will be monitored.
+   In **Group**, define which attributes will be monitored.
 
-   In **Top** define maximum number of lists per group.
+   In **Top**, define the maximum number of lists per group.
 
    Click **Submit**.
 

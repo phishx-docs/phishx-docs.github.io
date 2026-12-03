@@ -1,7 +1,7 @@
 ---
 title: Microsoft Defender
 tags:
-  - Requisitos
+  - Requirements
   - Microsoft
   - Office
   - Defender
@@ -9,13 +9,13 @@ tags:
 
 # Microsoft 365
 
-## Resumo
+## Summary
 
-1. Acessar o **Microsoft Defender**. [Microsoft Defender](https://security.microsoft.com/antispam)
+1. Access **Microsoft Defender**. [Microsoft Defender](https://security.microsoft.com/antispam)
 
-## Configurações
+## Settings
 
-1. Acessar o **Microsoft Defender**.
+1. Access **Microsoft Defender**.
 
    [Microsoft Defender](https://security.microsoft.com/antispam)
 

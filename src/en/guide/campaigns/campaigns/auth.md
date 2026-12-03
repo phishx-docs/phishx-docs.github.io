@@ -1,20 +1,20 @@
 ---
-title: Authenticate
+title: Authentication
 tags:
   - Campaigns
   - Templates
 ---
 
-# Authenticate
+# Authentication
 
-::: tip User ID
-You can share a single authentication address for your campaign and allow each user without an account or e-mail to access your content by identifying themselves with an ID such as a badge or other unique record, including secure authentication in your environment.<br>
-If you need additional support talk to [Customer Success](mailto:cs@phishx.io).
+::: tip User identification
+You can share a single authentication address for your campaign and allow each user without an account or email to access your content by identifying themselves with an ID such as a badge or another unique identifier, including secure authentication in your environment.<br>
+If you need additional support, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-View the campaign with the public address that requires user authentication.
+View the campaign using the public address that requires user authentication.
 
-1. Access the menu **Campaigns** -> **Campaigns**.
+1. Access the **Campaigns** -> **Campaigns** menu.
 
 2. In the **Campaign** menu.
 

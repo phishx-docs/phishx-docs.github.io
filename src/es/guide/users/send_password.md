@@ -1,34 +1,34 @@
 ---
 title: Enviar nueva contraseña
 tags:
-  - Usuários
+  - Usuarios
   - Equipos
   - Permisos
 ---
 
 # Enviar nueva contraseña
 
-::: tip Várias formas de acceder
-Puedes iniciar sesión con la cuenta de correo electrónico tradicional o interna de tu empresa.<br>
-Habla con tu equipo o con [Customer Success](mailto:cs@phishx.io).
+::: tip Varias formas de acceder
+Puede iniciar sesión con su cuenta de correo electrónico tradicional o con la cuenta interna de su empresa.<br>
+Consulte con su equipo o con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Restablecer la contraseña de tu usuario.
+Restablecer la contraseña de un usuario.
 
-1. Acceder al menú **Configuraciones** -> **Usuarios** -> **Usuarios**.
+1. Acceda al menú **Configuración** -> **Usuarios** -> **Usuarios**.
 
 2. En el menú del **Usuario**.
 
-   Hacer clic en **Nueva Contraseña**.
+   Haga clic en **Nueva Contraseña**.
 
-   ![Enviar nueva contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_users_password_01.webp)
+   ![Enviar nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_users_password_01.webp)
 
-3. Confirmar tu acción.
+3. Confirme su acción.
 
-   Hacer clic e **Si**.
+   Haga clic en **Sí**.
 
-   ![Enviar nueva contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_users_password_02.webp)
+   ![Enviar nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_users_password_02.webp)
 
-4. Solicitar al usuario que revise su correo electrónico de restablecimiento de contraseña.
+4. Solicite al usuario que verifique en su bandeja de entrada el correo electrónico de restablecimiento de contraseña.
 
    ![Nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_login_reset_02.webp)

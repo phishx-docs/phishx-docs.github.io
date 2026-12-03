@@ -1,74 +1,74 @@
 ---
 layout: TableLayout-2-25_75
-title: Filtros na API
+title: Filtros en la API
 tags:
   - Resultados
-  - Painéis
+  - Dashboards
   - Indicadores
-  - Relatórios
+  - Informes
   - Eventos
   - Exportar
   - API
 ---
 
-# Filtros na API
+# Filtros en la API
 
-::: tip Agende uma conversa com nossos especialistas
-Para acelerar a sua integração interna com a PhishX API, agende uma conversa com nossos especialistas para enteder as suas necessidades e direcionar os melhores relatórios e ações.
+::: tip Programe una conversación con nuestros especialistas
+Para acelerar su integración interna con la API de PhishX, programe una conversación con nuestros especialistas para comprender sus necesidades y recomendarle los mejores informes y acciones.
 :::
 
-Como filtrar os resultados na API.
+Cómo filtrar los resultados en la API.
 
-| Filtro    | Descrição                                                                                            |
-| :-------- | :--------------------------------------------------------------------------------------------------- |
-| report    | Identificador do relatório. Padrão é o **Relatório Simplificado** (**report_simple_1**).             |
-| date      | Filtro de data das campanhas. Padrão é **1 mês completo** (**C30**).                                 |
-| objective | Objetivo da campanha. Pode ser **Simulação** (**simulation**) ou **Comunicação** (**communication**) |
-| category  | Categoria da campanha. Pode ser **Oficial** (**official**) ou **Validação** (**validation**)         |
+| Filtro    | Descripción                                                                                               |
+| :-------- | :-------------------------------------------------------------------------------------------------------- |
+| report    | Identificador del informe. El valor predeterminado es **Informe Simplificado** (**report_simple_1**).     |
+| date      | Filtro de fecha de las campañas. El valor predeterminado es **1 mes completo** (**C30**).                 |
+| objective | Objetivo de la campaña. Puede ser **Simulación** (**simulation**) o **Comunicación** (**communication**). |
+| category  | Categoría de la campaña. Puede ser **Oficial** (**official**) o **Validación** (**validation**).          |
 
-## Relatório (report)
+## Informe (report)
 
-Outros relatórios podem ser solicitados via API.
+Se pueden solicitar otros informes mediante la API.
 
-| Identificador                    | Descrição                                                             |
-| :------------------------------- | :-------------------------------------------------------------------- |
-| report_simple_1                  | Relatório simplificado de ações por campanha e pessoa.                |
-| report_simple_1_pre              | Relatório pré-processado simplificado de ações por campanha e pessoa. |
-| report_campaigns                 | Relatório com todas as campanhas.                                     |
-| report_details_1                 | Relatório detalhado de todos os acessos.                              |
-| report_all_stats                 | Relatório estatístico com todas as ações de uma pessoa e campanha.    |
-| report_multitenancy_isp_complete | Relatório detalhados com filtrados de todos os acessos e provedores.  |
+| Identificador                    | Descripción                                                          |
+| :------------------------------- | :------------------------------------------------------------------- |
+| report_simple_1                  | Informe simplificado de acciones por campaña y persona.              |
+| report_simple_1_pre              | Informe preprocesado simplificado de acciones por campaña y persona. |
+| report_campaigns                 | Informe con todas las campañas.                                      |
+| report_details_1                 | Informe detallado de todos los accesos.                              |
+| report_all_stats                 | Informe estadístico con todas las acciones de una persona y campaña. |
+| report_multitenancy_isp_complete | Informe detallado con filtros de todos los accesos y proveedores.    |
 
-## Data (date)
+## Fecha (date)
 
-| Identificador      | Descrição                                                                                                              |
-| :----------------- | :--------------------------------------------------------------------------------------------------------------------- |
-| 20240101\|20241231 | Dados de campanhas entre 01/01/2024 até 31/12/2024. Pode ser utilizado com qualquer data no formato YYYYMMDD\|YYYYMMDD |
-| A0                 | Mês atual                                                                                                              |
-| 30                 | 1 mês                                                                                                                  |
-| L30                | Último mês                                                                                                             |
-| C30                | 1 mês completo                                                                                                         |
-| 60                 | 2 meses                                                                                                                |
-| C60                | 2 meses completos                                                                                                      |
-| A90                | Trimestre atual                                                                                                        |
-| 90                 | 3 meses                                                                                                                |
-| C90                | 3 meses completos                                                                                                      |
-| L90                | Último trimestre                                                                                                       |
-| 120                | 4 meses                                                                                                                |
-| C120               | 4 meses completos                                                                                                      |
-| A180               | Semestre atual                                                                                                         |
-| 180                | 6 meses                                                                                                                |
-| C180               | 6 meses completos                                                                                                      |
-| L180               | Último semestre                                                                                                        |
-| A365               | Ano atual                                                                                                              |
-| 365                | 1 ano                                                                                                                  |
-| C365               | 1 ano completo                                                                                                         |
-| L365               | Último ano                                                                                                             |
-| 730                | 2 anos                                                                                                                 |
-| C730               | 2 anos completos                                                                                                       |
-| 1095               | 3 anos                                                                                                                 |
-| C1095              | 3 anos completos                                                                                                       |
-| 1825               | 4 anos                                                                                                                 |
-| C1825              | 4 anos completos                                                                                                       |
-| 2190               | 5 anos                                                                                                                 |
-| C2190              | 5 anos completos                                                                                                       |
+| Identificador      | Descripción                                                                                                                    |
+| :----------------- | :----------------------------------------------------------------------------------------------------------------------------- |
+| 20240101\|20241231 | Datos de campañas entre el 01/01/2024 y el 31/12/2024. Se puede utilizar con cualquier fecha en el formato YYYYMMDD\|YYYYMMDD. |
+| A0                 | Mes actual                                                                                                                     |
+| 30                 | 1 mes                                                                                                                          |
+| L30                | Último mes                                                                                                                     |
+| C30                | 1 mes completo                                                                                                                 |
+| 60                 | 2 meses                                                                                                                        |
+| C60                | 2 meses completos                                                                                                              |
+| A90                | Trimestre actual                                                                                                               |
+| 90                 | 3 meses                                                                                                                        |
+| C90                | 3 meses completos                                                                                                              |
+| L90                | Último trimestre                                                                                                               |
+| 120                | 4 meses                                                                                                                        |
+| C120               | 4 meses completos                                                                                                              |
+| A180               | Semestre actual                                                                                                                |
+| 180                | 6 meses                                                                                                                        |
+| C180               | 6 meses completos                                                                                                              |
+| L180               | Último semestre                                                                                                                |
+| A365               | Año actual                                                                                                                     |
+| 365                | 1 año                                                                                                                          |
+| C365               | 1 año completo                                                                                                                 |
+| L365               | Último año                                                                                                                     |
+| 730                | 2 años                                                                                                                         |
+| C730               | 2 años completos                                                                                                               |
+| 1095               | 3 años                                                                                                                         |
+| C1095              | 3 años completos                                                                                                               |
+| 1825               | 4 años                                                                                                                         |
+| C1825              | 4 años completos                                                                                                               |
+| 2190               | 5 años                                                                                                                         |
+| C2190              | 5 años completos                                                                                                               |

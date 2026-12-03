@@ -1,62 +1,62 @@
 ---
-title: Google Gmail - Configurações Google Workspace
+title: Google Gmail - Configuración de Google Workspace
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Gmail
   - Workspace
 ---
 
-# Google Gmail - Configurações Google Workspace
+# Google Gmail - Configuración de Google Workspace
 
-::: tip Replicação para dispositivos
-Após a instalação de um suplemento, ele aparecerá nos dispositivos clientes web e mobile em algumas horas.
+::: tip Replicación a dispositivos
+Después de instalar un complemento, aparecerá en los dispositivos clientes web y móvil en unas horas.
 :::
 
-## Configurações
+## Configuración
 
-1. Acessar o **Google Workspace Marketplace Apps** em: [Google Workspace Marketplace Apps](https://admin.google.com/ac/apps/gmail/marketplace/apps)
+1. Acceda a **Google Workspace Marketplace Apps** en: [Google Workspace Marketplace Apps](https://admin.google.com/ac/apps/gmail/marketplace/apps)
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_100.png)
 
-   Clicar em **INSTALL APP**.
+   Haga clic en **INSTALL APP**.
 
-2. Em **Google Workspace Marketplace**, procurar por **PhishX Assistant**. [Google Workspace Marketplace](https://workspace.google.com/marketplace)
+2. En **Google Workspace Marketplace**, busque **PhishX Assistant**. [Google Workspace Marketplace](https://workspace.google.com/marketplace)
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_102.png)
 
-   Clicar em **PhishX Assistant**. [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
+   Haga clic en **PhishX Assistant**. [PhishX Assistant](https://workspace.google.com/marketplace/app/phishx_assistant/308954502633)
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_103.png)
 
-   Clicar em **Admin Install**.
+   Haga clic en **Admin Install**.
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_104.png)
 
-   Clicar em **CONTINUE**.
+   Haga clic en **CONTINUE**.
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_105.png)
 
-   Em **Allow data access**:
+   En **Allow data access**:
 
-   Verificar as permissões necessárias.
+   Verifique los permisos necesarios.
 
-   Em **Install the app automatically for the following users**, selecionar **Everyone at your organization**.
+   En **Install the app automatically for the following users**, seleccione **Everyone at your organization**.
 
-   Marcar **I agree to the application's Terms of Service, Privacy Policy, and Google Workspace Marketplace's Terms of Service**.
+   Marque **I agree to the application's Terms of Service, Privacy Policy, and Google Workspace Marketplace's Terms of Service**.
 
-   Clicar em **FINISH**.
+   Haga clic en **FINISH**.
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_106.png)
 
-   Clicar em **DONE**.
+   Haga clic en **DONE**.
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_107.png)
 
-3. Acessar novamente o **Google Workspace Marketplace Apps** em: [Google Workspace Marketplace Apps](https://admin.google.com/ac/apps/gmail/marketplace/apps)
+3. Acceda nuevamente a **Google Workspace Marketplace Apps** en: [Google Workspace Marketplace Apps](https://admin.google.com/ac/apps/gmail/marketplace/apps)
 
    ![Google Assistant](https://cdn.phishx.io/phishx-docs/images/google_workspace_assistant_101.png)
 
-   Verificar o status e distribuição do **PhishX Assistant**.
+   Verifique el estado y la distribución de **PhishX Assistant**.
 
-   **OBS: Aguardar as horas informadas de replicação pela Google**.
+   **NOTA: Espere las horas indicadas por Google para la replicación**.

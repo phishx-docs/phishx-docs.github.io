@@ -1,89 +1,89 @@
 ---
 layout: TableLayout-2-25_75
-title: Outros
+title: Others
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Outros
+# Others
 
-Demais painéis e indicadores.
+Other dashboards and indicators.
 
-## Pontuação de saúde
+## Health score
 
 INTRO
 
-| Indicador | Descrição |
-| :-------- | :-------- |
-|           |           |
-|           |           |
-|           |           |
+| Indicator | Description |
+| :-------- | :---------- |
+|           |             |
+|           |             |
+|           |             |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_healthscore_01.webp)
 
-## Recorrência
+## Recurrence
 
 INTRO
 
-| Indicador | Descrição |
-| :-------- | :-------- |
-|           |           |
-|           |           |
-|           |           |
+| Indicator | Description |
+| :-------- | :---------- |
+|           |             |
+|           |             |
+|           |             |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_recurrence_01.webp)
 
-## Comparação
+## Comparison
 
 INTRO
 
-| Indicador | Descrição |
-| :-------- | :-------- |
-|           |           |
-|           |           |
-|           |           |
+| Indicator | Description |
+| :-------- | :---------- |
+|           |             |
+|           |             |
+|           |             |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_comparison_01.webp)
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_comparison_02.webp)
 
-## Avalição comparativa
+## Benchmarking
 
 INTRO
 
-| Indicador | Descrição |
-| :-------- | :-------- |
-|           |           |
-|           |           |
-|           |           |
+| Indicator | Description |
+| :-------- | :---------- |
+|           |             |
+|           |             |
+|           |             |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_benchmarking_01.webp)
 
-## Histórico
+## History
 
 INTRO
 
-| Indicador | Descrição |
-| :-------- | :-------- |
-|           |           |
-|           |           |
-|           |           |
+| Indicator | Description |
+| :-------- | :---------- |
+|           |             |
+|           |             |
+|           |             |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_history_01.webp)
 
-## Análise rápida
+## Quick analysis
 
 INTRO
 
-| Indicador | Descrição |
-| :-------- | :-------- |
-|           |           |
-|           |           |
-|           |           |
+| Indicator | Description |
+| :-------- | :---------- |
+|           |             |
+|           |             |
+|           |             |
 
 ![](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_quick_01.webp)

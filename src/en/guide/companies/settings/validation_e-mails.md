@@ -1,24 +1,24 @@
 ---
-title: Validations e-mails
+title: Validation emails
 tags:
   - Companies
   - Settings
 ---
 
-# Validations e-mails
+# Validation emails
 
 ::: tip Validation team
-We recommend verifying and approving all messages before they are officially sent.<br>
-Within your validation team, messages will not consume part of the subscription.<br>
-Verify as many times as needed and get approved without worry.
+We recommend reviewing and approving all messages before official delivery.<br>
+Within your validation team, messages will not consume part of your subscription.<br>
+Test as many times as needed and get approval without worry.
 :::
 
-Manage your company's validation e-mails.
+Manage your company's validation emails.
 
-1. In **Settings** -> **Validations E-mails**.
+1. In **Settings** -> **Validation Emails**:
 
-   Add a new. Click **+**.
+   Add a new one. Click **+**.
 
-   Insert an **e-mail**.
+   Enter the **email**.
 
-   ![Validations e-mails](https://cdn.phishx.io/phishx-docs/images/phishx_companies_validation_emails_01.webp)
+   ![Validation Emails](https://cdn.phishx.io/phishx-docs/images/phishx_companies_validation_emails_01.webp)

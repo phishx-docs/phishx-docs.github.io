@@ -11,20 +11,20 @@ tags:
 
 ## Resumen
 
-1. Editar tu **Perfil de la Empresa en PhishX**.
+1. Editar su **Perfil de la Empresa en PhishX**.
 
-2. Insertar tus informaciones del Azure AD: **Arrendatario**, **ID del Cliente** y **Secreto del Cliente**.
+2. Ingresar su información de Azure AD: **Inquilino**, **Id. de Cliente** y **Secreto de Cliente**.
 
-## Configuraciones
+## Configuración
 
-1. Acceder al **PhishX**.
+1. Acceder a **PhishX**.
 
-2. Editar tu **Perfil de la Empresa en PhishX**.
+2. Editar su **Perfil de la Empresa en PhishX**.
 
-3. En **Seguridad** habilitar **Azure AD**.
+3. En **Seguridad**, habilitar **Azure AD**.
 
-4. Insertar tus informaciones del Azure AD: **arrendatario**, **ID del Cliente** y **Secreto del Cliente**.
+4. Ingresar su información de Azure AD: **Inquilino**, **Id. de Cliente** y **Secreto de Cliente**.
 
-5. Hacer clic en **Enviar** para salvar tus configuraciones.
+5. Hacer clic en **Enviar** para guardar su configuración.
 
-6. Hacer login de nuevo con tus credenciales del Azure AD.
+6. Iniciar sesión nuevamente con sus credenciales de Azure AD.

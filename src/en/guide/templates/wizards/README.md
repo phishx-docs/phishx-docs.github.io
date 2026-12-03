@@ -18,9 +18,9 @@ Wizards for creating simplified templates.
 | Module                               | Description                              |
 | :----------------------------------- | :--------------------------------------- |
 | [Redirection](redirection/)          | Templates for redirection.               |
-| [Documents and policies](documents/) | Templates for PDF documents or policies. |
+| [Documents and Policies](documents/) | Templates for PDF documents or policies. |
 | [Videos](videos/)                    | Templates for videos.                    |
-| [Login pages](login/)                | Templates to simulate login pages.       |
+| [Login Pages](login/)                | Templates for simulating login pages.    |
 
 <br>
 

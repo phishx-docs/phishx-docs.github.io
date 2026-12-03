@@ -1,19 +1,19 @@
 ---
 title: Almacenamiento
 tags:
-  - Modelos
+  - Plantillas
   - Editor
 ---
 
 # Almacenamiento
 
 ::: tip Imágenes y videos más rápidos
-Puedes utilizar nuestro CDN (Content delivery network) para entregar tus imágenes y videos en tus campañas mas rápidos.
+Puede utilizar nuestra CDN (red de distribución de contenidos) para entregar sus imágenes y videos más rápido en sus campañas.
 :::
 
-Gestionar archivos en nuestro CDN.
+Gestionar archivos en nuestra CDN.
 
-1. Acceder al menú **Modelos** -> **Almacenamiento**.
+1. Acceder al menú **Plantillas** -> **Almacenamiento**.
 
    Hacer clic en **Acciones** -> **Nuevo**.
 
@@ -23,9 +23,9 @@ Gestionar archivos en nuestro CDN.
 
    Hacer clic en **🔎**.
 
-   Elegir archivo en tu dispositivo.
+   Elegir un archivo en su dispositivo.
 
-   Opcionalmente en **Nombre** insertar un nuevo nombre amigable para el archivo.
+   Opcionalmente, en **Nombre**, ingresar un nuevo nombre descriptivo para el archivo.
 
    Hacer clic en **Enviar**.
 
@@ -33,10 +33,10 @@ Gestionar archivos en nuestro CDN.
 
    ![Almacenamiento](https://cdn.phishx.io/phishx-docs/images/phishx_templates_storage_05.webp)
 
-3. En elmenú del **Archivo**.
+3. En el menú del **Archivo**.
 
    Hacer clic en **Obtener**.
 
-   Copiar la dirección de tu archivo en nuestro CDN.
+   Copiar la dirección de su archivo en nuestra CDN.
 
    ![Almacenamiento](https://cdn.phishx.io/phishx-docs/images/phishx_templates_storage_06.webp)

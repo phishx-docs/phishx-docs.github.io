@@ -1,44 +1,44 @@
 ---
-title: Login pages
+title: Login Pages
 tags:
   - Templates
   - Editor
   - Wizards
 ---
 
-# Login pages
+# Login Pages
 
 ::: tip Internal applications or external services
-You can simulate a login page for an internal application or an external service like your e-mail.
+You can simulate a login page for an internal application or an external service such as your email.
 :::
 
-Templates to simulate login pages.
+Templates for simulating login pages.
 
-1. Access the menu **Templates** -> **Company**.
+1. Access the **Templates** -> **Company** menu.
 
-   Click **Actions** -> **Wizards**.
+   Click **Actions** -> **Wizard**.
 
-2. In **New Wizard**.
+2. Under **New Wizard**.
 
-   In **Type** select **Web Simulation**.
+   Under **Type**, select **Web Simulation**.
 
-   In **Template** choose the base template.
+   Under **Template**, choose the base template.
 
    ![Wizards](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_01.webp)
 
-   Optionally in **Verify** test your template.
+   Optionally, under **Verify**, test your template.
 
    ![Verify](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_03.webp)
 
    ![Verify](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_04.webp)
 
-3. Optionally in **Settings**.
+3. Optionally, under **Settings**.
 
-   In **Idioma** select the language of the template.
+   Under **Language**, select the template language.
 
-   In **Imagem** insert the address of the main logo.
+   Under **Image**, enter the main logo address.
 
-   In **Papel de Parede** insert the address of the background image.
+   Under **Wallpaper**, enter the background image address.
 
    ![Settings](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_02.webp)
 

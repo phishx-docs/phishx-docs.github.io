@@ -1,33 +1,33 @@
 ---
 layout: TableLayout-2-25_75
-title: Tempo real
+title: Real-time
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Tempo real
+# Real-time
 
-::: tip Alterar o início da análise
-Você pode fazer alterar o tempo inicial para analisar outros períodos de tempo.<br>
-Você pode integrar nossos resultados em tempo real a sua plataforma de dados via nossa API.<br>
-Para saber mais, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Change analysis start time
+You can change the start time to analyze other time periods.<br>
+You can integrate our real-time results with your data platform via our API.<br>
+To learn more, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Painel para acompanhamento de resultados em tempo real.
+Dashboard for monitoring results in real time.
 
-| Indicador | Descrição                                  |
-| :-------- | :----------------------------------------- |
-| Todos     | Todos os resultados consolidados.          |
-| Grupos    | Resultados segmentados pelo filtro Grupos. |
-| Eventos   | Eventos detalhados.                        |
+| Indicator | Description                             |
+| :-------- | :-------------------------------------- |
+| All       | All consolidated results.               |
+| Groups    | Results segmented by the Groups filter. |
+| Events    | Detailed events.                        |
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Tempo Real**.
+1. Access the **Results** -> **Dashboards** -> **Real-Time** menu.
 
-   ![Tempo Real](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_realtime_01.webp)
+   ![Real-Time](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_realtime_01.webp)
 
-   ![Tempo Real](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_realtime_02.webp)
+   ![Real-Time](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_realtime_02.webp)

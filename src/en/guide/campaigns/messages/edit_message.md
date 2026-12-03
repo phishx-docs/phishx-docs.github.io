@@ -11,19 +11,19 @@ tags:
 You can resend any message if necessary.
 :::
 
-1. Access the menu **Campaigns** -> **Messages**.
+1. Access the **Campaigns** -> **Messages** menu.
 
 2. In the **Message** menu.
 
-   Click **Editar**.
+   Click **Edit**.
 
 3. In **Edit Message**.
 
-   In **Status** change the status to **Scheduled**.
+   In **Status**, change the status to **Scheduled**.
 
-   Optionally in **Date** change to the new **UTC** global time.
+   Optionally, in **Date**, change to the new global **UTC** time.
 
-   Optionally in **Errors** reset the value.
+   Optionally, in **Errors**, reset the value to zero.
 
    Click **Submit**.
 

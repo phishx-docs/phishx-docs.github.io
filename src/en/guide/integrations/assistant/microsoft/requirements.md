@@ -1,40 +1,40 @@
 ---
 layout: TableLayout-2-25_75
-title: Requisitos
+title: Requirements
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Office
   - Outlook
   - 365
 ---
 
-# Requisitos
+# Requirements
 
-::: tip Apenas clientes oficiais
-Os suplementos do Office só funcionam em clientes oficiais da Microsoft. Em linhas gerais, qualquer versão do Microsoft Office 2016 ou superior tende a funcionar.
+::: tip Official clients only
+Office add-ins only work in official Microsoft clients. In general, any version of Microsoft Office 2016 or higher tends to work.
 :::
 
-1. Verifique se o seu **Microsoft Outlook** é suportado oficialmente pela Microsoft.
+1. Verify that your **Microsoft Outlook** is officially supported by Microsoft.
 
-   [Requisitos de suplementos do Outlook](https://docs.microsoft.com/pt-br/office/dev/add-ins/outlook/add-in-requirements)
+   [Outlook add-in requirements](https://docs.microsoft.com/en-us/office/dev/add-ins/outlook/add-in-requirements)
 
-| Plataforma         | Versão                                      |
-| :----------------- | :------------------------------------------ |
-| Desktop (PC)       | Outlook 2016 ou posterior.                  |
-| Desktop (Mac)      | Outlook 2016 ou posterior.                  |
-| Outlook na Web     | Exchange 2016 / Microsoft 365 ou posterior. |
-| Outlook no iOS     | Disponível na App Store.                    |
-| Outlook no Android | Disponível na Google Play.                  |
+| Platform           | Version                                 |
+| :----------------- | :-------------------------------------- |
+| Desktop (PC)       | Outlook 2016 or later.                  |
+| Desktop (Mac)      | Outlook 2016 or later.                  |
+| Outlook on the Web | Exchange 2016 / Microsoft 365 or later. |
+| Outlook on iOS     | Available on the App Store.             |
+| Outlook on Android | Available on Google Play.               |
 
 <br>
 
-**Observação**: Algumas funcionalidades podem não estar disponíveis de acordo com a plataforma.
+**Note**: Some features may not be available depending on the platform.
 
 ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_12.png)
 
-2. Informar para a PhishX quais **domínios são permitidos**.
+2. Inform PhishX which **domains are allowed**.
 
-3. Informar para a PhishX qual **caixa postal** receberá as notificações.
+3. Inform PhishX which **mailbox** will receive the notifications.
 
-4. Assinatura **PhishX** válida e com o módulo do **PhishX Assistant**.
+4. Valid **PhishX** subscription with the **PhishX Assistant** module.

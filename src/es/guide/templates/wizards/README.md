@@ -2,25 +2,25 @@
 layout: TableLayout-2-25_75
 title: Resumen
 tags:
-  - Modelos
+  - Plantillas
   - Editor
   - Asistentes
 ---
 
 # Resumen
 
-Asistentes para creación de modelos simplificados.
+Asistentes para la creación de plantillas simplificadas.
 
 ## Módulos
 
 <br>
 
-| Módulo                               | Descripción                                 |
-| :----------------------------------- | :------------------------------------------ |
-| [Redireccionamiento](redirection/)   | Modelos para redireccionamiento.            |
-| [Documentos y políticas](documents/) | Modelos para documentos o políticas en PDF. |
-| [Videos](videos/)                    | Modelos para vídeos.                        |
-| [Páginas de login](login/)           | Modelos para simular páginas de login.      |
+| Módulo                                | Descripción                                          |
+| :------------------------------------ | :--------------------------------------------------- |
+| [Redirección](redirection/)           | Plantillas para redirección.                         |
+| [Documentos y políticas](documents/)  | Plantillas para documentos o políticas en PDF.       |
+| [Videos](videos/)                     | Plantillas para videos.                              |
+| [Páginas de inicio de sesión](login/) | Plantillas para simular páginas de inicio de sesión. |
 
 <br>
 

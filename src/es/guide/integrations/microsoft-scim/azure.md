@@ -1,7 +1,7 @@
 ---
 title: Microsoft Entra ID (SCIM) - Azure
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Azure
   - Entra ID
@@ -10,167 +10,167 @@ tags:
 
 # Microsoft Entra ID (SCIM)
 
-## Configurações
+## Configuración
 
-### Parte 1 - Aplicativo
+### Parte 1 - Aplicación
 
-1. Acessar o [Microsoft Entra ID](https://entra.microsoft.com/)
+1. Acceder a [Microsoft Entra ID](https://entra.microsoft.com/)
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_001.png)
 
-   No menu lateral, ir em **Aplicativos empresariais**. [Aplicativos Empresariais](https://entra.microsoft.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview)
+   En el menú lateral, ir a **Aplicaciones empresariales**. [Aplicaciones empresariales](https://entra.microsoft.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview)
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_002.png)
 
-   Clicar em **Novo aplicativo**.
+   Hacer clic en **Nueva aplicación**.
 
-   Clicar em **Crie seu próprio aplicativo**.
+   Hacer clic en **Crear su propia aplicación**.
 
-   [Referência](https://learn.microsoft.com/pt-br/entra/identity/app-provisioning/user-provisioning)
+   [Referencia](https://learn.microsoft.com/es-es/entra/identity/app-provisioning/user-provisioning)
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_004.png)
 
-   Preencher em nome: **PhishX SCIM V2**.
+   Ingresar en el nombre: **PhishX SCIM V2**.
 
-   Em **O que você deseja fazer com o seu aplicativo?**, escolher **Integrar qualquer outro aplicativo que você não encontre na galeria**.
+   En **¿Qué desea hacer con su aplicación?**, elegir **Integrar cualquier otra aplicación que no encuentre en la galería**.
 
-   No menu lateral do aplicativo recém-criado, clicar em **Provisionamento**.
+   En el menú lateral de la aplicación recién creada, hacer clic en **Aprovisionamiento**.
 
-   Clicar em **Nova configuração**.
+   Hacer clic en **Nueva configuración**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_006.png)
 
-   Em **Selecione o método de autenticação**, escolher **Autenticação de portador**.
+   En **Seleccionar método de autenticación**, elegir **Autenticación de portador**.
 
-   Em **URL do locatário**, preencher: **<https://api.phishx.io/scim/v2>**
+   En **URL del inquilino**, ingresar: **<https://api.phishx.io/scim/v2>**
 
-   Em **Token secreto**, preencher com o seu **Token da PhishX API**.
+   En **Token secreto**, ingresar su **Token de la API de PhishX**.
 
-   OBS: Para obter seu token, solicite apoio do time de **Customer Success**.
+   NOTA: Para obtener su token, solicite apoyo al equipo de **Customer Success**.
 
-   Clicar em **Testar conectividade**.
+   Hacer clic en **Probar conectividad**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_008.png)
 
-   Após o teste com sucesso, clicar em **Criar**.
+   Después de una prueba exitosa, hacer clic en **Crear**.
 
-### Parte 2 - Mapeamento de atributos
+### Parte 2 - Asignación de atributos
 
-1. Alterar o **padrão de mapeamento** no menu lateral **Mapeamento de atributos**.
+1. Cambiar el **patrón de asignación** en el menú lateral **Asignación de atributos**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_011.png)
 
-   Procurar em **Procedência correspondente** o valor **1** e clicar em **editar**.
+   Buscar en **Prioridad de coincidencia** el valor **1** y hacer clic en **editar**.
 
-   Em **Precedência de correspondência**, escolher **2**.
+   En **Prioridad de coincidencia**, elegir **2**.
 
-   Clicar em **Aplicar**.
+   Hacer clic en **Aplicar**.
 
-   Procurar em **Atributo de Destino** o valor **externalId** e clicar em **editar**.
+   Buscar en **Atributo de destino** el valor **externalId** y hacer clic en **editar**.
 
-   Em **Atributo de origem (Microsoft Entra ID)**, escolher **objectId**
+   En **Atributo de origen (Microsoft Entra ID)**, elegir **objectId**
 
-   Marcar a opção **Corresponder objetos usando este atributo**.
+   Marcar la opción **Hacer coincidir objetos con este atributo**.
 
-   Em **Precedência de correspondência**, escolher **1**.
+   En **Prioridad de coincidencia**, elegir **1**.
 
-   Clicar em **Aplicar**.
+   Hacer clic en **Aplicar**.
 
-   Clicar em **Adicionar o mapeamento de atributo**.
+   Hacer clic en **Agregar asignación de atributo**.
 
-   Em **Tipo de mapeamento**, escolher **Expressão**
+   En **Tipo de asignación**, elegir **Expresión**
 
-   Em **Expressão**, escolher **SingleAppRoleAssignment([appRoleAssignments])**
+   En **Expresión**, elegir **SingleAppRoleAssignment([appRoleAssignments])**
 
-   Em **Valor padrão (se nulo)**, escolher **PhishX Group User**
+   En **Valor predeterminado si es nulo**, elegir **PhishX Group User**
 
-   Em **Atributo de destino (customappsso)**, escolher **roles[primary eq "True"].value**
+   En **Atributo de destino (customappsso)**, elegir **roles[primary eq "True"].value**
 
-   Em **Aplicar este mapeamento**, escolher **Sempre**
+   En **Aplicar esta asignación**, elegir **Siempre**
 
-   Desmarcar a opção **Corresponder objetos usando este atributo**.
+   Desmarcar la opción **Hacer coincidir objetos con este atributo**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_023.png)
 
-   Clicar em **Aplicar**.
+   Hacer clic en **Aplicar**.
 
-   | Atributo de Origem                            | Atributo de Destino            | Tipo de Mapeamento | Procedência correspondente |
-   | :-------------------------------------------- | :----------------------------- | :----------------- | :------------------------- |
-   | objectId                                      | externalId                     | Direto             | 1                          |
-   | userPrincipalName                             | userName                       | Direto             | 2                          |
-   | SingleAppRoleAssignment([appRoleAssignments]) | roles[primary eq "True"].value | Expressão          |                            |
+   | Atributo de Origen                            | Atributo de Destino            | Tipo de Asignación | Prioridad de Coincidencia |
+   | :-------------------------------------------- | :----------------------------- | :----------------- | :------------------------ |
+   | objectId                                      | externalId                     | Directo            | 1                         |
+   | userPrincipalName                             | userName                       | Directo            | 2                         |
+   | SingleAppRoleAssignment([appRoleAssignments]) | roles[primary eq "True"].value | Expresión          |                           |
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_022.png)
 
-   Clicar em **Salvar**.
+   Hacer clic en **Guardar**.
 
-### Parte 3 - Funções do Aplicativo
+### Parte 3 - Roles de aplicación
 
-1. Ir em [Registros de Aplicativo](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade)
+1. Ir a [Registros de aplicaciones](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade)
 
-   Acessar **Todos os aplicativos** e escolher o aplicativo.
+   Acceder a **Todas las aplicaciones** y elegir la aplicación.
 
-   No menu lateral, acessar **Funções de aplicativo**.
+   En el menú lateral, acceder a **Roles de aplicación**.
 
-   Criar as funções em **Criar uma função de aplicativo**.
+   Crear los roles en **Crear rol de aplicación**.
 
-   Em **Nome de exibição**: **PhishX Group Super**
+   En **Nombre para mostrar**: **PhishX Group Super**
 
-   Em **Tipos de membro permitidos**: **Usuários/Grupos**
+   En **Tipos de miembro permitidos**: **Usuarios/Grupos**
 
-   Em **Valor**: **group_super**
+   En **Valor**: **group_super**
 
-   Em **Descrição**: **Usuário administrativo com poderes totais no Grupo de Negócios.**
+   En **Descripción**: **Usuario administrativo con poderes totales en el Grupo de Negocios.**
 
-   Marcar **Deseja habilitar esta função de aplicativo?**
+   Marcar **¿Desea habilitar este rol de aplicación?**
 
-   Clicar em **Aplicar**.
+   Hacer clic en **Aplicar**.
 
-   Criar as funções em **Criar uma função de aplicativo**.
+   Crear los roles en **Crear rol de aplicación**.
 
-   Em **Nome de exibição**: **PhishX Group User**
+   En **Nombre para mostrar**: **PhishX Group User**
 
-   Em **Tipos de membro permitidos**: **Usuários/Grupos**
+   En **Tipos de miembro permitidos**: **Usuarios/Grupos**
 
-   Em **Valor**: **group_user**
+   En **Valor**: **group_user**
 
-   Em **Descrição**: **Usuário de leitura no Grupo de Negócios.**
+   En **Descripción**: **Usuario de lectura en el Grupo de Negocios.**
 
-   Marcar **Deseja habilitar esta função de aplicativo?**
+   Marcar **¿Desea habilitar este rol de aplicación?**
 
-   Clicar em **Aplicar**.
+   Hacer clic en **Aplicar**.
 
-   | Nome de exibição   | Tipos de membro permitidos | Valor       | Descrição                                                       |
-   | :----------------- | :------------------------- | :---------- | :-------------------------------------------------------------- |
-   | PhishX Group Super | Usuários/Grupos            | group_super | Usuário administrativo com poderes totais no Grupo de Negócios. |
-   | PhishX Group User  | Usuários/Grupos            | group_user  | Usuário de leitura no Grupo de Negócios.                        |
+   | Nombre para mostrar | Tipos de miembro permitidos | Valor       | Descripción                                                         |
+   | :------------------ | :-------------------------- | :---------- | :------------------------------------------------------------------ |
+   | PhishX Group Super  | Usuarios/Grupos             | group_super | Usuario administrativo con poderes totales en el Grupo de Negocios. |
+   | PhishX Group User   | Usuarios/Grupos             | group_user  | Usuario de lectura en el Grupo de Negocios.                         |
 
-   **Opcionalmente**, criar outras funções a seguir.
+   **Opcionalmente**, crear los siguientes roles adicionales.
 
-   | Nome de exibição     | Tipos de membro permitidos | Valor         | Descrição                                                               |
-   | :------------------- | :------------------------- | :------------ | :---------------------------------------------------------------------- |
-   | PhishX Account Super | Usuários/Grupos            | account_super | Usuário administrativo com poderes totais apenas no ambiente principal. |
-   | PhishX Account User  | Usuários/Grupos            | account_user  | Usuário de leitura apenas no ambiente principal.                        |
+   | Nombre para mostrar  | Tipos de miembro permitidos | Valor         | Descripción                                                                    |
+   | :------------------- | :-------------------------- | :------------ | :----------------------------------------------------------------------------- |
+   | PhishX Account Super | Usuarios/Grupos             | account_super | Usuario administrativo con poderes totales únicamente en el entorno principal. |
+   | PhishX Account User  | Usuarios/Grupos             | account_user  | Usuario de lectura únicamente en el entorno principal.                         |
 
-   **Observação**: existem outros perfis possíveis em [Autorização](../../users/authorization)
+   **Nota**: Existen otros perfiles posibles en [Autorización](../../users/authorization)
 
-### Parte 4 - Atribuir Usuários
+### Parte 4 - Asignar Usuarios
 
-1. Adicionar os **Usuários** que participarão do provisionamento no menu lateral **Usuários e Grupos**.
+1. Agregar los **Usuarios** que participarán en el aprovisionamiento en el menú lateral **Usuarios y grupos**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_025.png)
 
-   Clicar em **Adicionar um usuário ou um grupo**.
+   Hacer clic en **Agregar usuario o grupo**.
 
-   Selecionar os **usuários** e a **função**.
+   Seleccionar los **usuarios** y el **rol**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_024.png)
 
-   Clicar em **Atribuir**.
+   Hacer clic en **Asignar**.
 
-2. Para **Testar o provisionamento**, acesse no menu lateral **Provisão sob demanda**.
+2. Para **Probar el aprovisionamiento**, acceder en el menú lateral a **Aprovisionar a petición**.
 
-   Selecionar um **usuário de teste** e clicar em **Provisão**.
+   Seleccionar un **usuario de prueba** y hacer clic en **Aprovisionar**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_013.png)
 
@@ -178,10 +178,10 @@ tags:
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_015.png)
 
-3. Acessar no menu lateral **Provisionamento**.
+3. Acceder en el menú lateral a **Aprovisionamiento**.
 
-   Em **Status de provisionamento**, escolher **Ativado**.
+   En **Estado de aprovisionamiento**, elegir **Activado**.
 
-   Clicar em **Salvar**.
+   Hacer clic en **Guardar**.
 
    ![Microsoft SCIM](https://cdn.phishx.io/phishx-docs/images/scim_microsoft_026.png)

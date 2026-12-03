@@ -1,32 +1,32 @@
 ---
-title: Proxy de Imagem
+title: Image Proxy
 tags:
-  - Requisitos
+  - Requirements
   - Google
   - Workspace
   - Gmail
 ---
 
-# Lista de permissões de proxy do URL da imagem
+# Image URL proxy allowlist
 
-## Resumo
+## Summary
 
-1. Adicionar nossa lista atual de domínios na sua **Lista de permissões de proxy do URL da imagem**: [Domínios](../domains.html#separado-por-linhas)
+1. Add our current list of domains to your **Image URL proxy allowlist**: [Domains](../domains.html#separated-by-lines)
 
-## Configurações
+## Settings
 
-1. Acessar **Acesso do usuário final**.
+1. Access **End User Access**.
 
-   [Acesso do usuário final](https://admin.google.com/u/0/ac/apps/gmail/enduseraccess)
+   [End User Access](https://admin.google.com/u/0/ac/apps/gmail/enduseraccess)
 
-   ![Acesso do usuário final](https://cdn.phishx.io/phishx-docs/images/google_workplace_003.png)
+   ![End User Access](https://cdn.phishx.io/phishx-docs/images/google_workplace_003.png)
 
-2. Editar **Lista de permissões de proxy do URL da imagem** -> **Digite os padrões do URL da imagem. Os URLs correspondentes ignoram o proxy de imagem.**.
+2. Edit **Image URL proxy allowlist** -> **Enter image URL patterns. Matching URLs bypass the image proxy.**.
 
-   [Referência](https://support.google.com/a/answer/3299041)
+   [Reference](https://support.google.com/a/answer/3299041)
 
-3. Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-linhas)
+3. Add our current list of domains: [Domains](../domains.html#separated-by-lines)
 
-   ![Lista de permissões de proxy do URL da imagem](https://cdn.phishx.io/phishx-docs/images/google_workplace_004.png)
+   ![Image URL proxy allowlist](https://cdn.phishx.io/phishx-docs/images/google_workplace_004.png)
 
-4. Clicar **Salvar**.
+4. Click **Save**.

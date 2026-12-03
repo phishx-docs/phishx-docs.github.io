@@ -12,8 +12,8 @@ tags:
 # Enviados
 
 ::: tip Mensajes de la plataforma
-Puedes visualizar todos los mensajes enviados, incluidos los internos de la plataforma.<br>
-Si tienes dudas sobre problemas al enviar un mensaje, habla con el [Customer Success](mailto:cs@phishx.io).
+Puede visualizar todos los mensajes enviados, incluidos los internos de la plataforma.<br>
+Si tiene dudas sobre problemas en el envío de un mensaje, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
 Visualizar los mensajes enviados.
@@ -26,6 +26,6 @@ Visualizar los mensajes enviados.
 
    ![Enviados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_sent_01.webp)
 
-2. Opcionalmente hacer clic en **...** para expandir las informaciones.
+2. Opcionalmente hacer clic en **...** para expandir la información.
 
    ![Enviados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_sent_02.webp)

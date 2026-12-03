@@ -12,11 +12,11 @@ tags:
 # Almacenamiento
 
 ::: tip Informes seguros
-Para acceder a los informes exportados, el usuario debe iniciar sesión en la plataforma..<br>
-Recomendamos eliminar los informes antiguos y exportarlos de nuevo cuando sea necesario..
+Para acceder a los informes exportados, el usuario debe haber iniciado sesión en la plataforma.<br>
+Recomendamos eliminar los informes antiguos y exportarlos nuevamente cuando sea necesario.
 :::
 
-Gestionar archivos de tus informes.
+Administrar los archivos de sus informes.
 
 1. Acceder al menú **Resultados** -> **Informes** -> **Almacenamiento**.
 

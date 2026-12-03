@@ -11,7 +11,7 @@ tags:
 You can resend or change any schedule if necessary.
 :::
 
-1. Access the menu **Campaigns** -> **Schedules**.
+1. Access the **Campaigns** -> **Schedules** menu.
 
 2. In the **Schedule** menu.
 
@@ -19,11 +19,11 @@ You can resend or change any schedule if necessary.
 
 3. In **Edit Schedule**.
 
-   In **Status** change the status to **Scheduled**.
+   In **Status**, change the status to **Scheduled**.
 
-   Optionally in **Date** change to the new **UTC** global time.
+   Optionally, in **Date**, change to the new global **UTC** time.
 
-   Optionally in **Errors** reset the value.
+   Optionally, in **Errors**, reset the value to zero.
 
    Click **Submit**.
 

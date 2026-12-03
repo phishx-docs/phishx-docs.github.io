@@ -1,5 +1,5 @@
 ---
-title: Avisos Legais
+title: Avisos Legales
 tags:
   - Requisitos
   - Microsoft
@@ -7,74 +7,74 @@ tags:
   - 365
 ---
 
-# Avisos Legais
+# Avisos Legales
 
-::: tip Avisos Legais são opcionais
-Toda mensagem externa a organização pode ser opcionalmente alterada para informar a pessoa ter o devido cuidado ao ler e acessar o conteúdo. A inclusão ou remoção desse aviso é opcional e pode influenciar os resultados de suas campanhas.
+::: tip Los Avisos Legales son opcionales
+Todo mensaje externo a la organización puede ser modificado opcionalmente para informar a la persona que tenga el debido cuidado al leer y acceder al contenido. La inclusión o eliminación de este aviso es opcional y puede influir en los resultados de sus campañas.
 :::
 
-## Resumo
+## Resumen
 
-1. Editar a sua regra de transporte padrão em **Exchange admin center** -> **Mail flow** -> **Rules**. Adicionar nossa lista atual de Domínios: [Domínios](../domains.html#separado-por-linhas)
+1. Edite su regla de transporte predeterminada en **Exchange admin center** -> **Mail flow** -> **Rules**. Agregue nuestra lista actual de Dominios: [Dominios](../domains.html#separado-por-lineas)
 
-## Configurações
+## Configuración
 
-1. Acessar o **Exchange admin center**.
+1. Acceda al **Exchange admin center**.
 
-   Acessar **Mail flow** em **Rules**.
+   Acceda a **Mail flow** en **Rules**.
 
-   OBS: Temos um script exemplo que pode ajudar. [Script](https://cdn.phishx.io/test/messagewarning.txt).
+   NOTA: Tenemos un script de ejemplo que puede ayudar. [Script](https://cdn.phishx.io/test/messagewarning.txt).
 
    [Disclaimers](https://admin.exchange.microsoft.com/#/transportrules)
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_001.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_001.png)
 
-2. **Editar sua regra padrão** ou **criar uma nova**
+2. **Edite su regla predeterminada** o **cree una nueva**
 
-   Clicar em **Add a rule** e **Create a new rule**.
+   Haga clic en **Add a rule** y **Create a new rule**.
 
-   [Referência](https://learn.microsoft.com/pt-br/exchange/security-and-compliance/mail-flow-rules/disclaimers-signatures-footers-or-headers#use-the-eac-to-add-a-disclaimer-or-other-email-header-or-footer)
+   [Referencia](https://learn.microsoft.com/es-es/exchange/security-and-compliance/mail-flow-rules/disclaimers-signatures-footers-or-headers#use-the-eac-to-add-a-disclaimer-or-other-email-header-or-footer)
 
-3. Configurar **Set rule conditions**.
+3. Configure **Set rule conditions**.
 
-   Em **Name**, adicionar o nome **PhishX**.
+   En **Name**, agregue el nombre **PhishX**.
 
-   Em **Apply this rule if**, escolher **The sender** e **domain is**. Clicar em **Edit condition**.
+   En **Apply this rule if**, elija **The sender** y **domain is**. Haga clic en **Edit condition**.
 
-   Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-linhas)
+   Agregue nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-lineas)
 
-   **Observação**: É necessário entrar um domínio por vez no formato **phishx.io**.
+   **Observación**: Es necesario ingresar un dominio a la vez en el formato **phishx.io**.
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_005.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_005.png)
 
-   Clicar em **+** e adicionar uma nova condição. Escolher **The sender**, **is external/internal** e **Outside the organization**.
+   Haga clic en **+** y agregue una nueva condición. Elija **The sender**, **is external/internal** y **Outside the organization**.
 
-   Em **Do the following**, escolher **Prepend the subject of the message with** e **specified prefix**. Clicar em **Edit action**.
+   En **Do the following**, elija **Prepend the subject of the message with** y **specified prefix**. Haga clic en **Edit action**.
 
-   Adicionar um **espaço**.
+   Agregue un **espacio**.
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_006.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_006.png)
 
-4. Configurar **Set rule settings**.
+4. Configure **Set rule settings**.
 
-   Em **Rule mode**, selecionar **Enforce** e **Stop processing more rules**.
+   En **Rule mode**, seleccione **Enforce** y **Stop processing more rules**.
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_007.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_007.png)
 
-5. Revisar em **Review and finish**.
+5. Revise en **Review and finish**.
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_008.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_008.png)
 
-   Clicar em **Finish**.
+   Haga clic en **Finish**.
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_009.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_009.png)
 
-   Clicar em **Done**.
+   Haga clic en **Done**.
 
-6. Editar a regra e habilitar em **Enable or disable rule**.
+6. Edite la regla y habilítela en **Enable or disable rule**.
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_010.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_010.png)
 
-7. Mover a regra para **Prioridade 0**.
+7. Mueva la regla a **Prioridad 0**.
 
-   ![Disclaimers](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_001.png)
+   ![Avisos Legales](https://cdn.phishx.io/phishx-docs/images/microsoft_disclaimers_001.png)

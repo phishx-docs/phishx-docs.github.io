@@ -1,45 +1,45 @@
 ---
-title: Páginas de Login
+title: Páginas de Inicio de Sesión
 tags:
-  - Modelos
+  - Plantillas
   - Editor
   - Asistentes
 ---
 
-# Páginas de Login
+# Páginas de Inicio de Sesión
 
 ::: tip Aplicaciones internas o servicios externos
-Puede simular una página de login desde una aplicación interna o un servicio externo como su correo electrónico.
+Puede simular una página de inicio de sesión de una aplicación interna o de un servicio externo como su correo electrónico.
 :::
 
-Modelos para simular páginas de login.
+Plantillas para simular páginas de inicio de sesión.
 
-1. Acceder al menú **Modelos** -> **Empresa**.
+1. Acceder al menú **Plantillas** -> **Empresa**.
 
-   Hacer clic en **Aciones** -> **Asistente**.
+   Hacer clic en **Acciones** -> **Asistente**.
 
-2. En**Nuevo Asistente**.
+2. En **Nuevo Asistente**.
 
-   Em **Tipo** seleccionar **Simulación Web**.
+   En **Tipo**, seleccionar **Simulación Web**.
 
-   En **Modelo** elegir el modelo base.
+   En **Plantilla**, elegir la plantilla base.
 
    ![Asistentes](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_01.webp)
 
-   Opcionalmente en **Verificar** probar tu modelo.
+   Opcionalmente, en **Verificar**, probar su plantilla.
 
    ![Verificar](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_03.webp)
 
    ![Verificar](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_04.webp)
 
-3. Opcionalmente en **Configuraciones**.
+3. Opcionalmente, en **Configuración**.
 
-   En **Idioma** seleccionar el idioma del modelo.
+   En **Idioma**, seleccionar el idioma de la plantilla.
 
-   En **Imagem** insertar la dirección del logo principal.
+   En **Imagen**, ingresar la dirección del logotipo principal.
 
-   En **Papel de Parede** inserir la dirección dela imagen de fondo.
+   En **Fondo de Pantalla**, ingresar la dirección de la imagen de fondo.
 
-   ![Configuraciones](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_02.webp)
+   ![Configuración](https://cdn.phishx.io/phishx-docs/images/phishx_templates_wizard_web_02.webp)
 
 4. Hacer clic en **Enviar**.

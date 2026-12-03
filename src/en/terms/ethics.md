@@ -2,65 +2,65 @@
 lastUpdated: false
 ---
 
-# Conduta Ética e Anticorrupção
+# Ethical Conduct and Anti-Corruption
 
-TERMO GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO
+GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION
 
-Última modificação: 30 de junho de 2022
+Last modified: June 30, 2022
 
-A PHISHX não tolera a prática de atos de corrupção, em qualquer de suas formas.
+PHISHX does not tolerate the practice of acts of corruption, in any of its forms.
 
-Bem-vindo ao ecossistema PHISHX!
+Welcome to the PHISHX ecosystem!
 
-Agradecemos por usar nossos produtos e serviços ("SERVIÇOS"). Os “SERVIÇOS” serão fornecidos pela P2 TECHNOLOGY E INFORMÁTICA LTDA, uma empresa constituída e existente sob as leis da República Federativa do Brasil, com sede no Estado de São Paulo, na Cidade de Cotia, à Rua Jacareí, nº 41, Bairro: Parque Dom Henrique, CEP: 06.716-310 e inscrita no CNPJ: 24.843.289/0001-79, (doravante referida como "P2 TECHNOLOGY", “P2”, "NÓS", "NOS", "NOSSO" ou "CONOSCO") e, através da sua plataforma de segurança digital para pessoas, denominada "PHISHX" ou "PLATAFORMA".
+Thank you for using our products and services ("SERVICES"). The "SERVICES" will be provided by P2 TECHNOLOGY E INFORMÁTICA LTDA, a company organized and existing under the laws of the Federative Republic of Brazil, headquartered in the State of São Paulo, in the City of Cotia, at Rua Jacareí, nº 41, Bairro: Parque Dom Henrique, CEP: 06.716-310, and enrolled with the CNPJ under No. 24.843.289/0001-79 (hereinafter referred to as "P2 TECHNOLOGY", "P2", "WE", "US", or "OUR"), through its digital security platform for people, called "PHISHX" or "PLATFORM".
 
-A “P2” e essa “EMPRESA” declaram que concordam, integralmente, com os seus respectivos termos, ratificando, por sua vez, a sua respectiva anuência no momento de sua aceitação, não sendo cabível, portanto, qualquer manifestação no sentido contrário.
+"P2" and this "COMPANY" declare that they fully agree with their respective terms, hereby ratifying their respective consent upon acceptance, with no room for any statement to the contrary.
 
-1.1. A “P2” e essa “EMPRESA” garantem e declaram que cumprirão, na integralidade, todas as diretrizes contidas no presente Instrumento denominado “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, observando as suas devidas atualizações, bem como que irá conduzir todas as suas atividades de acordo com toda a legislação, normas e regulamentos nacionais e estrangeiros aplicáveis, em especial a Lei Anticorrupção Brasileira (Lei nº 12.846/2013) e seu decreto regulamentador nº 8.420/20015.
+1.1. "P2" and this "COMPANY" warrant and declare that they will fully comply with all guidelines contained in this Instrument entitled "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION", observing its respective updates, and that they will conduct all of their activities in accordance with all applicable national and foreign laws, standards, and regulations, in particular the Brazilian Anti-Corruption Law (Law No. 12,846/2013) and its regulatory Decree No. 8,420/2015.
 
-1.2. No cumprimento do “CONTRATO” celebrado entre as partes e destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, a “P2” e essa “EMPRESA” estabelecem que não poderão oferecer, dar ou se comprometer a dar a quem quer que seja, ou aceitar ou se comprometer a aceitar de quem quer que seja, tanto por conta própria quanto através de outrem, qualquer pagamento; doação; compensação; vantagens financeiras ou não financeiras; bem como benefícios de qualquer espécie que constituam prática ilegal ou de corrupção sob as leis de qualquer país, seja de forma direta ou indireta quanto ao objeto dos Instrumentos mencionados, ou de outra forma que não relacionada a estes, devendo garantir, ainda, que seus sócios; proprietários; administradores; diretores; representantes; colaboradores ou empregados ajam da mesma forma.
+1.2. In performing the "CONTRACT" entered into between the parties and these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION", "P2" and this "COMPANY" establish that they may not offer, give, or commit to give to anyone, or accept or commit to accept from anyone, whether on their own behalf or through others, any payment; donation; compensation; financial or non-financial advantages; or benefits of any kind that constitute an illegal or corrupt practice under the laws of any country, whether directly or indirectly with respect to the subject matter of the aforementioned Instruments, or otherwise unrelated thereto, and must further ensure that their partners; owners; administrators; officers; representatives; collaborators; or employees act in the same manner.
 
-1.3. A “P2” e essa “EMPRESA” obrigam-se ainda:
+1.3. "P2" and this "COMPANY" further undertake to:
 
-(i) A adotar ou reforçar todas as ações e procedimentos necessários para que as pessoas que integram as suas estruturas conheçam as leis a que estão vinculadas, ao atuarem em seu nome ou em seu benefício, para que possam cumpri-las integralmente, especialmente aqueles referentes à erradicação das práticas ilegais, imorais ou antiéticas, em certames públicos ou privados, tais como a Lei nº 12.846/2013 (Lei Anticorrupção);
+(i) Adopt or reinforce all actions and procedures necessary so that the individuals who make up their structures know the laws to which they are bound when acting on their behalf or for their benefit, so that they may comply with them in full, especially those relating to the eradication of illegal, immoral, or unethical practices in public or private bidding processes, such as Law No. 12,846/2013 (Anti-Corruption Law);
 
-(ii) Proibir ou reforçar a proibição de que qualquer pessoa ou organização que atue em seu nome ou em seu benefício dê, comprometa-se a dar ou ofereça suborno, assim entendido qualquer tipo de vantagem patrimonial ou extrapatrimonial, direta ou indireta, a qualquer órgão público ou às pessoas que o integrarem, seja na consecução de uma licitação, seja em qualquer outra circunstância no mercado;
+(ii) Prohibit or reinforce the prohibition against any person or organization acting on their behalf or for their benefit giving, committing to give, or offering a bribe, understood as any type of pecuniary or non-pecuniary advantage, direct or indirect, to any public body or the individuals who comprise it, whether in the conduct of a bidding process or in any other circumstance in the market;
 
-(iii) Proibir ou reforçar a proibição de que qualquer pessoa ou organização que aja em seu nome, seja como representante, agente, mandatária ou sob qualquer outro vínculo, utilize qualquer meio imoral ou antiético nos relacionamentos com agentes públicos ou privados;
+(iii) Prohibit or reinforce the prohibition against any person or organization acting on their behalf, whether as representative, agent, attorney-in-fact, or under any other link, using any immoral or unethical means in relationships with public or private agents;
 
-(iv) Evitar que pessoas ou organização que atue em seu nome ou em seu benefício estabeleça qualquer relação de negócio com as pessoas físicas ou jurídicas, dentro de sua cadeia produtiva, que tenham sido declaradas inidôneas pela Administração Pública;
+(iv) Prevent any person or organization acting on their behalf or for their benefit from establishing any business relationship with individuals or legal entities within their production chain that have been declared disreputable by the Public Administration;
 
-(v) Apoiar e colaborar ativamente com a outra Parte em qualquer apuração de suspeita de irregularidade ou violação da lei ou dos princípios éticos refletidos nestes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”.
+(v) Actively support and cooperate with the other Party in any investigation of suspected irregularity or violation of the law or of the ethical principles reflected in these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION".
 
-1.4. A “P2” e essa “EMPRESA” declaram e garantem, mutuamente, inclusive perante seus fornecedores de bens e serviços, que:
+1.4. "P2" and this "COMPANY" mutually declare and warrant, including before their suppliers of goods and services, that:
 
-a) Exercem suas atividades em conformidade com a legislação vigente a elas aplicável, bem como que detém as aprovações necessárias ao cumprimento das obrigações previstas no presente “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”;
+a) They carry out their activities in compliance with the current legislation applicable to them, and hold the approvals necessary to fulfill the obligations set forth in these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION";
 
-b) Não utilizam de trabalho ilegal, bem como comprometem-se a não utilizar práticas de trabalho análogo ao escravo e/ou de mão de obra infantil, salvo este último na condição de aprendiz, observadas às disposições da Consolidação das Leis do Trabalho, seja direta ou indiretamente, por meio de seus respectivos fornecedores de produtos e de serviços;
+b) They do not use illegal labor, and undertake not to use practices of labor analogous to slavery and/or child labor, except for the latter in the capacity of an apprentice in accordance with the provisions of the Consolidation of Labor Laws (CLT), whether directly or indirectly through their respective suppliers of products and services;
 
-c) Não empregam menor até 18 (dezoito) anos, inclusive menor aprendiz, em locais prejudiciais à sua formação; ao seu desenvolvimento físico; psíquico; moral e social; bem como em locais e serviços perigosos ou insalubres e em horários que não permitam a frequência à escola e, ainda, em horário noturno, considerando este o período compreendido entre as 22h e 5h;
+c) They do not employ minors under 18 (eighteen) years of age, including minor apprentices, in places harmful to their education; their physical, mental, moral, and social development; or in dangerous or unhealthy places and services and during hours that do not allow school attendance, as well as during night hours, understood as the period between 10:00 PM and 5:00 AM;
 
-d) Não utilizam práticas de discriminação negativa e limitativas ao acesso na relação de emprego ou a sua manutenção, tais como, mas não se limitando a, motivos de: sexo; gênero; origem; raça; cor; condição física; religião; estado civil; idade; situação familiar ou estado gravídico; e
+d) They do not use negative and restrictive discriminatory practices in access to or maintenance of the employment relationship, such as, without limitation, on the grounds of: sex; gender; origin; race; color; physical condition; religion; marital status; age; family situation; or pregnancy; and
 
-e) Comprometem-se a proteger e preservar o meio ambiente, bem como a prevenir e erradicar práticas danosas ao meio ambiente, executando seus serviços em observância à legislação vigente no que tange à Política Nacional do Meio Ambiente e dos Crimes Ambientais, bem como dos atos legais, normativos e administrativos relativos à área ambiental e correlatas, emanados das esferas Federal, Estaduais e Municipais.
+e) They undertake to protect and preserve the environment, as well as to prevent and eradicate practices harmful to the environment, performing their services in compliance with current legislation regarding the National Environmental Policy and Environmental Crimes, as well as legal, regulatory, and administrative acts relating to the environmental and related areas issued at the Federal, State, and Municipal levels.
 
-1.5. A “P2” e essa “EMPRESA” declaram e certificam que nenhum de seus sócios; proprietários; administradores; diretores; representantes; colaboradores ou empregados foram condenados ou estão impedidos de exercer qualquer atividade em razão de crimes relacionados à legislação anticorrupção aplicável.
+1.5. "P2" and this "COMPANY" declare and certify that none of their partners; owners; administrators; officers; representatives; collaborators; or employees have been convicted of or are prevented from exercising any activity due to crimes related to applicable anti-corruption legislation.
 
-1.6. A “P2” e essa “EMPRESA” se comprometem a comunicar uma à outra, imediatamente e por escrito, sobre: (i) a existência ou instauração de qualquer processo administrativo, inquérito ou ação judicial em razão de descumprimento da legislação anticorrupção e (ii) a existência de inscrição no Cadastro Nacional de Empresas Punidas - CNEP e/ou Cadastro Nacional de Empresas Inidôneas e Suspensas – CEIS, ou outros cadastros análogos.
+1.6. "P2" and this "COMPANY" undertake to notify each other immediately and in writing regarding: (i) the existence or initiation of any administrative proceeding, inquiry, or lawsuit due to non-compliance with anti-corruption legislation, and (ii) the existence of any registration in the National Registry of Punished Companies (CNEP) and/or the National Registry of Disreputable and Suspended Companies (CEIS), or other analogous registries.
 
-1.7. A “P2” e essa “EMPRESA” concordam que ambas, a seu exclusivo critério, terão o direito de controlar e auditar o cumprimento destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, além de inspecionar todos os registros e procedimentos pertinentes à presente relação comercial, a fim de verificar sua devida conformidade com as legislações aplicáveis.
+1.7. "P2" and this "COMPANY" agree that both, at their sole discretion, shall have the right to monitor and audit compliance with these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION", as well as to inspect all records and procedures pertinent to this commercial relationship, in order to verify proper compliance with applicable laws.
 
-1.8. Qualquer violação, por qualquer das partes, ao disposto nestes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO” poderá ensejar a rescisão motivada do “CONTRATO” celebrado entre as partes, sem prejuízo do pagamento das perdas e danos, eventualmente, sofridos pela parte prejudicada.
+1.8. Any violation by either party of the provisions of these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION" may give rise to termination for cause of the "CONTRACT" entered into between the parties, without prejudice to the payment of any losses and damages suffered by the aggrieved party.
 
-1.9. A “P2” e essa “EMPRESA” devem disponibilizar canais de acesso para denúncias, reclamações e sugestões, através de seus endereços eletrônicos, a fim de facilitar o cumprimento e a efetividade destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, bem como, para atender os requisitos da legislação Anticorrupção, dentre outras. “NOSSO” endereço para esta finalidade é: compliance@phishx.io. O endereço de E-mail de sua “EMPRESA” deverá ser fornecido e mantido atualizado.
+1.9. "P2" and this "COMPANY" must make available access channels for reports, complaints, and suggestions through their email addresses in order to facilitate compliance with and the effectiveness of these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION", as well as to meet the requirements of Anti-Corruption legislation, among others. "OUR" address for this purpose is: compliance@phishx.io. Your "COMPANY's" email address must be provided and kept up to date.
 
-1.10. Esses “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO” configuram-se acordo integral entre a “P2” e essa “EMPRESA”, bem como substituem todos os acordos, tácitos ou expressos, celebrados anteriormente entre tais partes. São considerados partes integrantes e vinculantes e prevalecerão em detrimento destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”: (i) CONTRATO DE PRESTAÇÃO DE SERVIÇOS; (ii) PROPOSTA DE ADESÃO; (iii) PROPOSTA COMERCIAL; (iv) PROPOSTA TÉCNICA; (v) COTAÇÃO (QUOTE); (vi) PRÉ-PROPOSTA e/ou (vii) CONTRATO DE PARCERIA.
+1.10. These "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION" constitute the entire agreement between "P2" and this "COMPANY", and supersede all prior tacit or express agreements entered into between such parties. The following are considered integral and binding parts and shall prevail over these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION": (i) SERVICE CONTRACT; (ii) SUBSCRIPTION PROPOSAL; (iii) COMMERCIAL PROPOSAL; (iv) TECHNICAL PROPOSAL; (v) QUOTE; (vi) PRE-PROPOSAL; and/or (vii) PARTNERSHIP AGREEMENT.
 
-1.11. A “P2” e essa “EMPRESA”, na forma aqui representadas, declaram estar cientes das disposições destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, comprometendo-se em cumpri-lo e fazê-lo cumprir por seus empregados, prepostos ou quaisquer outras pessoas, eventualmente, envolvidas na presente relação existente.
+1.11. "P2" and this "COMPANY", as represented herein, declare that they are aware of the provisions of these "GENERAL TERMS OF ETHICAL CONDUCT AND ANTI-CORRUPTION", undertaking to comply with them and to ensure compliance by their employees, agents, or any other persons eventually involved in the existing relationship.
 
-Brasil - São Paulo/SP - 30 de junho de 2022.
+Brazil - São Paulo/SP - June 30, 2022.
 
-TIME PHISHX LEGAL & COMPLIANCE
+PHISHX LEGAL & COMPLIANCE TEAM
 
 P2 TECHNOLOGY INFORMÁTICA LTDA
 

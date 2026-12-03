@@ -8,22 +8,22 @@ tags:
 ## Acciones
 
 ::: tip Múltiples acciones
-Puedes tener varios pasos en tu ruta de conocimiento.<br>
-Recomendamos al principio tener campañas con un paso principal, como un entrenamiento, un cuestionario o una política, y un paso de interacción con los comentarios de la persona.
+Puede tener múltiples etapas en su ruta de conocimiento.<br>
+Al principio, recomendamos tener campañas con una etapa principal, como una capacitación, un cuestionario o una política, y una etapa de interacción con los comentarios de la persona.
 :::
 
-Gestiona tus acciones de ruta de conocimiento.
+Gestione las Acciones de su ruta de conocimiento.
 
-1. En **Configuraciones** -> **Acciones**.
+1. En **Configuración** -> **Acciones**.
 
-   Agregar una nueva. Hacer click. **+**.
+   Agregue una nueva. Haga clic en **+**.
 
-   En **Objetivo** definir el objetivo de la acción.
+   En **Objetivo**, defina el objetivo de la acción.
 
-   En **Modelo** definir el modelo de la acción.
+   En **Plantilla**, defina la plantilla de la acción.
 
-   Opcionalmente en **Etiqueta** definir una etiqueta para categorizar tu acción.
+   Opcionalmente, en **Etiqueta**, defina una etiqueta para categorizar su acción.
 
-   Hacer click en **Próximo**.
+   Haga clic en **Siguiente**.
 
    ![Acciones](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_actions_01.webp)

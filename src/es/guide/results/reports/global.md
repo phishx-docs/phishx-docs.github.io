@@ -12,10 +12,10 @@ tags:
 # Informes globales
 
 ::: tip Informes de la Empresa
-Puedes crear informes personalizados para tu empresa, adquiriendo a través de informes globales, con los resultados de un dominio o algunas campañas por ejemplo.
+Puede crear informes personalizados para su empresa a partir de los informes globales, por ejemplo, con los resultados de un dominio o de determinadas campañas.
 :::
 
-Como exportar un informe global disponible.
+Cómo exportar un informe global disponible.
 
 1. Acceder al menú **Resultados** -> **Informes** -> **Global**.
 
@@ -27,13 +27,13 @@ Como exportar un informe global disponible.
 
    ![Exportar](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_02.webp)
 
-3. Opcionalmente en **Exportar Avanzado**.
+3. Opcionalmente, en **Exportar Avanzado**.
 
    Filtrar los resultados en **Grupo** y **Filtro**.
 
-   Opcionalmente cambiar el **Tipo de Archivo** e opción de **Comprimir**.
+   Opcionalmente, cambiar el **Tipo de Archivo** y la opción **Comprimir**.
 
-   HAcer clic en **Exportar**.
+   Hacer clic en **Exportar**.
 
    ![Exportar Avanzado](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_global_03.webp)
 

@@ -9,58 +9,82 @@ tags:
 
 # Conectores
 
+::: tip Envíos Directos
+El envío mediante Conectores es opcional cuando no es posible configurar las capas tradicionales de seguridad con nuestras IPs y Dominios en sus respectivas listas de permitidos. Algunas funcionalidades pueden no funcionar correctamente debido a las limitaciones del envío directo mediante Conectores.
+:::
+
 ## Resumen
 
-1. Crea un Nuevo Conector en **Flujo de Correos Electrónicos** -> **Conectores**. Agregar nuestra lista actual de IPs: [IPs](../ips.html#separado-por-linhas)
+1. Cree un Nuevo Conector en **Flujo de correo** -> **Conectores**. Agregue nuestra lista actual de Dominios: [Dominios](../domains.html#separado-por-lineas)
 
-## Configuraciones
+## Configuración
 
-1. Acceder al nuevo **Microsoft 365 Exchange admin center**.
+1. Acceda al nuevo **Microsoft 365 Exchange admin center**.
 
    [Exchange Admin Center](https://admin.exchange.microsoft.com/#/homepage)
 
-2. Ir para **Conectores** en el menú: **Flujo de Correos Electrónicos** -> **Conectores**.
+2. Vaya a **Conectores** en el menú: **Flujo de correo** -> **Conectores**.
 
-   [Referencia](https://docs.microsoft.com/pt-br/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow)
+   [Referencia](https://docs.microsoft.com/es-es/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow)
 
-   Hacer clic en **Agregar un conector**.
+   Haga clic en **Agregar un conector**.
 
-   ![Adicionar um conector](https://cdn.phishx.io/phishx-docs/images/microsoft_365_02.webp)
+   ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_001.png)
 
-3. En **Nuevo Conector** -> **Conexión de** seleccionar **Organización Socia**.
+3. En **Nuevo conector** -> **Conexión de**, seleccione **Organización asociada**.
 
-   Hacer clic en **Próximo**.
+   Haga clic en **Siguiente**.
 
-   ![New Connector](https://cdn.phishx.io/phishx-docs/images/microsoft_365_03.webp)
+   ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_002.png)
 
-4. En **Nombre del Conector** -> **Nombre** insertar "PhishX" y seleccionar **Habilitar**.
+4. En **Nombre del conector** -> **Nombre**, ingrese "PhishX" y seleccione **Habilitar**.
 
-   Clicar **Próximo**.
+   Haga clic en **Siguiente**.
 
-   ![Nome do Conector](https://cdn.phishx.io/phishx-docs/images/microsoft_365_04.webp)
+   ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_003.png)
 
-5. Em **Autenticando e-mail enviado** selecionar **Verificar se o endereço IP do servidor de envio corresponde a um dos seguintes endereços IP, que pertencem à sua organização parceira**. Adicionar nossa lista de IPs atual: [IPs](../ips.html#separado-por-linhas).
+5. En **Autenticando correo electrónico enviado**, seleccione **Comprobar que el dominio de envío coincide con uno de los siguientes dominios**. Agregue nuestra lista de Dominios: [Dominios](../domains.html#separado-por-lineas).
 
-   Hacer clic en **Próximo**.
+   Haga clic en **Siguiente**.
 
-   ![Autenticando correo electrónico enviado](https://cdn.phishx.io/phishx-docs/images/microsoft_365_05.webp)
+   ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_004.png)
 
-6. Enm **Restricciones de Seguridad** seleccionar **Rechazar mensajes de correo electrónico si no se envían a través de TLS**.
+6. En **Restricciones de seguridad**, seleccione **Rechazar los mensajes de correo electrónico si no se envían mediante TLS**.
 
-   Hacer clic en **Próximo**.
+   Haga clic en **Siguiente**.
 
-   ![Restricciones de Seguridad](https://cdn.phishx.io/phishx-docs/images/microsoft_365_06.webp)
+   ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_005.png)
 
-7. En **Resumen del Conector**.
+7. En **Resumen del conector**.
 
-   Hacer clic en **Crear conector**.
+   Haga clic en **Crear conector**.
 
-   ![Resumen del Conector](https://cdn.phishx.io/phishx-docs/images/microsoft_365_07.webp)
+   ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_006.png)
 
 8. En **Conector creado**.
 
-   Hacer clic en **Listo**.
+   Haga clic en **Listo**.
 
-   ![Conector creado](https://cdn.phishx.io/phishx-docs/images/microsoft_365_08.webp)
+   ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_007.png)
 
-   ![Conector creado](https://cdn.phishx.io/phishx-docs/images/microsoft_365_09.webp)
+9. Acceda al nuevo **Microsoft Defender**.
+
+   Vaya a **Email & Collaboration** -> **Policy & Rules**.
+
+   Vaya a **Threat policies**.
+
+   Vaya a **Rules** -> **Enhanced Filtering**.
+
+   [Microsoft Defender](https://security.microsoft.com/skiplisting)
+
+   ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_101.png)
+
+   [Referencia](https://learn.microsoft.com/en-us/Exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/enhanced-filtering-for-connectors)
+
+   En **IP addresses to skip**, seleccione **Automatically detect and skip the last IP address**.
+
+   En **Apply to these users**, seleccione **Apply to entire organization**.
+
+   ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_102.png)
+
+   Solicite la configuración y las pruebas iniciales al equipo de Customer Success.

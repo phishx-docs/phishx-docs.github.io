@@ -6,24 +6,24 @@ tags:
   - Editor
 ---
 
-# Resumo
+# Resumen
 
 ::: tip Permisos de usuario
 Cada usuario puede tener diferentes niveles y permisos de acceso.<br>
-Tu experiencia en la plataforma puede adaptarse a tu perfil actual.
+Su experiencia en la plataforma puede adaptarse de acuerdo con su perfil actual.
 :::
 
 Gestionar las campañas.
 
-| Acción                    | Descripción                                                                            |
-| :------------------------ | :------------------------------------------------------------------------------------- |
-| Exportar                  | Exportar los resultados de la campaña.                                                 |
-| [Visualizar](view)        | Visualizar la campaña con la dirección pública.                                        |
-| [Autenticar](auth)        | Visualizar la campaña con la dirección pública que requiere autenticación del usuario. |
-| [Clonar](create_campaign) | Clonar la campañha.                                                                    |
-| [Editar](create_campaign) | Editar la campaña.                                                                     |
-| Desactiva                 | Desactiva la campaña.                                                                  |
-| Quitar                    | Quitar la campaña.                                                                     |
+| Acción                    | Descripción                                                                    |
+| :------------------------ | :----------------------------------------------------------------------------- |
+| Exportar                  | Exportar los resultados de la campaña.                                         |
+| [Ver](view)               | Ver la campaña con la dirección pública.                                       |
+| [Autenticar](auth)        | Ver la campaña con la dirección pública que requiere autenticación de usuario. |
+| [Clonar](create_campaign) | Clonar la campaña.                                                             |
+| [Editar](create_campaign) | Editar la campaña.                                                             |
+| Deshabilitar              | Deshabilitar la campaña.                                                       |
+| Eliminar                  | Eliminar la campaña.                                                           |
 
 <br>
 

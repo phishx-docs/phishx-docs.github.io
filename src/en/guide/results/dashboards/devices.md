@@ -1,37 +1,37 @@
 ---
 layout: TableLayout-2-25_75
-title: Dispositivos
+title: Devices
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Dispositivos
+# Devices
 
-::: tip Dispositivos detalhados
-Você pode exportar todos os dispositivos detalhados através de nossos relatórios ou integração a sua plataforma de dados via nossa API.<br>
-Para saber mais como exportar seu relatório: [Relatórios](../reports/global)
+::: tip Detailed devices
+You can export all detailed devices through our reports or by integrating with your data platform via our API.<br>
+To learn more about how to export your report: [Reports](../reports/global)
 :::
 
-Painel com os indicadores dos dispositivos das pessoas.
+Dashboard with indicators for people's devices.
 
-| Indicador           | Descrição                                                 |
-| :------------------ | :-------------------------------------------------------- |
-| Sistema Operacional | Todos os resultados por sistema operacional.              |
-| Aplicação           | Todos os resultados por aplicação.                        |
-| Dispositivos        | Todos os resultados por tipo de dispositivo.              |
-| Grupos              | Resultados segmentados pelo filtro Grupos e Dispositivos. |
+| Indicator        | Description                                         |
+| :--------------- | :-------------------------------------------------- |
+| Operating System | All results by operating system.                    |
+| Application      | All results by application.                         |
+| Devices          | All results by device type.                         |
+| Groups           | Results segmented by the Groups and Devices filter. |
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Dispositivos**.
+1. Access the **Results** -> **Dashboards** -> **Devices** menu.
 
-   ![Dispositivos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_devices_01.webp)
+   ![Devices](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_devices_01.webp)
 
-2. Opcionalmente nos filtros **Grupos** e **Dispositivos**.
+2. Optionally, in the **Groups** and **Devices** filters.
 
-   Escolher o agrupamento desejado.
+   Select the desired grouping.
 
-   ![Dispositivos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_devices_02.webp)
+   ![Devices](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_devices_02.webp)

@@ -1,46 +1,46 @@
 ---
 title: Google Chat - Tenant
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Chat
 ---
 
 # Google Chat - Tenant
 
-::: tip Conta administrativa
-Para alterar as configurações do Google Workspace e registrar uma nova aplicação, você precisa utilizar uma conta administrativa.
+::: tip Administrative account
+To modify Google Workspace settings and register a new application, you need to use an administrative account.
 :::
 
-## Configurações
+## Settings
 
-1. Acessar o **Admin Console** em: [Admin Console](https://admin.google.com/ac/home).
+1. Access the **Admin Console** at: [Admin Console](https://admin.google.com/ac/home).
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_001.png)
 
-2. Acessar **Manage Domains** em: [Manage Domains](https://admin.google.com/ac/domains/manage).
+2. Access **Manage Domains** at: [Manage Domains](https://admin.google.com/ac/domains/manage).
 
-   Ir em **Account** -> **Domains** -> **Manage Domains**.
+   Go to **Account** -> **Domains** -> **Manage Domains**.
 
-   Copiar o **domínios ativos**.
+   Copy the **active domains**.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_002.png)
 
-3. Acessar **Domain-wide Delegation** em: [Domain-wide Delegation](https://admin.google.com/u/2/ac/owl/domainwidedelegation).
+3. Access **Domain-wide Delegation** at: [Domain-wide Delegation](https://admin.google.com/u/2/ac/owl/domainwidedelegation).
 
-   [Referência](https://support.google.com/a/answer/162106)
+   [Reference](https://support.google.com/a/answer/162106)
 
-   Ir em **Security** -> **Access and Data Control** -> **API Controls** -> **Domain-wide Delegation**.
+   Go to **Security** -> **Access and Data Control** -> **API Controls** -> **Domain-wide Delegation**.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_003.png)
 
-   Criar um novo em **Add new**.
+   Create a new entry in **Add new**.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_004.png)
 
    **Client ID**: 114142889504512322596
 
-   **Oauth Scopes**: copiar e colar os escopos a seguir.
+   **OAuth Scopes**: copy and paste the following scopes.
 
    ```
    https://www.googleapis.com/auth/chat.spaces.create,https://www.googleapis.com/auth/chat.messages.create,https://www.googleapis.com/auth/userinfo.profile,https://www.googleapis.com/auth/admin.directory.domain.readonly,https://www.googleapis.com/auth/admin.directory.user.readonly
@@ -48,10 +48,10 @@ Para alterar as configurações do Google Workspace e registrar uma nova aplica�
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_005.png)
 
-   Clicar em **Authorize**.
+   Click **Authorize**.
 
-4. Opcionalmente, clicar em **View details** para visualizar.
+4. Optionally, click **View details** to inspect the configuration.
 
    ![Google Chat](https://cdn.phishx.io/phishx-docs/images/google_chat_006.png)
 
-5. Acessar a **Plataforma PhishX** para continuar.
+5. Access the **PhishX Platform** to continue.

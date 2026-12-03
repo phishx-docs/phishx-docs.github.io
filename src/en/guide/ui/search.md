@@ -14,9 +14,9 @@ tags:
 You can search for any item in your environment.
 :::
 
-Click on **🔎**.
+Click **🔎**.
 
-Search for any module or object.
+Search for a module or object.
 
    <br>
 

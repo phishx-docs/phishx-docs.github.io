@@ -1,41 +1,41 @@
 ---
 layout: TableLayout-2-25_75
-title: Exemplo e Ações
+title: Example and Actions
 tags:
-  - Resultados
-  - Painéis
-  - Indicadores
-  - Relatórios
-  - Eventos
-  - Exportar
+  - Results
+  - Dashboards
+  - Indicators
+  - Reports
+  - Events
+  - Export
   - API
 ---
 
-# Exemplo e Ações
+# Example and Actions
 
-## Relatório report_simple_1
+## Report report_simple_1
 
-### Exemplo de Reposta
+### Sample Response
 
-O conjunto de campos pode mudar de acordo com os parâmetros da chamada a API.
+The set of fields may vary depending on the API call parameters.
 
-| Campo                      | Descrição                      |
-| :------------------------- | :----------------------------- |
-| action                     | Ação traduzida.                |
-| action_group               | Ação fixa.                     |
-| campaign_category          | Categoria da Campanha.         |
-| campaign_date              | Dia da Campanha.               |
-| campaign_date_year         | Ano da Campanha.               |
-| campaign_date_year_month   | Ano e Mês da Campanha.         |
-| campaign_date_year_quarter | Ano e Trimestre da Campanha.   |
-| campaign_id                | ID da Campanha.                |
-| campaign_objective         | Objetivo da Campanha.          |
-| date (America/Sao_Paulo)   | Data com fuso horário da ação. |
-| domain                     | Domínio do contato.            |
-| email                      | E-mail do contato.             |
-| qty                        | Quantidade de ações.           |
-| subdomain                  | Subdomínio da organização.     |
-| user                       | Demais atributos do contato.   |
+| Field                      | Description                 |
+| :------------------------- | :-------------------------- |
+| action                     | Translated action.          |
+| action_group               | Fixed action.               |
+| campaign_category          | Campaign Category.          |
+| campaign_date              | Campaign Day.               |
+| campaign_date_year         | Campaign Year.              |
+| campaign_date_year_month   | Campaign Year and Month.    |
+| campaign_date_year_quarter | Campaign Year and Quarter.  |
+| campaign_id                | Campaign ID.                |
+| campaign_objective         | Campaign Objective.         |
+| date (America/Sao_Paulo)   | Action date with time zone. |
+| domain                     | Contact domain.             |
+| email                      | Contact email.              |
+| qty                        | Number of actions.          |
+| subdomain                  | Organization subdomain.     |
+| user                       | Other contact attributes.   |
 
 ```json
 [
@@ -63,49 +63,49 @@ O conjunto de campos pode mudar de acordo com os parâmetros da chamada a API.
 ]
 ```
 
-### Ações (action_group)
+### Actions (action_group)
 
-As ações não realizadas são virtuais e temporárias, até o presente momento não foram realizadas.
-Algumas ações podem ser opcionais ou serem atribuídas ao mesmo momento. Exemplo: Se não houve a abertura antes do clique, tanto o clique quanto a abertura são representados no mesmo momento.
+Actions not yet performed are virtual and temporary; up to the present moment they have not been carried out.
+Some actions may be optional or recorded at the same timestamp. Example: If there was no open before the click, both the click and the open are recorded at the same time.
 
-| Ação                        | Descrição                  |
-| :-------------------------- | :------------------------- |
-| message_delivered           | Mensagem entregue.         |
-| message_opened              | Mensagem aberta.           |
-| message_clicked             | Mensagem clicada.          |
-| message_websimulation_start | Página de dados acessada.  |
-| message_websimulation       | Dados capturados.          |
-| message_training_start      | Treinamento iniciado.      |
-| message_training            | Treinamento encerrado.     |
-| message_reported            | Mensagem reportada.        |
-| message_replied             | Mensagem respondida.       |
-| no_message_opened           | Mensagem não aberta.       |
-| no_message_clicked          | Mensagem não clicada.      |
-| no_message_websimulation    | Dados não capturados.      |
-| no_message_training         | Treinamento não encerrado. |
-| no_message_reported         | Mensagem não reportada.    |
-| no_message_replied          | Mensagem não respondida.   |
+| Action                      | Description             |
+| :-------------------------- | :---------------------- |
+| message_delivered           | Message delivered.      |
+| message_opened              | Message opened.         |
+| message_clicked             | Message clicked.        |
+| message_websimulation_start | Data page accessed.     |
+| message_websimulation       | Data captured.          |
+| message_training_start      | Training started.       |
+| message_training            | Training completed.     |
+| message_reported            | Message reported.       |
+| message_replied             | Message replied.        |
+| no_message_opened           | Message not opened.     |
+| no_message_clicked          | Message not clicked.    |
+| no_message_websimulation    | Data not captured.      |
+| no_message_training         | Training not completed. |
+| no_message_reported         | Message not reported.   |
+| no_message_replied          | Message not replied.    |
 
-## Relatório report_details_1
+## Report report_details_1
 
-### Exemplo de Reposta
+### Sample Response
 
-O conjunto de campos pode mudar de acordo com os parâmetros da chamada a API.
+The set of fields may vary depending on the API call parameters.
 
-| Campo                    | Descrição                      |
-| :----------------------- | :----------------------------- |
-| action                   | Ação original.                 |
-| action_group             | Grupo da Ação.                 |
-| campaign_id              | ID da Campanha.                |
-| campaign_name            | Nome da Campanha.              |
-| campaign_category        | Categoria da Campanha.         |
-| campaign_objective       | Objetivo da Campanha.          |
-| date (America/Sao_Paulo) | Data com fuso horário da ação. |
-| ip                       | IP do acesso.                  |
-| isp                      | Provedor do acesso.            |
-| email                    | E-mail do contato.             |
-| ua                       | User-agend do acesso.          |
-| user                     | Demais atributos do contato.   |
+| Field                    | Description                 |
+| :----------------------- | :-------------------------- |
+| action                   | Original action.            |
+| action_group             | Action Group.               |
+| campaign_id              | Campaign ID.                |
+| campaign_name            | Campaign Name.              |
+| campaign_category        | Campaign Category.          |
+| campaign_objective       | Campaign Objective.         |
+| date (America/Sao_Paulo) | Action date with time zone. |
+| ip                       | Access IP.                  |
+| isp                      | Access ISP.                 |
+| email                    | Contact email.              |
+| ua                       | Access user-agent.          |
+| user                     | Other contact attributes.   |
 
 ```json
 [
@@ -140,24 +140,24 @@ O conjunto de campos pode mudar de acordo com os parâmetros da chamada a API.
 ]
 ```
 
-### Ações (action_group)
+### Actions (action_group)
 
-As ações não realizadas são virtuais e temporárias, até o presente momento não foram realizadas.
-Algumas ações podem ser opcionais ou serem atribuídas ao mesmo momento. Exemplo: Se não houve a abertura antes do clique, tanto o clique quanto a abertura são representados no mesmo momento.
+Actions not yet performed are virtual and temporary; up to the present moment they have not been carried out.
+Some actions may be optional or recorded at the same timestamp. Example: If there was no open before the click, both the click and the open are recorded at the same time.
 
-| Ação                           | Descrição                                                                                                                                                                                                                                                               |
-| :----------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| sent (Envio)                   | Quando a plataforma de fato enviou a mensagem. Aparecerá apenas nos módulos de Eventos, Relatórios e API.                                                                                                                                                               |
-| open_mail (Abertura)           | Quando a pessoa carrega o conteúdo externo das mensagens, em especial as imagens. Pode ser automático ou manual de acordo com as configurações de cada dispositivo e aplicativo.                                                                                        |
-| open_attachment (Anexo)        | Quando a pessoa abre o anexo em campanhas especiais que enviam um arquivo em anexo com a mensagem.                                                                                                                                                                      |
-| 1 (Clique)                     | Quando a pessoa clica em algum link da mensagem.                                                                                                                                                                                                                        |
-| training (Treinamento)         | Quando a pessoa atingir a etapa de Treinamento de acordo com a configuração da campanha. Para todos os efeitos, ela visualizou e leu o modelo, sem necessariamente ir para a próxima etapa.                                                                             |
-| closure (Encerramento)         | Quando a pessoa atingir a etapa de Encerramento de acordo com a configuração da campanha. Para todos os efeitos, ela visualizou e leu o modelo, sem necessariamente ir para a próxima etapa.                                                                            |
-| quiz (Questionário)            | Quando a pessoa atingir a etapa de Questionário de acordo com a configuração da campanha. Para todos os efeitos, ela visualizou e leu o modelo, sem necessariamente ir para a próxima etapa.                                                                            |
-| websimulation (Simulação Web)  | Quando a pessoa atingir a etapa de Simulação Web de acordo com a configuração da campanha. Para todos os efeitos, ela visualizou e leu o modelo, sem necessariamente ir para a próxima etapa.                                                                           |
-| documentation (Documento)      | Quando a pessoa atingir a etapa de Documentos de acordo com a configuração da campanha. Para todos os efeitos, ela visualizou e leu o modelo, sem necessariamente ir para a próxima etapa.                                                                              |
-| redirection (Redirecionamento) | Quando a pessoa for redirecionada para outro destino de acordo com a configuração da campanha.                                                                                                                                                                          |
-| other (Outros)                 | Quando a pessoa atingir a etapa Outros de acordo com a configuração da campanha. Para todos os efeitos, ela visualizou e leu o modelo, sem necessariamente ir para a próxima etapa.                                                                                     |
-| data (Dados)                   | Quando a pessoa envia alguma informação, como uma nota, comentário, questionário ou quando dá o aceite formal em um documento. Esta ação é sempre vinculada a uma outra etapa, por exemplo etapa 2 (Encerramento). Nesse exemplo será registrado como Dados da Etapa 2. |
-| last (Última)                  | Quando a pessoa dá o último aceite na última ação. Esta é uma ação dinâmica e automática que registra o "término" de todas as ações. No seu caso, quando a pessoa clicou em "Concluir" ou deu sua opinião no encerramento.                                              |
-| report (Relatório)             | Quando a pessoa utiliza nossos aplicativos disponíveis nas plataformas Google e Microsoft para relatar uma mensagem suspeita, encaminhando a mesma para análise do seu time. Não aplicável para o seu caso.                                                             |
+| Action                         | Description                                                                                                                                                                                                                                        |
+| :----------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| sent (Sent)                    | When the platform actually sent the message. It will only appear in the Events, Reports, and API modules.                                                                                                                                          |
+| open_mail (Open)               | When the person loads external content in messages, especially images. This can be automatic or manual depending on the settings of each device and application.                                                                                   |
+| open_attachment (Attachment)   | When the person opens the attachment in special campaigns that send an attached file with the message.                                                                                                                                             |
+| 1 (Click)                      | When the person clicks any link in the message.                                                                                                                                                                                                    |
+| training (Training)            | When the person reaches the Training step according to the campaign configuration. For all purposes, they viewed and read the template, without necessarily moving to the next step.                                                               |
+| closure (Closure)              | When the person reaches the Closure step according to the campaign configuration. For all purposes, they viewed and read the template, without necessarily moving to the next step.                                                                |
+| quiz (Quiz)                    | When the person reaches the Quiz step according to the campaign configuration. For all purposes, they viewed and read the template, without necessarily moving to the next step.                                                                   |
+| websimulation (Web Simulation) | When the person reaches the Web Simulation step according to the campaign configuration. For all purposes, they viewed and read the template, without necessarily moving to the next step.                                                         |
+| documentation (Document)       | When the person reaches the Documents step according to the campaign configuration. For all purposes, they viewed and read the template, without necessarily moving to the next step.                                                              |
+| redirection (Redirection)      | When the person is redirected to another destination according to the campaign configuration.                                                                                                                                                      |
+| other (Other)                  | When the person reaches the Other step according to the campaign configuration. For all purposes, they viewed and read the template, without necessarily moving to the next step.                                                                  |
+| data (Data)                    | When the person submits any information, such as a rating, comment, quiz, or formal acknowledgment of a document. This action is always linked to another step, for example step 2 (Closure). In this example, it will be recorded as Step 2 Data. |
+| last (Last)                    | When the person gives the final acknowledgment in the last action. This is a dynamic and automatic action that records the "completion" of all actions. In your case, when the person clicked "Finish" or gave their feedback in the closure step. |
+| report (Report)                | When the person uses our applications available on Google and Microsoft platforms to report a suspicious message, forwarding it to your team for analysis. Not applicable in your case.                                                            |

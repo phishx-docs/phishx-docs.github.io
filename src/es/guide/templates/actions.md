@@ -2,30 +2,30 @@
 layout: TableLayout-2-25_75
 title: Acciones
 tags:
-  - Modelos
+  - Plantillas
   - Editor
 ---
 
 # Acciones
 
-::: tip Permisos del usuario
+::: tip Permisos de usuario
 Cada usuario puede tener diferentes niveles y permisos de acceso.<br>
-Tu experiencia en la plataforma puede adaptarse a tu perfil actual.
+Su experiencia en la plataforma puede adaptarse según su perfil actual.
 :::
 
-Principales acciones en los modelos.
+Principales acciones en las plantillas.
 
-| Acción                          | Descripción                                                 |
-| :------------------------------ | :---------------------------------------------------------- |
-| Visualizar                      | Visualizar el modelo.                                       |
-| Me gustó                        | Aprovar el modelo.                                          |
-| No me gustó                     | Desaprobar el modelo.                                       |
-| Adquirir                        | Adquirir el modelo de la biblioteca global para la empresa. |
-| Publicar                        | Publicar el modelo de la empresa para la biblioteca global. |
-| Clonar                          | Clonar el modelo.                                           |
-| Editar                          | Editar el modelo.                                           |
-| Deshabilitar                    | Deshabilitar el modelo.                                     |
-| Eliminar el Eliminar el modelo. |
+| Acción       | Descripción                                                    |
+| :----------- | :------------------------------------------------------------- |
+| Ver          | Ver la plantilla.                                              |
+| Me gusta     | Aprobar la plantilla.                                          |
+| No me gusta  | Desaprobar la plantilla.                                       |
+| Adquirir     | Adquirir la plantilla de la biblioteca global para la empresa. |
+| Publicar     | Publicar la plantilla de la empresa en la biblioteca global.   |
+| Clonar       | Clonar la plantilla.                                           |
+| Editar       | Editar la plantilla.                                           |
+| Deshabilitar | Deshabilitar la plantilla.                                     |
+| Eliminar     | Eliminar la plantilla.                                         |
 
 <br>
 

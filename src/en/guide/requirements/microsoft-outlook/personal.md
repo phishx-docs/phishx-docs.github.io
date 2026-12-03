@@ -11,9 +11,9 @@ tags:
 
 # Personal
 
-## TL;DR
+## Summary
 
-1. Download images for a **single message** or decide to **trust a sender or a domain**.
+1. Download images for a **single message** or choose to **trust a sender or domain**.
 
 ## Settings
 
@@ -21,18 +21,18 @@ tags:
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_outlook_safe_senders_list_01.jpg)
 
-2. **Decide** either to **download** for a single message or to **trust** for multiple messages.
+2. **Choose** to download for a **single message** or **trust multiple messages**.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_outlook_safe_senders_list_02.jpg)
 
-| Option                              | Description                                                           |
-| :---------------------------------- | :-------------------------------------------------------------------- |
-| Download Pictures                   | Only download pictures for this message.                              |
-| Add Sender to Safe Senders List     | Download and trust for any message from this sender.                  |
-| Add the domain to Safe Senders List | Download and trust for any message from this domain. **Best option**. |
+| Option                              | Description                                                       |
+| :---------------------------------- | :---------------------------------------------------------------- |
+| Download Pictures                   | Download images only for this message.                            |
+| Add Sender to Safe Senders List     | Download and trust any message from this sender.                  |
+| Add the Domain to Safe Senders List | Download and trust any message from this domain. **Best option**. |
 
 <br>
 
-3. **View** your message with all the pictures and corrected content.
+3. **View** your message with all pictures and content fixed.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/phishx_settings_docs_outlook_safe_senders_list_03.jpg)

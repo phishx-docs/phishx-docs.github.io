@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Cambiar el grupo
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -12,27 +12,27 @@ tags:
 
 # Cambiar el grupo
 
-::: tip Agregar informaciones
-Puedes agregar informaciones de las personas en cualquier momento.<br>
-Carga o actualiza tus listas de contactos con los mismos correos electrónicos y cualquier otra información de las personas.
+::: tip Agregar información
+Puede agregar información de las personas en cualquier momento.<br>
+Cargue o actualice sus listas de contactos con los mismos correos electrónicos y cualquier otra información de las personas.
 :::
 
-Como cambiar el grupo de tus indicadores.
+Cómo cambiar el grupo de sus indicadores.
 
-| Grupo   | Descripción                                                                |
-| :------ | :------------------------------------------------------------------------- |
-| Campaña | Resultados segmentados por campañas.                                       |
-| Modelo  | Resultados segmentados por modelos.                                        |
-| Dominio | Resultados segmentados por dominios.                                       |
-| Tipo    | Resultados segmentados por el tipo de mensaje.                             |
-| Otros   | Resultados segmentados por las informaciones disponnibles de las personas. |
+| Grupo     | Descripción                                                           |
+| :-------- | :-------------------------------------------------------------------- |
+| Campaña   | Resultados segmentados por campañas.                                  |
+| Plantilla | Resultados segmentados por plantillas.                                |
+| Dominio   | Resultados segmentados por dominios.                                  |
+| Tipo      | Resultados segmentados por el tipo de mensaje.                        |
+| Otros     | Resultados segmentados por la información disponible de las personas. |
 
 1. En cualquier panel.
 
-   Expandir los **Filtros**.
+   Expanda **Filtros**.
 
 2. En **Grupos**.
 
-   Elegir el agrupamiento deseado.
+   Elija la agrupación deseada.
 
    ![Grupos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_main_03_change_group.webp)

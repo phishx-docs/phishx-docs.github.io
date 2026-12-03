@@ -1,57 +1,57 @@
 ---
 layout: TableLayout-2-25_75
-title: Filtros
+title: Filters
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Filtros
+# Filters
 
-::: tip Configurações da empresa e do usuário
-Você pode salvar as configurações, para o seu usuário ou empresa, dos filtros para sempre visualizar do seu jeito.<br>
-Para salvar as configurações, acessar: [Configurações](../settings/edit_settings)
+::: tip Company and user settings
+You can save filter settings for your user or company to always view them your way.<br>
+To save settings, go to: [Settings](../settings/edit_settings)
 :::
 
-Como filtrar os seus indicadores.
+How to filter your indicators.
 
-| Indicador         | Descrição                                                                                                                                                                             |
-| :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Tipo              | Filtrar o escopo dos resultados.                                                                                                                                                      |
-| Filtro            | Opções do filtro do tipo escolhido.                                                                                                                                                   |
-| Agrupar Ações     | Como vão ser apresentados os resultados: Direto (pelo número da ação. Ex: 1), Traduzido (pelo objetivo da ação. Ex: Treinamento) ou Etiquetas (pela etiqueta opcional. Ex: Cartilha). |
-| Ações             | Filtar quais ações dos resultados.                                                                                                                                                    |
-| Grupos            | Agrupar e segmentar os resultados pela informação.                                                                                                                                    |
-| Time de Validação | Incluir ou não o time de valdiação nos resultados.                                                                                                                                    |
-| Principais        | Mostrar apenas os principais resultados, agrupando os demais em outros.                                                                                                               |
-| Tempo             | Agrupar os resultados por tempo.                                                                                                                                                      |
-| Cálculo           | Mostrar os resultados por pessoas (Único) ou totais (Total), onde poderá ter múltiplos resultados por pessoa.                                                                         |
-| Interações        | Mostrar qualquer interação a partir da mensagem como abertura. Como a ação de abertura pode ser opcional, facilita o gráfico em degraus.                                              |
-| Tema              | Mudar as cores do gráfico.                                                                                                                                                            |
-| Tipo de Gráfico   | Mudar o tipo do gráfico.                                                                                                                                                              |
-| Etiquetas         | Apresentar os resultados numéricos no gráfico.                                                                                                                                        |
+| Indicator       | Description                                                                                                                                                        |
+| :-------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Type            | Filter the scope of results.                                                                                                                                       |
+| Filter          | Filter options for the selected type.                                                                                                                              |
+| Group Actions   | How results will be displayed: Direct (by action number. E.g.: 1), Translated (by action objective. E.g.: Training), or Labels (by optional label. E.g.: Booklet). |
+| Actions         | Filter which actions are included in the results.                                                                                                                  |
+| Groups          | Group and segment results by information.                                                                                                                          |
+| Validation Team | Include or exclude the validation team in the results.                                                                                                             |
+| Top             | Show only the top results, grouping the remaining ones under others.                                                                                               |
+| Time            | Group results by time.                                                                                                                                             |
+| Calculation     | Show results per person (Unique) or totals (Total), which may include multiple results per person.                                                                 |
+| Interactions    | Show any interaction from the message as an open. Since the open action can be optional, this makes the stepped chart easier to read.                              |
+| Theme           | Change the chart colors.                                                                                                                                           |
+| Chart Type      | Change the chart type.                                                                                                                                             |
+| Labels          | Display numerical results on the chart.                                                                                                                            |
 
-## Tipos e Filtros
+## Types and Filters
 
-| Tipos     | Descrição                                       |
-| :-------- | :---------------------------------------------- |
-| Data      | Filtrar o escopo dos resultados por data.       |
-| Campanha  | Filtrar o escopo dos resultados por campanhas.  |
-| Ações     | Filtrar o escopo dos resultados por ações.      |
-| Modelo    | Filtrar o escopo dos resultados por modelos.    |
-| Etiquetas | Filtrar o escopo dos resultados por etiquetas.  |
-| Domínio   | Filtrar o escopo dos resultados por domínios.   |
-| Tipo      | Filtrar o escopo dos resultados por tipos.      |
-| Listas    | Filtrar o escopo dos resultados por listas.     |
-| Categoria | Filtrar o escopo dos resultados por categorias. |
-| Objetivo  | Filtrar o escopo dos resultados por objetivos.  |
+| Types     | Description                                |
+| :-------- | :----------------------------------------- |
+| Date      | Filter the scope of results by date.       |
+| Campaign  | Filter the scope of results by campaigns.  |
+| Actions   | Filter the scope of results by actions.    |
+| Template  | Filter the scope of results by templates.  |
+| Labels    | Filter the scope of results by labels.     |
+| Domain    | Filter the scope of results by domains.    |
+| Type      | Filter the scope of results by types.      |
+| Lists     | Filter the scope of results by lists.      |
+| Category  | Filter the scope of results by categories. |
+| Objective | Filter the scope of results by objectives. |
 
-![Filtros](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_03_filters.webp)
+![Filters](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_03_filters.webp)
 
-![Filtros](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_04_filters_actions.webp)
+![Filters](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_04_filters_actions.webp)
 
-![Filtros](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_06_series_filter.webp)
+![Filters](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_06_series_filter.webp)

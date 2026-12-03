@@ -1,66 +1,66 @@
 ---
 title: Primer acceso
 tags:
-  - Usuários
+  - Usuarios
   - Equipos
   - Permisos
 ---
 
 # Primer acceso
 
-::: tip Várias formas de acceder
-Puedes iniciar sesión con la cuenta de correo electrónico tradicional o interna de tu empresa.<br>
-Hablacon tu equipoo con [Customer Success](mailto:cs@phishx.io).
+::: tip Varias formas de acceder
+Puede iniciar sesión con su cuenta de correo electrónico tradicional o con la cuenta interna de su empresa.<br>
+Consulte con su equipo o con [Customer Success](mailto:cs@phishx.io).
 :::
 
 Cómo realizar el primer acceso.
 
-1. Acceder al correo electrónico de bienvenida.
+1. Abra el correo electrónico de bienvenida.
 
-   Copia tu **contraseña temporal**.
+   Copie su **contraseña temporal**.
 
-   Hacer clic en **Acceder al PhishX**.
+   Haga clic en **Acceder a PhishX**.
 
    ![Correo electrónico](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_01.webp)
 
-2. En la página de login de tu plataforma.
+2. En la página de inicio de sesión de su plataforma.
 
-   Insertar tu **correo electrónico** y **contraseña temporal**.
+   Ingrese su **correo electrónico** y **contraseña temporal**.
 
-   Hacer clic en **Entrar** -> **Entrar**.
+   Haga clic en **Iniciar Sesión** -> **Iniciar Sesión**.
 
-   ![Login Temporal](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_02.webp)
+   ![Inicio de Sesión Temporal](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_02.webp)
 
-3. Elegir una nueva contraseña fuerte.
+3. Elija una nueva contraseña segura.
 
-   Insertar un **nueva contraseña** en ambos campos **Contraseña**.
+   Ingrese una **nueva contraseña** en ambos campos de **Contraseña**.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_03.webp)
 
    ![Nueva Contraseña](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_04.webp)
 
-4. Haz tu primerlogin.
+4. Realice su primer inicio de sesión.
 
-   Insertar tu **correo electrónico** y **nueva contraseña**.
+   Ingrese su **correo electrónico** y **nueva contraseña**.
 
-   Hacer clic en **Entrar** -> **Entrar**.
+   Haga clic en **Iniciar Sesión** -> **Iniciar Sesión**.
 
-   ![Primeir Login](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_05.webp)
+   ![Primer Inicio de Sesión](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_05.webp)
 
-5. Lee atentamente los términos de la plataforma..
+5. Lea atentamente los términos de la plataforma.
 
-   Hacer clic en **Aceptar**.
+   Haga clic en **Aceptar**.
 
    ![Términos](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_06.webp)
 
-6. Lee atentamente las noticias de la plataforma.
+6. Lea atentamente las novedades de la plataforma.
 
-   Hacer clic en **Avanzar**.
+   Haga clic en **Siguiente**.
 
-   ![Noticias](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_07.webp)
+   ![Novedades](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_07.webp)
 
-7. Sea **Bienvenido** a la plataforma.
+7. **Bienvenido** a la plataforma.
 
    ![Bienvenido](https://cdn.phishx.io/phishx-docs/images/phishx_login_first_access_08.webp)

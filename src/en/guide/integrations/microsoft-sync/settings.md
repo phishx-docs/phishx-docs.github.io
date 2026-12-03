@@ -1,21 +1,21 @@
 ---
-title: Microsoft Sync - Configurações
+title: Microsoft Sync - Settings
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Sincronização de Contatos da Microsoft - Configurações
+# Microsoft Contact Sync - Settings
 
-## Configurações
+## Settings
 
-1. Visualize as **configurações** em: [App Registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
+1. View the **settings** at: [App Registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_101.png)
 
-2. Verifique o status das permissões em **API Permissions**.
+2. Check the permissions status under **API Permissions**.
 
    ![Microsoft Sync](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_102.png)

@@ -11,53 +11,53 @@ tags:
 
 ## Resumen
 
-1. Crear un nuevo Filtro de Spam en **proteccion** -> **filtro de spam**. Agregar nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-ponto-e-virgulas)
+1. Cree un nuevo Filtro de Spam en **protección** -> **filtro de spam**. Agregue nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-punto-y-coma)
 
-## Configuraciones
+## Configuración
 
-1. Acceder al actual **Microsoft 365 Exchange admin center**.
+1. Acceda al **Microsoft 365 Exchange admin center** actual.
 
    [Exchange Admin Center](https://outlook.office365.com/ecp/)
 
    ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_365_10.webp)
 
-2. Ir para **filtro de spam** en el menú: **proteccion** -> **filtro de spam**.
+2. Vaya a **filtro de spam** en el menú: **protección** -> **filtro de spam**.
 
-   Agregar un nuevo. Hacer clic en **+**.
+   Agregue uno nuevo. Haga clic en **+**.
 
-   [Referencia](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/configure-your-spam-filter-policies)
+   [Referencia](https://docs.microsoft.com/es-es/microsoft-365/security/office-365-security/configure-your-spam-filter-policies)
 
    ![Nuevo Conector](https://cdn.phishx.io/phishx-docs/images/microsoft_365_11.webp)
 
-3. En **nueva política de filtro de spam** -> **\*Nombre** insertar "PhishX".
+3. En **nueva política de filtro de spam** -> **\*Nombre**, ingrese "PhishX".
 
    ![Nombre](https://cdn.phishx.io/phishx-docs/images/microsoft_365_12.webp)
 
-4. En **nueva política de filtro de spam** -> **Lista de permiso de dominios** -> **siempre entrega correos electrónicos de los siguientes dominios a la bandeja de entrada**.
+4. En **nueva política de filtro de spam** -> **Lista de dominios permitidos** -> **Entregar siempre correo electrónico de los siguientes dominios en la bandeja de entrada**.
 
-   Hacer clic en **+**.
+   Haga clic en **+**.
 
-5. En **agregar dominio permitido** agregar nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-ponto-e-virgulas).
+5. En **agregar dominio permitido**, agregue nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-punto-y-coma).
 
-   Hacer clic en **Ok**.
+   Haga clic en **Aceptar**.
 
-   ::: tip Pista
-   Eliminar todos los espacios extras después de pegar.
+   ::: tip Consejo
+   Elimine todos los espacios adicionales después de pegar.
    :::
 
    ![agregar dominio permitido](https://cdn.phishx.io/phishx-docs/images/microsoft_365_13.webp)
 
    ![agregar dominio permitido](https://cdn.phishx.io/phishx-docs/images/microsoft_365_14.webp)
 
-6. En **nueva política de filtro de spam** -> **Aplicar para** seleccionar **El dominio do destinatario es** y agregar tus propios dominios.
+6. En **nueva política de filtro de spam** -> **Aplicar a**, seleccione **El dominio del destinatario es** y agregue sus propios dominios.
 
-   Hacer clic en **Ok**.
+   Haga clic en **Aceptar**.
 
-   ![Aplicar para](https://cdn.phishx.io/phishx-docs/images/microsoft_365_15.webp)
+   ![Aplicar a](https://cdn.phishx.io/phishx-docs/images/microsoft_365_15.webp)
 
-   ![Aplicar para](https://cdn.phishx.io/phishx-docs/images/microsoft_365_16.webp)
+   ![Aplicar a](https://cdn.phishx.io/phishx-docs/images/microsoft_365_16.webp)
 
-7. Hacer clic en **Salvar**.
+7. Haga clic en **Guardar**.
 
    ![Actualización completa](https://cdn.phishx.io/phishx-docs/images/microsoft_365_17.webp)
 

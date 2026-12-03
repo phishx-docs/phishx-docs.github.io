@@ -2,42 +2,42 @@
 title: Control de acceso por horario
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # Control de acceso por horario
 
-::: tip Múltiples huso horarios
-Cada país o región tiene diferentes husos horarios.<br>
-Recomendamos habilitar las horas globales basadas ​​en la más baja y más alta hora dentro de tu región para soportar a todos tus usuarios.<br>
-Si necesitas ayuda adicional, habla con [Customer Success](mailto:cs@phishx.io).
+::: tip Varias zonas horarias
+Cada país o región tiene diversas zonas horarias.<br>
+Recomendamos habilitar las horas globales basadas en la hora más temprana y la más tardía dentro de su región para dar soporte a todos sus usuarios.<br>
+Si necesita apoyo adicional, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
-Gestionar la disponibilidad de acceso a los contenidos y portales de conocimiento de PhishX basado en el horario de acceso.
+Gestionar la disponibilidad de acceso a los contenidos y portales de conocimiento de PhishX según el horario de acceso.
 
-1. En **Seguridad** -> **Control de acceso por Horario**.
+1. En **Seguridad** -> **Control de Acceso por Horario**:
 
-   En **Habilitado** definir si el módulo estará habilitado.
+   En **Habilitado**, definir si el módulo estará habilitado.
 
-   En **Global** definir si solamente la configuración globa estará activa.
+   En **Global**, definir si solo estará activa la configuración global.
 
-   En **Días** definir los días específicos.
+   En **Días**, definir los días específicos.
 
-   En **Horas** definir las horas específicas. Las horas globales se basan en el horario global **UTC**.
+   En **Horas**, definir las horas específicas. Las horas globales se basan en el horario global **UTC**.
 
-   ![Control de acceso por horario](https://cdn.phishx.io/phishx-docs/images/phishx_companies_hours_01.webp)
+   ![Control de Acceso por Horario](https://cdn.phishx.io/phishx-docs/images/phishx_companies_hours_01.webp)
 
-2. Opcionalmente agregar configuraciones específicas por huso horario.
+2. Opcionalmente, agregar configuraciones específicas por zona horaria.
 
-   Agregar un nuevo. Hacer clic **+**.
+   Agregar una nueva. Hacer clic en **+**.
 
-   En **Huso Horario** definir el nuevo huso horario.
+   En **Zona Horaria**, definir la nueva zona horaria.
 
-   En **Días** definir los días específicos.
+   En **Días**, definir los días específicos.
 
-   n **Horas** definir las horas específicas. Las horas del huso horario se basan en el horario del **huso horario**.
+   En **Horas**, definir las horas específicas. Las horas de la zona horaria se basan en el horario de la **zona horaria**.
 
-   ::: details Control por huso horario
-   Si la opción de habilitada global no está marcada, si hay una política específica para el huso horario, esa sobrescribe la política global.<br>
-   El huso horario poderá ser identificado por el acceso público del usuario (IP de origen), cuando esté disponible.
+   ::: details Control por zona horaria
+   Si la opción de habilitado global está desmarcada, y existe una política específica para la zona horaria, esta sobrescribe la política global.<br>
+   La zona horaria podrá identificarse mediante el acceso público del usuario (IP de origen), cuando esté disponible.
    :::

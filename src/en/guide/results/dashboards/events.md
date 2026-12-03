@@ -1,24 +1,24 @@
 ---
 layout: TableLayout-2-25_75
-title: Eventos
+title: Events
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Eventos
+# Events
 
-::: tip Eventos detalhados
-Você pode exportar todos os eventos detalhados através de nossos relatórios ou integração a sua plataforma de dados via nossa API.<br>
-Para saber mais como exportar seu relatório: [Relatórios](../reports/global)
+::: tip Detailed events
+You can export all detailed events through our reports or by integrating with your data platform via our API.<br>
+To learn more about how to export your report: [Reports](../reports/global)
 :::
 
-Painel para o drilldown dos eventos do painel principal.
+Dashboard for drilling down into events from the main dashboard.
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Eventos**.
+1. Access the **Results** -> **Dashboards** -> **Events** menu.
 
-   ![Eventos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_events_01.webp)
+   ![Events](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_events_01.webp)

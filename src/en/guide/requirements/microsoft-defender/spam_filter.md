@@ -1,48 +1,48 @@
 ---
-title: Filtro de spam
+title: Spam filter
 tags:
-  - Requisitos
+  - Requirements
   - Microsoft
   - Office
   - Defender
 ---
 
-# Filtro de spam
+# Spam filter
 
-## Resumo
+## Summary
 
-1. Editar a **Política anti-spam de entrada (Padrão)** em **Políticas e regras** -> **Políticas de ameaças** -> **Políticas de antispam**. Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-ponto-e-virgulas)
+1. Edit the **Anti-spam inbound policy (Default)** under **Policies & rules** -> **Threat policies** -> **Anti-spam policies**. Add our current list of domains: [Domains](../domains.html#separated-by-semicolons)
 
-## Configurações
+## Settings
 
-1. Acessar o atual **Microsoft Defender**.
+1. Access the current **Microsoft Defender**.
 
    [Microsoft Defender](https://security.microsoft.com/antispam)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_01.png)
 
-2. Editar a **Política anti-spam de entrada (Padrão)**.
+2. Edit the **Anti-spam inbound policy (Default)**.
 
-   Clicar em **Editar remetentes e domínios permitidos e bloqueados**.
+   Click **Edit allowed and blocked senders and domains**.
 
-   [Referência](https://docs.microsoft.com/pt-br/microsoft-365/security/office-365-security/configure-your-spam-filter-policies)
+   [Reference](https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/configure-your-spam-filter-policies)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_04.png)
 
-3. Clicar em **Permitido** -> **Domínios** -> **Mostra domínios**.
+3. Click **Allowed** -> **Domains** -> **Show domains**.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_05.png)
 
-4. Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-ponto-e-virgulas)
+4. Add our current list of domains: [Domains](../domains.html#separated-by-semicolons)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_06.png)
 
-   Clicar em **Adicionar domínios**.
+   Click **Add domains**.
 
-   Clicar em **Concluído**.
+   Click **Done**.
 
-   Clicar em **Salvar**.
+   Click **Save**.
 
-   Clicar em **Fechar**.
+   Click **Close**.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_07.png)

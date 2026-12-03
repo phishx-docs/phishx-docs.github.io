@@ -1,61 +1,61 @@
 ---
 layout: TableLayout-2-25_75
-title: Utilização
+title: Usage
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Office
   - Outlook
   - 365
 ---
 
-# Utilização
+# Usage
 
-::: tip Ajude seu time de segurança
-PhishX Assistant ajuda as pessoas a analisar ameaças e reportá-las à equipe de cibersegurança.
+::: tip Help your security team
+PhishX Assistant helps people analyze threats and report them to the cybersecurity team.
 :::
 
-## Módulos
+## Modules
 
-| Módulo                      | Descrição                                                   |
-| :-------------------------- | :---------------------------------------------------------- |
-| [Informações](#informacoes) | Informações adicionais de certificados e links da mensagem. |
-| [Analisar](#analisar)       | Solicitar análise dos links pela PhishX.                    |
-| [Relatar](#relatar)         | Relatar mensagem suspeita ao seu time de cibersegurança.    |
-| [Baixar](#baixar)           | Baixar o conteúdo ou cabeçalhos da mensagem para análise.   |
+| Module                      | Description                                                  |
+| :-------------------------- | :----------------------------------------------------------- |
+| [Information](#information) | Additional information about message certificates and links. |
+| [Analyze](#analyze)         | Request link analysis by PhishX.                             |
+| [Report](#report)           | Report a suspicious message to your cybersecurity team.      |
+| [Download](#download)       | Download the message content or headers for analysis.        |
 
 ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_07.png)
 
-## Informações
+## Information
 
-Você pode obter **informações adicionais** dos links e certificados da mensagem.
+You can obtain **additional information** about the message's links and certificates.
 
 ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_08.png)
 
-## Analisar
+## Analyze
 
-Você pode **solicitar a análise** dos links da mensagem para a **PhishX**.
+You can **request an analysis** of the message links from **PhishX**.
 
-Executamos uma **análise na reputação** e **boas práticas de segurança** para recomendar se você deveria **confiar ou não** na mensagem.
+We perform a **reputation analysis** and check **security best practices** to recommend whether you should **trust or not trust** the message.
 
-**Observação**: Esta ação consultará online a PhishX, enviando somente os dados necessários da mensagem.
+**Note**: This action will query PhishX online, sending only the necessary message data.
 
 ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_09.png)
 
-## Relatar
+## Report
 
-Você pode relatar **mensagens suspeitas** para o seu time analisar.
+You can report **suspicious messages** for your team to analyze.
 
-Caso mensagem seja uma **simulação aprovada**, você receberá um **agradecimento especial** por ter identificado e relatado a mensagem.
+If the message is an **approved simulation**, you will receive a **special thank-you** for identifying and reporting the message.
 
-**Observação**: Esta ação consultará online a PhishX, enviando somente os dados necessários da mensagem.
+**Note**: This action will query PhishX online, sending only the necessary message data.
 
 ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_10.png)
 
-## Baixar
+## Download
 
-Para baixar o conteúdo da mensagem no formato HTML, clicar em **Código**.
+To download the message content in HTML format, click **Code**.
 
-Para baixar os cabeçalhos da mensagem no formato JSON, clicar em **Cabeçalhos**.
+To download the message headers in JSON format, click **Headers**.
 
 ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_11.png)

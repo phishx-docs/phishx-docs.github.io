@@ -1,37 +1,37 @@
 ---
 layout: TableLayout-2-25_75
-title: Respostas
+title: Answers
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Respostas
+# Answers
 
-::: tip Respostas detalhadas
-Você pode exportar todas as respostas detalhadas através de nossos relatórios ou integração a sua plataforma de dados via nossa API.<br>
-Para saber mais como exportar seu relatório: [Relatórios](../reports/global)
+::: tip Detailed answers
+You can export all detailed answers through our reports or by integrating with your data platform via our API.<br>
+To learn more about how to export your report: [Reports](../reports/global)
 :::
 
-Painel com todas as respostas dos usuários para os feedbacks, pesquisas, aceite de políticas e demais interações.
+Dashboard with all user answers for feedback, surveys, policy acceptances, and other interactions.
 
-| Indicador     | Descrição                                                                                                   |
-| :------------ | :---------------------------------------------------------------------------------------------------------- |
-| Feedback      | Opinião das pessoas baseada em sentimentos: Ótimo, bom, regular e ruim.                                     |
-| NPS           | Opinião das pessoas baseada em NPS: 0 a 10.                                                                 |
-| Aceites       | Resultados dos aceites online de documentos e políticas.                                                    |
-| Simulação Web | Resultados das páginas falsas.                                                                              |
-| Questionários | Resultados dos questionários.                                                                               |
-| Outros        | Demais resultados baseados nas informações disponíveis nos modelos de mensagens, como onde a pessoa clicou. |
+| Indicator      | Description                                                                                                  |
+| :------------- | :----------------------------------------------------------------------------------------------------------- |
+| Feedback       | People's opinions based on sentiment: Great, good, fair, and poor.                                           |
+| NPS            | People's opinions based on NPS: 0 to 10.                                                                     |
+| Acceptances    | Results of online acceptances of documents and policies.                                                     |
+| Web Simulation | Results of fake pages.                                                                                       |
+| Quizzes        | Results of quizzes.                                                                                          |
+| Others         | Other results based on the information available in the message templates, such as where the person clicked. |
 
-1. Acessar o menu **Resultados** -> **Painéis** -> **Respostas**.
+1. Access the **Results** -> **Dashboards** -> **Answers** menu.
 
-   ![Respostas](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_answers_01.webp)
+   ![Answers](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_answers_01.webp)
 
-2. Opcionalmente acompanhar os feedbacks, respostas e outras informações das interações das pessoas.
+2. Optionally monitor the feedback, answers, and other information from people's interactions.
 
-   ![Respostas](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_answers_02.webp)
+   ![Answers](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_answers_02.webp)

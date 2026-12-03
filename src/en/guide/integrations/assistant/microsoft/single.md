@@ -1,34 +1,34 @@
 ---
-title: Instalação Manual
+title: Manual Installation
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Office
   - Outlook
   - 365
 ---
 
-# Instalação Manual
+# Manual Installation
 
-::: tip Replicação para outros dispositivos e plataformas
-Após a instalação de um suplemento, ele aparecerá nas demais plataformas de acesso dentro de alguns instantes, como na Web, e posteriormente no aplicativo móvel.
+::: tip Replication to other devices and platforms
+After installing an add-in, it will appear on other access platforms within a few moments, such as on the Web, and later in the mobile app.
 :::
 
-## Resumo
+## Summary
 
-1. Instalar o suplemento **PhishX Assistant** através da URL. [PhishX Assistant](https://cdn.phishx.io/assistant/microsoft/manifest.prod.xml)
+1. Install the **PhishX Assistant** add-in via URL. [PhishX Assistant](https://cdn.phishx.io/assistant/microsoft/manifest.prod.xml)
 
-## Configurações
+## Settings
 
-1. Acessar o **Microsoft Outlook**.
+1. Access **Microsoft Outlook**.
 
-2. Ir em **Suplementos** -> **Obter Suplementos**.
+2. Go to **Add-ins** -> **Get Add-ins**.
 
-3. Em **Suplementos**, ir em **Meus Suplementos**.
+3. In **Add-ins**, go to **My add-ins**.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_01.png)
 
-4. Em **Suplementos Personalizados**, ir em **Adicionar um suplemento personalizado** -> **Adicionar da URL...**
+4. In **Custom Addins**, go to **Add a custom add-in** -> **Add from URL...**
 
    [PhishX Assistant](https://cdn.phishx.io/assistant/microsoft/manifest.prod.xml)
 
@@ -36,14 +36,14 @@ Após a instalação de um suplemento, ele aparecerá nas demais plataformas de 
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_03.png)
 
-   Em **Aviso**, clicar em **Instalar**.
+   In **Warning**, click **Install**.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_04.png)
 
-5. Verificar o suplemento **PhishX Assistant**.
+5. Verify the **PhishX Assistant** add-in.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_05.png)
 
-6. Abrir uma mensagem e clicar em **PhishX Assistant**.
+6. Open a message and click **PhishX Assistant**.
 
    ![Microsoft Outlook](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_06.png)

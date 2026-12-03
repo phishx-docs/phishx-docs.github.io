@@ -1,63 +1,63 @@
 ---
-title: Instalação Global
+title: Instalación Global
 tags:
-  - Integrações
+  - Integraciones
   - Microsoft
   - Office
   - Outlook
   - 365
 ---
 
-# Instalação Global
+# Instalación Global
 
-::: tip Abordagem recomendada
-Abordagem recomendada para a implantação de suplementos é segmentar em fases, distribuindo inicialmente para um pequeno conjunto de membros do departamento de TI, e após avalar os resultados, continuar com outros departamentos e adoção completa para todos os usuários.
+::: tip Enfoque recomendado
+El enfoque recomendado para la implementación de complementos es segmentar en fases, distribuyendo inicialmente a un pequeño grupo de miembros del departamento de TI y, después de evaluar los resultados, continuar con otros departamentos y la adopción completa para todos los usuarios.
 :::
 
-## Resumo
+## Resumen
 
-## Configurações
+## Configuración
 
-1. Acessar o **Centro de Administração do Microsoft 365**.
+1. Acceda al **Centro de administración de Microsoft 365**.
 
    [Microsoft 365](https://portal.office.com/Adminportal/Home/?#/Settings/IntegratedApps)
 
    ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_global_01.png)
 
-2. Ir em **Configurações** -> **Integração de Aplicativos**.
+2. Vaya a **Configuración** -> **Aplicaciones integradas**.
 
-3. Em **Integração de Aplicativos**, clicar em **Subir aplicativos personalizados**.
+3. En **Aplicaciones integradas**, haga clic en **Cargar aplicaciones personalizadas**.
 
    ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_global_02.png)
 
-4. Em **Subir Aplicativo para distribuir**, clicar em **Prover endereço do arquivo de manifesto**, inserir a URL do **PhishX Assistant** e clicar em **Validar**.
+4. En **Cargar aplicaciones para implementar**, haga clic en **Proporcionar vínculo al archivo de manifiesto**, ingrese la URL de **PhishX Assistant** y haga clic en **Validar**.
 
    [PhishX Assistant](https://cdn.phishx.io/assistant/microsoft/manifest.prod.xml)
 
    ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_global_03.png)
 
-   Clicar em **Próximo**.
+   Haga clic en **Siguiente**.
 
-5. Em **Adicionar Usuários**, escolher o público que receberá o aplicativo.
+5. En **Agregar usuarios**, elija el público que recibirá la aplicación.
 
    ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_global_04.png)
 
-   **Observação**: recomendamos uma implantação faseada.
+   **Nota**: Recomendamos una implementación por fases.
 
-   Clicar em **Próximo**.
+   Haga clic en **Siguiente**.
 
-6. Em **Aceitar permissões solicitadas**, clicar em **Próximo**.
+6. En **Aceptar solicitudes de permisos**, haga clic en **Siguiente**.
 
    ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_global_05.png)
 
-7. Em **Revisar e finalizar a implantação**, clicar em **Finalizar implantação**.
+7. En **Revisar y finalizar la implementación**, haga clic en **Finalizar implementación**.
 
    ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_global_06.png)
 
-8. Em **Implantação em Progresso**, esperar a implantação concluir e clicar em **Pronto**.
+8. En **Implementación en curso**, espere a que finalice la implementación y haga clic en **Listo**.
 
-   **Observação**: a replicação para todos os usuários pode demorar algumas horas.
+   **Nota**: La replicación para todos los usuarios puede tardar algunas horas.
 
    ![Outlook Web](https://cdn.phishx.io/phishx-docs/images/assistant_microsoft_global_07.png)
 
-9. **Notifique os usuários** que um **novo aplicativo** será disponibilizado no Microsoft Outlook.
+9. **Notifique a los usuarios** que una **nueva aplicación** estará disponible en Microsoft Outlook.

@@ -7,16 +7,16 @@ tags:
 
 ## Editor
 
-::: tip Reutilize los modelos
-Puedes realizar cambios específicos para el modelo de una campaña o utilizar modelos en múltiplas campañas.
+::: tip Reutilice las plantillas
+Puede realizar cambios específicos en la plantilla de una campaña o utilizar plantillas en múltiples campañas.
 :::
 
-Gestione las personalizaciones del modelo de la campaña.
+Gestione las personalizaciones de la plantilla de la campaña.
 
-1. En **Modelo**.
+1. En **Plantilla**.
 
-   Opcionalmente en **Modelo** definir tus personalizaciones del modelo de la campaña.
+   Opcionalmente, en **Plantilla**, defina sus personalizaciones de la plantilla de la campaña.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
-   ![Modelo](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_editor_01.webp)
+   ![Plantilla](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_new_editor_01.webp)

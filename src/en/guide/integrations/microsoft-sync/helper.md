@@ -1,22 +1,22 @@
 ---
-title: Microsoft Sync - Assistente
+title: Microsoft Sync - Helper
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-## Configurações
+## Settings
 
-1. Acessar **Azure Active Directory** em: [Azure Active Directory](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview).
+1. Access **Azure Active Directory** at: [Azure Active Directory](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview).
 
-   Acessar **Overview**.
+   Access **Overview**.
 
    ![Azure Active Directory](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_helper_000.png)
 
-   Copiar **Tenant Name**, **Tenant ID** e **Primary domain**.
+   Copy **Tenant Name**, **Tenant ID**, and **Primary domain**.
 
    ```
    Tenant Name: phishxmsdev
@@ -24,58 +24,58 @@ tags:
    Primary domain: phishxmsdev.onmicrosoft.com
    ```
 
-2. Acessar **App registrations**. Escolher o seu **aplicativo** em: [App registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
+2. Access **App registrations**. Choose your **application** at: [App registrations](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
 
-   Acessar **Overview**.
+   Access **Overview**.
 
    ![App registrations](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_helper_001.png)
 
-   Copiar **Client ID** e **Object ID**.
+   Copy **Client ID** and **Object ID**.
 
    ```
    Application (client) ID: 63c62ddc-8a44-45f2-8ec9-...
    Object ID: a0a3cc0f-5351-4a38-892e-...
    ```
 
-   Acessar **Certificates & secrets**.
+   Access **Certificates & secrets**.
 
    ![Certificates & secrets](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_helper_002.png)
 
-   Copiar o **Value** do segredo.
+   Copy the secret **Value**.
 
-   OBS: Se não for possível copiar, pode criar um novo segredo.
+   NOTE: If you cannot copy it, you can create a new secret.
 
    ```
    Secret Value: Rt78Q~d3bwAdgiOJUPYFeFRv_...
    ```
 
-3. Acessar o **Assistente para Consentimento da PhishX** em: [Assistente para Consentimento da PhishX](https://phishx.phishx.io/live/pt/microsoftgraph/helper).
+3. Access the **PhishX Consent Helper** at: [PhishX Consent Helper](https://phishx.phishx.io/live/en/microsoftgraph/helper).
 
-   ![Assistente para Consentimento da PhishX](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_helper_010.png)
+   ![PhishX Consent Helper](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_helper_010.png)
 
-   Inserir o seu **subdomínio** da PhishX. O seu sudomínio geralmente é o seu domínio principal do seu site.
+   Enter your PhishX **subdomain**. Your subdomain is usually the main domain of your website.
 
    ```
    Site: www.phishx.io
    Subdomain: phishx
    ```
 
-   **Inserir os dados copiados** nos respectivos campos.
+   **Enter the copied data** into the respective fields.
 
-   Clicar em **Gerar**
+   Click **Generate**.
 
-   ![Assistente para Consentimento da PhishX](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_helper_011.png)
+   ![PhishX Consent Helper](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_helper_011.png)
 
-   Copiar a url de consentimento em **URL** e acessar.
+   Copy the consent URL in **URL** and access it.
 
-   ![Assistente para Consentimento da PhishX](https://cdn.phishx.io/phishx-docs/phishx_auth_001.png)
+   ![PhishX Consent Helper](https://cdn.phishx.io/phishx-docs/phishx_auth_001.png)
 
-   Dar o consentimento.
+   Grant consent.
 
-   Copiar a url de status em **Status** e acessar.
+   Copy the status URL in **Status** and access it.
 
-   Verificar se o status está completo. O status deve ficar similar a imagem a seguir:
+   Verify that the status is complete. The status should look similar to the following image:
 
-   ![Assistente para Consentimento da PhishX](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_102.png)
+   ![PhishX Consent Helper](https://cdn.phishx.io/phishx-docs/images/microsoft_sync_102.png)
 
-4. **Solicitar apoio do time PhishX** ou **continuar a configurar** seu **Ambiente PhishX** em: [Configurações na PhishX](settings_phishx/).
+4. **Request support from the PhishX team** or **continue configuring** your **PhishX Environment** in: [PhishX Settings](settings_phishx/).

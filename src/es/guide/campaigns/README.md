@@ -13,13 +13,13 @@ Gestionar campañas.
 
 <br>
 
-| Módulo                     | Descrição                                                          |
-| :------------------------- | :----------------------------------------------------------------- |
-| [Campañas](campaigns/)     | Gestionar las campañas.                                            |
-| [Horarios](schedules/)     | Gestionar los horarios enviados.                                   |
-| [Mensajes](messages/)      | Gestionar los mensajes enviados.                                   |
-| [Sugerencias](suggestions) | Adquirir las campañas sugeridas por el Customer Success de PhishX. |
-| [Aprobaciones](approvals)  | Gestionar aprobaciones de campañas.                                |
+| Módulo                     | Descripción                                                     |
+| :------------------------- | :-------------------------------------------------------------- |
+| [Campañas](campaigns/)     | Gestionar las campañas.                                         |
+| [Programación](schedules/) | Gestionar las programaciones enviadas.                          |
+| [Mensajes](messages/)      | Gestionar los mensajes enviados.                                |
+| [Sugerencias](suggestions) | Adquirir las campañas sugeridas por Customer Success de PhishX. |
+| [Aprobaciones](approvals)  | Gestionar aprobaciones de campañas.                             |
 
 <br>
 

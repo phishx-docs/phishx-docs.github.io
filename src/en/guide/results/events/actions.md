@@ -1,30 +1,30 @@
 ---
-title: Ações
+title: Actions
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Ações
+# Actions
 
-::: tip Relatórios detalhados
-Caso precise analisar com detalhes as centenas ou milhares de resultados de suas campanhas, recomendamos exportar um dos nossos relatórios detalhados. Saiba mais em: [Relatórios](../reports/)
+::: tip Detailed reports
+If you need to analyze the hundreds or thousands of results from your campaigns in detail, we recommend exporting one of our detailed reports. Learn more at: [Reports](../reports/)
 :::
 
-Visualizar todas as ações.
+View all actions.
 
-1. Acessar o menu **Resultados** -> **Eventos** -> **Ações**.
+1. Access the **Results** -> **Events** -> **Actions** menu.
 
-   Opcionalmente clicar em **...** para expandir as informações.
+   Optionally click **...** to expand the information.
 
-   ![Ações](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_actions_01.webp)
+   ![Actions](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_actions_01.webp)
 
-2. Opcionalmente clicar em **Filtros** para filtrar os resultados.
+2. Optionally click **Filters** to filter the results.
 
-3. Opcionalmente clicar em **Resultados** para visualizar as estatísticas consolidadas.
+3. Optionally click **Results** to view consolidated statistics.
 
-   ![Ações](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_actions_02.webp)
+   ![Actions](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_actions_02.webp)

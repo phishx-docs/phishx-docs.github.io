@@ -2,27 +2,27 @@
 title: Redes
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # Redes
 
-::: tip Cuidado al configurar redes de confianza
-Si configuras alguna red, nuestro firewall bloqueará otros accesos públicos según el módulo habilitado.<br>
-Verifica con tu equipo qué redes son fiables y si es realmente necesario habilitarlas en nuestra protección.<br>
-Si necesitas ayuda adicional, habla con [Customer Success](mailto:cs@phishx.io).
+::: tip Precaución al configurar redes de confianza
+Si configura alguna red, nuestro firewall bloqueará los demás accesos públicos de acuerdo con el módulo habilitado.<br>
+Verifique con su equipo qué redes son de confianza y si realmente necesita habilitarlas en nuestra protección.<br>
+Si necesita apoyo adicional, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
 Gestionar la protección de acceso a través de redes (**Firewall**).
 
-1. En **Seguridad** -> **Redes**.
+1. En **Seguridad** -> **Redes**:
 
-   Agregar una nueva. Hacer click **+**.
+   Agregar una nueva. Hacer clic en **+**.
 
-   Ingresar la **red** en el formato **CIDR**. (Ex: **10.0.0.0/8**)
+   Ingresar la **red** en formato **CIDR**. (Ej: **10.0.0.0/8**)
 
    Ingresar una **descripción**.
 
    ![Redes](https://cdn.phishx.io/phishx-docs/images/phishx_companies_networks_01.webp)
 
-2. Opcionalmente configurar las protecciones para los módulos **Redes My PhishX** y **Redes API**.
+2. Opcionalmente, configurar las protecciones para los módulos **Redes My PhishX** y **Redes API**.

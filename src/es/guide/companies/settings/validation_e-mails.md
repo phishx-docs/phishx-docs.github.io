@@ -1,24 +1,24 @@
 ---
-title: Correos electrónicos de validación
+title: Correos de validación
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
-# Correos electrónicos de validación
+# Correos de validación
 
 ::: tip Equipo de validación
 Recomendamos verificar y aprobar todos los mensajes antes del envío oficial.<br>
-Dentro de tu equipo de validación, los mensajes no consumirán parte de la suscripción.<br>
-Verifique tantas veces como sea necesario y obtenga la aprobación sin preocupaciones.
+Dentro de su equipo de validación, los mensajes no consumirán parte de su suscripción.<br>
+Verifique tantas veces como sea necesario y obtenga la aprobación sin preocuparse.
 :::
 
-Gestionar los correos electrónicos de validación de tu empresa.
+Gestionar los correos electrónicos de validación de su empresa.
 
-1. En **Configuraciones** -> **Correos electrónicos de validación**.
+1. En **Configuración** -> **Correos de Validación**:
 
-   Agregar un nuevo. Hacer clic **+**.
+   Agregar uno nuevo. Hacer clic en **+**.
 
-   Insertar el **correos electrónico**.
+   Ingresar el **correo electrónico**.
 
-   ![Correos electrónicos de validación](https://cdn.phishx.io/phishx-docs/images/phishx_companies_validation_emails_01.webp)
+   ![Correos de Validación](https://cdn.phishx.io/phishx-docs/images/phishx_companies_validation_emails_01.webp)

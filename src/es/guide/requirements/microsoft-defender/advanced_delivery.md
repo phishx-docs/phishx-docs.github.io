@@ -1,5 +1,5 @@
 ---
-title: Política de entrega avançada
+title: Política de entrega avanzada
 tags:
   - Requisitos
   - Microsoft
@@ -7,57 +7,59 @@ tags:
   - Defender
 ---
 
-# Política de entrega avançada
+# Política de entrega avanzada
 
-::: tip Política de entrega avançada
-Para manter sua organização segura por padrão, o Exchange Online Protection (EOP) não permite listas seguras ou desvio de filtragem para mensagens suspeitas ou identificadas como malware ou phishing. Porém, existem cenários específicos que exigem a entrega de mensagens não filtradas, como simulações de phishing de terceiros. A política de entrega avançada no EOP evita que mensagens de entrada nesses cenários específicos sejam filtradas.
+::: tip Política de entrega avanzada
+Para mantener su organización segura de forma predeterminada, Exchange Online Protection (EOP) no permite listas seguras ni la omisión de filtrado para mensajes sospechosos o identificados como malware o phishing. Sin embargo, existen escenarios específicos que requieren la entrega de mensajes sin filtrar, como las simulaciones de phishing de terceros. La política de entrega avanzada en EOP evita que los mensajes entrantes en estos escenarios específicos sean filtrados.
 :::
 
-## Resumo
+## Resumen
 
-1. Editar a **Política de entrega avançada** em **Políticas e regras** -> **Políticas de ameaças** -> **Entrega avançada**. Adicionar nossa lista atual de domínios: [Domínios](../domains.html#separado-por-linhas) e IPs [IPs](../ips.html#separado-por-linhas)
+1. Edite la **Política de entrega avanzada** en **Políticas y reglas** -> **Políticas de amenazas** -> **Entrega avanzada**. Agregue nuestra lista actual de dominios: [Dominios](../domains.html#separado-por-lineas) e IPs [IPs](../ips.html#separado-por-lineas)
 
-## Configurações
+## Configuración
 
-1. Acessar o atual **Microsoft Defender**.
+1. Acceda al **Microsoft Defender** actual.
 
-   Acessar a **Política de entrega avançada** em **Políticas e regras** -> **Políticas de ameaças** -> **Entrega avançada**.
+   Acceda a la **Política de entrega avanzada** en **Políticas y reglas** -> **Políticas de amenazas** -> **Entrega avanzada**.
+
+   Nota: Contamos con un script de ejemplo que puede ayudar. [Script](https://cdn.phishx.io/test/advanceddelivery.txt).
 
    [Microsoft Defender](https://security.microsoft.com/advanceddelivery)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_001.png)
 
-2. Editar a **Política de Entrega avançada**.
+2. Edite la **Política de entrega avanzada**.
 
-   Clicar em **Simulação de Phishing**.
+   Haga clic en **Simulación de Phishing**.
 
-   Clicar em **Adicionar**.
+   Haga clic en **Agregar**.
 
-   [Referência](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/advanced-delivery-policy-configure?view=o365-worldwide)
+   [Referencia](https://learn.microsoft.com/es-es/microsoft-365/security/office-365-security/advanced-delivery-policy-configure?view=o365-worldwide)
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_002.png)
 
-3. Adicionar os **Domínios**.
+3. Agregue los **Dominios**.
 
-   Adicionar nossa lista atual de domínios FQDN - Mail From: [FQDN - MAIL FROM](../domains.html#fqdn-mail-from)
+   Agregue nuestra lista actual de dominios FQDN - Mail From: [FQDN - MAIL FROM](../domains.html#fqdn-mail-from)
 
-   **Observação**: É necessário entrar um domínio por vez no formato **phishx.io**. Pressionar **enter** para inserir o domínio.
+   **Nota**: Es necesario ingresar un dominio a la vez en el formato **phishx.io**. Presione **Enter** para insertar el dominio.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_003.png)
 
-4. Adicionar os **IPs de Envio**.
+4. Agregue las **IPs de Envío**.
 
-   Adicionar nossa lista atual de IPs: [IPs](../ips.html#separado-por-linhas)
+   Agregue nuestra lista actual de IPs: [IPs](../ips.html#separado-por-lineas)
 
-   **Observação**: É necessário entrar um IP por vez. Pressionar **enter** para inserir o domínio.
+   **Nota**: Es necesario ingresar una IP a la vez. Presione **Enter** para insertar la IP.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_004.png)
 
-5. Finalizar as configurações.
+5. Finalice la configuración.
 
-   Clicar em **Salvar**.
+   Haga clic en **Guardar**.
 
-   Clicar em **Fechar**.
+   Haga clic en **Cerrar**.
 
    ![Microsoft Defender](https://cdn.phishx.io/phishx-docs/images/microsoft_defender_advanced_delivery_005.png)
 

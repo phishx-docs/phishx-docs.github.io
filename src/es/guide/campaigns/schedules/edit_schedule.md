@@ -2,30 +2,30 @@
 title: Editar programación
 tags:
   - Campañas
-  - Horarios
+  - Programación
 ---
 
 # Editar programación
 
-::: tip Cambia tus horarios
-Puedes reenviar o cambiar cualquier horario si es necesario.
+::: tip Modifique sus programaciones
+Puede reenviar o modificar cualquier programación si es necesario.
 :::
 
-1. Acceder al menú **Campañas\* -> **Horarios\*\*.
+1. Acceda al menú **Campañas** -> **Programación**.
 
-2. En el menú de **Programación**.
+2. En el menú de la **Programación**.
 
-   Hacer clic en **Editar**.
+   Haga clic en **Editar**.
 
 3. En **Editar Programación**.
 
-   En **Status** cambiar el status para **Programado**.
+   En **Estado**, cambie el estado a **Programado**.
 
-   Opcionalmente en **Fecha** cambiar a la nueva hora global **UTC**.
+   Opcionalmente, en **Fecha**, cambie al nuevo horario global **UTC**.
 
-   Opcionalmente en **Errores** reiniciar el valor.
+   Opcionalmente, en **Errores**, restablezca el valor a cero.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Editar Programación](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_schedule_edit_01.webp)
 

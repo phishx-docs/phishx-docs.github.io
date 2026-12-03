@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Ubicaciones
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -13,30 +13,30 @@ tags:
 # Ubicaciones
 
 ::: tip Ubicaciones detalladas
-Puedes exportar todas las ubicaciones detalladas a través de nuestros informes o integración a tu plataforma de datos a través de nuestra API.<br>
-Para saber más como exportar tu informe: [Informes](../reports/global)
+Puede exportar todas las ubicaciones detalladas a través de nuestros informes o mediante la integración con su plataforma de datos a través de nuestra API.<br>
+Para saber más sobre cómo exportar su informe: [Informes](../reports/global)
 :::
 
-Panel con indicadores de la ubicación de las personas.
+Panel con los indicadores de las ubicaciones de las personas.
 
 | Indicador      | Descripción                                               |
 | :------------- | :-------------------------------------------------------- |
 | Mapa           | Todos los resultados por país y con drilldown por estado. |
 | Organizaciones | Todos los resultados por organización.                    |
 | Ubicaciones    | Todos los resultados por ubicación.                       |
-| Ubicacion      | Todos los resultados por tipo de ubicación.               |
-| Grupos         | Resultados segmentados por el filtro Grupos y Ubicacion.  |
+| Ubicación      | Todos los resultados por tipo de ubicación.               |
+| Grupos         | Resultados segmentados por el filtro Grupos y Ubicación.  |
 
-1. Acceder al menú **Resultados** -> **Paneles** -> **Ubicaciones**.
+1. Acceda al menú **Resultados** -> **Dashboards** -> **Ubicaciones**.
 
    ![Ubicaciones](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_01.webp)
 
-   Opcionalmente en el país para ver los resultados por estado.
+   Opcionalmente, haga clic en el país para visualizar los resultados por estado.
 
    ![Ubicaciones](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_02.webp)
 
-2. Opcionalmente en los filtros **Grupos** y **Ubicaciones**.
+2. Opcionalmente, en los filtros **Grupos** y **Ubicaciones**.
 
-   Elegir el agrupamiento deseado.
+   Elija la agrupación deseada.
 
    ![Ubicaciones](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_locations_03.webp)

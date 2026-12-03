@@ -2,7 +2,7 @@
 layout: TableLayout-2-25_75
 title: Google Gmail
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Gmail
   - Workspace
@@ -10,16 +10,16 @@ tags:
 
 # Google Gmail
 
-::: tip Ajude seu time de segurança
-PhishX Assistant ajuda as pessoas a reportar ameaças à equipe de cibersegurança.
+::: tip Help your security team
+PhishX Assistant helps people report threats to the cybersecurity team.
 :::
 
-## Resumo
+## Summary
 
-| Método                               | Descrição                           |
-| :----------------------------------- | :---------------------------------- |
-| [Configurações PhishX](settings/)    | Configurações da plataforma PhishX. |
-| [Google Workspace](googleworkspace/) | Configurações do Google Workspace.  |
-| [Gmail](gmail/)                      | Como usar o suplemento.             |
+| Method                               | Description                |
+| :----------------------------------- | :------------------------- |
+| [PhishX Settings](settings/)         | PhishX platform settings.  |
+| [Google Workspace](googleworkspace/) | Google Workspace settings. |
+| [Gmail](gmail/)                      | How to use the add-on.     |
 
 <br>

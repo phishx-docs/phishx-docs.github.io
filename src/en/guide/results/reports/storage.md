@@ -1,33 +1,33 @@
 ---
-title: Armazenamento
+title: Storage
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Armazenamento
+# Storage
 
-::: tip Relatórios seguros
-Para acessar os relatórios exportados o usuário precisa estar logado na plataforma.<br>
-Recomendamos remover os relatórios antigos, exportando-os novamente quando necessário.
+::: tip Secure reports
+To access exported reports, the user must be logged in to the platform.<br>
+We recommend removing old reports and exporting them again when needed.
 :::
 
-Gerenciar arquivos de seus relatórios.
+Manage your report files.
 
-1. Acessar o menu **Resultados** -> **Relatórios** -> **Armazenamento**.
+1. Access the **Results** -> **Reports** -> **Storage** menu.
 
-   ![Armazenamento](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_storage_01.webp)
+   ![Storage](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_storage_01.webp)
 
-2. No menu do **Arquivo**.
+2. In the **File** menu:
 
-   Clicar **Obter**.
+   Click **Get**.
 
-   ![Relatório](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_storage_02.webp)
+   ![Report](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_storage_02.webp)
 
-3. Opcionalmente clicar **Remover Arquivos** para remover todos os relatórios exportados.
+3. Optionally click **Remove Files** to remove all exported reports.
 
-   ![Remover Arquivos](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_storage_03.webp)
+   ![Remove Files](https://cdn.phishx.io/phishx-docs/images/phishx_results_reports_storage_03.webp)

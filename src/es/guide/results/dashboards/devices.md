@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Dispositivos
 tags:
   - Resultados
-  - Paneles
+  - Dashboards
   - Indicadores
   - Informes
   - Eventos
@@ -13,8 +13,8 @@ tags:
 # Dispositivos
 
 ::: tip Dispositivos detallados
-Puedes exportar todos los dispositivos detallados a través de nuestros informes o integrarlos con tu plataforma de datos a través de nuestra API.<br>
-Para saber más como exportar tu informe: [Informes](../reports/global)
+Puede exportar todos los dispositivos detallados a través de nuestros informes o mediante la integración con su plataforma de datos a través de nuestra API.<br>
+Para saber más sobre cómo exportar su informe: [Informes](../reports/global)
 :::
 
 Panel con los indicadores de los dispositivos de las personas.
@@ -26,12 +26,12 @@ Panel con los indicadores de los dispositivos de las personas.
 | Dispositivos      | Todos los resultados por tipo de dispositivo.               |
 | Grupos            | Resultados segmentados por el filtro Grupos y Dispositivos. |
 
-1. Acceder al menú **Resultados** -> **Paneles** -> **Dispositivos**.
+1. Acceda al menú **Resultados** -> **Dashboards** -> **Dispositivos**.
 
    ![Dispositivos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_devices_01.webp)
 
-2. Opcionalmente en los filtros **Grupos** y **Dispositivos**.
+2. Opcionalmente, en los filtros **Grupos** y **Dispositivos**.
 
-   Elegir el agrupamiento deseado.
+   Elija la agrupación deseada.
 
    ![Dispositivos](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboards_devices_02.webp)

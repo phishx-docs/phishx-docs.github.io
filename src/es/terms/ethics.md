@@ -2,65 +2,65 @@
 lastUpdated: false
 ---
 
-# Conduta Ética e Anticorrupção
+# Conducta Ética y Anticorrupción
 
-TERMO GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO
+TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN
 
-Última modificação: 30 de junho de 2022
+Última modificación: 30 de junio de 2022
 
-A PHISHX não tolera a prática de atos de corrupção, em qualquer de suas formas.
+PHISHX no tolera la práctica de actos de corrupción, en ninguna de sus formas.
 
-Bem-vindo ao ecossistema PHISHX!
+¡Bienvenido al ecosistema PHISHX!
 
-Agradecemos por usar nossos produtos e serviços ("SERVIÇOS"). Os “SERVIÇOS” serão fornecidos pela P2 TECHNOLOGY E INFORMÁTICA LTDA, uma empresa constituída e existente sob as leis da República Federativa do Brasil, com sede no Estado de São Paulo, na Cidade de Cotia, à Rua Jacareí, nº 41, Bairro: Parque Dom Henrique, CEP: 06.716-310 e inscrita no CNPJ: 24.843.289/0001-79, (doravante referida como "P2 TECHNOLOGY", “P2”, "NÓS", "NOS", "NOSSO" ou "CONOSCO") e, através da sua plataforma de segurança digital para pessoas, denominada "PHISHX" ou "PLATAFORMA".
+Agradecemos que utilice nuestros productos y servicios ("SERVICIOS"). Los "SERVICIOS" serán proporcionados por P2 TECHNOLOGY E INFORMÁTICA LTDA, una empresa constituida y existente bajo las leyes de la República Federativa de Brasil, con sede en el Estado de São Paulo, en la Ciudad de Cotia, en Rua Jacareí, nº 41, Bairro: Parque Dom Henrique, CEP: 06.716-310 e inscrita en el CNPJ: 24.843.289/0001-79 (en adelante denominada "P2 TECHNOLOGY", "P2", "NOSOTROS", "NOS" o "NUESTRO"), y a través de su plataforma de seguridad digital para personas, denominada "PHISHX" o "PLATAFORMA".
 
-A “P2” e essa “EMPRESA” declaram que concordam, integralmente, com os seus respectivos termos, ratificando, por sua vez, a sua respectiva anuência no momento de sua aceitação, não sendo cabível, portanto, qualquer manifestação no sentido contrário.
+"P2" y esa "EMPRESA" declaran estar íntegramente de acuerdo con sus respectivos términos, ratificando, a su vez, su respectiva conformidad en el momento de su aceptación, no siendo admisible, por lo tanto, ninguna manifestación en sentido contrario.
 
-1.1. A “P2” e essa “EMPRESA” garantem e declaram que cumprirão, na integralidade, todas as diretrizes contidas no presente Instrumento denominado “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, observando as suas devidas atualizações, bem como que irá conduzir todas as suas atividades de acordo com toda a legislação, normas e regulamentos nacionais e estrangeiros aplicáveis, em especial a Lei Anticorrupção Brasileira (Lei nº 12.846/2013) e seu decreto regulamentador nº 8.420/20015.
+1.1. "P2" y esa "EMPRESA" garantizan y declaran que cumplirán, en su totalidad, todas las directrices contenidas en el presente Instrumento denominado "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN", observando sus debidas actualizaciones, así como que conducirán todas sus actividades de acuerdo con toda la legislación, normas y reglamentos nacionales y extranjeros aplicables, en especial la Ley Anticorrupción Brasileña (Ley nº 12.846/2013) y su decreto reglamentario nº 8.420/2015.
 
-1.2. No cumprimento do “CONTRATO” celebrado entre as partes e destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, a “P2” e essa “EMPRESA” estabelecem que não poderão oferecer, dar ou se comprometer a dar a quem quer que seja, ou aceitar ou se comprometer a aceitar de quem quer que seja, tanto por conta própria quanto através de outrem, qualquer pagamento; doação; compensação; vantagens financeiras ou não financeiras; bem como benefícios de qualquer espécie que constituam prática ilegal ou de corrupção sob as leis de qualquer país, seja de forma direta ou indireta quanto ao objeto dos Instrumentos mencionados, ou de outra forma que não relacionada a estes, devendo garantir, ainda, que seus sócios; proprietários; administradores; diretores; representantes; colaboradores ou empregados ajam da mesma forma.
+1.2. En el cumplimiento del "CONTRATO" celebrado entre las partes y de estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN", "P2" y esa "EMPRESA" establecen que no podrán ofrecer, dar o comprometerse a dar a quienquiera que sea, ni aceptar o comprometerse a aceptar de quienquiera que sea, tanto por cuenta propia como a través de terceros, cualquier pago; donación; compensación; ventajas financieras o no financieras; así como beneficios de cualquier especie que constituyan práctica ilegal o de corrupción bajo las leyes de cualquier país, ya sea de forma directa o indirecta respecto al objeto de los Instrumentos mencionados, o de otra forma no relacionada con estos, debiendo garantizar, además, que sus socios; propietarios; administradores; directivos; representantes; colaboradores o empleados actúen de la misma manera.
 
-1.3. A “P2” e essa “EMPRESA” obrigam-se ainda:
+1.3. "P2" y esa "EMPRESA" se obligan además a:
 
-(i) A adotar ou reforçar todas as ações e procedimentos necessários para que as pessoas que integram as suas estruturas conheçam as leis a que estão vinculadas, ao atuarem em seu nome ou em seu benefício, para que possam cumpri-las integralmente, especialmente aqueles referentes à erradicação das práticas ilegais, imorais ou antiéticas, em certames públicos ou privados, tais como a Lei nº 12.846/2013 (Lei Anticorrupção);
+(i) Adoptar o reforzar todas las acciones y procedimientos necesarios para que las personas que integran sus estructuras conozcan las leyes a las que están vinculadas, al actuar en su nombre o en su beneficio, para que puedan cumplirlas íntegramente, especialmente aquellas referentes a la erradicación de las prácticas ilegales, inmorales o antiéticas, en licitaciones públicas o privadas, tales como la Ley nº 12.846/2013 (Ley Anticorrupción);
 
-(ii) Proibir ou reforçar a proibição de que qualquer pessoa ou organização que atue em seu nome ou em seu benefício dê, comprometa-se a dar ou ofereça suborno, assim entendido qualquer tipo de vantagem patrimonial ou extrapatrimonial, direta ou indireta, a qualquer órgão público ou às pessoas que o integrarem, seja na consecução de uma licitação, seja em qualquer outra circunstância no mercado;
+(ii) Prohibir o reforzar la prohibición de que cualquier persona u organización que actúe en su nombre o en su beneficio dé, se comprometa a dar u ofrezca soborno, entendido como cualquier tipo de ventaja patrimonial o extrapatrimonial, directa o indirecta, a cualquier organismo público o a las personas que lo integren, ya sea en la consecución de una licitación o en cualquier otra circunstancia en el mercado;
 
-(iii) Proibir ou reforçar a proibição de que qualquer pessoa ou organização que aja em seu nome, seja como representante, agente, mandatária ou sob qualquer outro vínculo, utilize qualquer meio imoral ou antiético nos relacionamentos com agentes públicos ou privados;
+(iii) Prohibir o reforzar la prohibición de que cualquier persona u organización que actúe en su nombre, ya sea como representante, agente, mandataria o bajo cualquier otro vínculo, utilice cualquier medio inmoral o antiético en las relaciones con agentes públicos o privados;
 
-(iv) Evitar que pessoas ou organização que atue em seu nome ou em seu benefício estabeleça qualquer relação de negócio com as pessoas físicas ou jurídicas, dentro de sua cadeia produtiva, que tenham sido declaradas inidôneas pela Administração Pública;
+(iv) Evitar que cualquier persona u organización que actúe en su nombre o en su beneficio establezca cualquier relación comercial con personas físicas o jurídicas, dentro de su cadena productiva, que hayan sido declaradas inidóneas por la Administración Pública;
 
-(v) Apoiar e colaborar ativamente com a outra Parte em qualquer apuração de suspeita de irregularidade ou violação da lei ou dos princípios éticos refletidos nestes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”.
+(v) Apoyar y colaborar activamente con la otra Parte en cualquier investigación de sospecha de irregularidad o violación de la ley o de los principios éticos reflejados en estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN".
 
-1.4. A “P2” e essa “EMPRESA” declaram e garantem, mutuamente, inclusive perante seus fornecedores de bens e serviços, que:
+1.4. "P2" y esa "EMPRESA" declaran y garantizan, mutuamente, incluso frente a sus proveedores de bienes y servicios, que:
 
-a) Exercem suas atividades em conformidade com a legislação vigente a elas aplicável, bem como que detém as aprovações necessárias ao cumprimento das obrigações previstas no presente “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”;
+a) Ejercen sus actividades de conformidad con la legislación vigente aplicable a ellas, así como que cuentan con las aprobaciones necesarias para el cumplimiento de las obligaciones previstas en los presentes "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN";
 
-b) Não utilizam de trabalho ilegal, bem como comprometem-se a não utilizar práticas de trabalho análogo ao escravo e/ou de mão de obra infantil, salvo este último na condição de aprendiz, observadas às disposições da Consolidação das Leis do Trabalho, seja direta ou indiretamente, por meio de seus respectivos fornecedores de produtos e de serviços;
+b) No utilizan trabajo ilegal, así como se comprometen a no utilizar prácticas de trabajo análogo a la esclavitud y/o mano de obra infantil, salvo esta última en condición de aprendiz, observadas las disposiciones de la Consolidación de las Leyes del Trabajo (CLT), ya sea directa o indirectamente, por medio de sus respectivos proveedores de productos y servicios;
 
-c) Não empregam menor até 18 (dezoito) anos, inclusive menor aprendiz, em locais prejudiciais à sua formação; ao seu desenvolvimento físico; psíquico; moral e social; bem como em locais e serviços perigosos ou insalubres e em horários que não permitam a frequência à escola e, ainda, em horário noturno, considerando este o período compreendido entre as 22h e 5h;
+c) No emplean a menores de 18 (dieciocho) años, incluido el menor aprendiz, en lugares perjudiciales para su formación; su desarrollo físico, psíquico, moral y social; así como en lugares y servicios peligrosos o insalubres y en horarios que no permitan la asistencia escolar y, asimismo, en horario nocturno, considerando este el período comprendido entre las 22:00 y las 05:00;
 
-d) Não utilizam práticas de discriminação negativa e limitativas ao acesso na relação de emprego ou a sua manutenção, tais como, mas não se limitando a, motivos de: sexo; gênero; origem; raça; cor; condição física; religião; estado civil; idade; situação familiar ou estado gravídico; e
+d) No utilizan prácticas de discriminación negativa y limitativas al acceso en la relación de empleo o a su mantenimiento, tales como, entre otras, por motivos de: sexo; género; origen; raza; color; condición física; religión; estado civil; edad; situación familiar o estado de embarazo; y
 
-e) Comprometem-se a proteger e preservar o meio ambiente, bem como a prevenir e erradicar práticas danosas ao meio ambiente, executando seus serviços em observância à legislação vigente no que tange à Política Nacional do Meio Ambiente e dos Crimes Ambientais, bem como dos atos legais, normativos e administrativos relativos à área ambiental e correlatas, emanados das esferas Federal, Estaduais e Municipais.
+e) Se comprometen a proteger y preservar el medio ambiente, así como a prevenir y erradicar prácticas dañinas para el medio ambiente, ejecutando sus servicios en observancia de la legislación vigente en lo referente a la Política Nacional del Medio Ambiente y a los Delitos Ambientales, así como de los actos legales, normativos y administrativos relativos al área ambiental y afines, emanados de las esferas Federal, Estatales y Municipales.
 
-1.5. A “P2” e essa “EMPRESA” declaram e certificam que nenhum de seus sócios; proprietários; administradores; diretores; representantes; colaboradores ou empregados foram condenados ou estão impedidos de exercer qualquer atividade em razão de crimes relacionados à legislação anticorrupção aplicável.
+1.5. "P2" y esa "EMPRESA" declaran y certifican que ninguno de sus socios; propietarios; administradores; directivos; representantes; colaboradores o empleados han sido condenados o están impedidos de ejercer cualquier actividad por delitos relacionados con la legislación anticorrupción aplicable.
 
-1.6. A “P2” e essa “EMPRESA” se comprometem a comunicar uma à outra, imediatamente e por escrito, sobre: (i) a existência ou instauração de qualquer processo administrativo, inquérito ou ação judicial em razão de descumprimento da legislação anticorrupção e (ii) a existência de inscrição no Cadastro Nacional de Empresas Punidas - CNEP e/ou Cadastro Nacional de Empresas Inidôneas e Suspensas – CEIS, ou outros cadastros análogos.
+1.6. "P2" y esa "EMPRESA" se comprometen a comunicarse mutuamente, de inmediato y por escrito, sobre: (i) la existencia o instauración de cualquier procedimiento administrativo, investigación o acción judicial por incumplimiento de la legislación anticorrupción y (ii) la existencia de inscripción en el Registro Nacional de Empresas Sancionadas (CNEP) y/o en el Registro Nacional de Empresas Inidóneas y Suspendidas (CEIS), u otros registros análogos.
 
-1.7. A “P2” e essa “EMPRESA” concordam que ambas, a seu exclusivo critério, terão o direito de controlar e auditar o cumprimento destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, além de inspecionar todos os registros e procedimentos pertinentes à presente relação comercial, a fim de verificar sua devida conformidade com as legislações aplicáveis.
+1.7. "P2" y esa "EMPRESA" acuerdan que ambas, a su exclusivo criterio, tendrán el derecho de controlar y auditar el cumplimiento de estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN", además de inspeccionar todos los registros y procedimientos pertinentes a la presente relación comercial, con el fin de verificar su debida conformidad con las legislaciones aplicables.
 
-1.8. Qualquer violação, por qualquer das partes, ao disposto nestes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO” poderá ensejar a rescisão motivada do “CONTRATO” celebrado entre as partes, sem prejuízo do pagamento das perdas e danos, eventualmente, sofridos pela parte prejudicada.
+1.8. Cualquier violación, por cualquiera de las partes, de lo dispuesto en estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN" podrá dar lugar a la rescisión justificada del "CONTRATO" celebrado entre las partes, sin perjuicio del pago de los daños y perjuicios eventualmente sufridos por la parte perjudicada.
 
-1.9. A “P2” e essa “EMPRESA” devem disponibilizar canais de acesso para denúncias, reclamações e sugestões, através de seus endereços eletrônicos, a fim de facilitar o cumprimento e a efetividade destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, bem como, para atender os requisitos da legislação Anticorrupção, dentre outras. “NOSSO” endereço para esta finalidade é: compliance@phishx.io. O endereço de E-mail de sua “EMPRESA” deverá ser fornecido e mantido atualizado.
+1.9. "P2" y esa "EMPRESA" deben poner a disposición canales de acceso para denuncias, reclamaciones y sugerencias, a través de sus direcciones electrónicas, a fin de facilitar el cumplimiento y la efectividad de estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN", así como para atender los requisitos de la legislación Anticorrupción, entre otras. "NUESTRA" dirección para esta finalidad es: compliance@phishx.io. La dirección de correo electrónico de su "EMPRESA" deberá ser proporcionada y mantenida actualizada.
 
-1.10. Esses “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO” configuram-se acordo integral entre a “P2” e essa “EMPRESA”, bem como substituem todos os acordos, tácitos ou expressos, celebrados anteriormente entre tais partes. São considerados partes integrantes e vinculantes e prevalecerão em detrimento destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”: (i) CONTRATO DE PRESTAÇÃO DE SERVIÇOS; (ii) PROPOSTA DE ADESÃO; (iii) PROPOSTA COMERCIAL; (iv) PROPOSTA TÉCNICA; (v) COTAÇÃO (QUOTE); (vi) PRÉ-PROPOSTA e/ou (vii) CONTRATO DE PARCERIA.
+1.10. Estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN" constituyen el acuerdo íntegro entre "P2" y esa "EMPRESA", así como sustituyen todos los acuerdos, tácitos o expresos, celebrados anteriormente entre dichas partes. Se consideran partes integrantes y vinculantes, y prevalecerán por sobre estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN": (i) CONTRATO DE PRESTACIÓN DE SERVICIOS; (ii) PROPUESTA DE ADHESIÓN; (iii) PROPUESTA COMERCIAL; (iv) PROPUESTA TÉCNICA; (v) COTIZACIÓN (QUOTE); (vi) PREPROPUESTA y/o (vii) CONTRATO DE ASOCIACIÓN.
 
-1.11. A “P2” e essa “EMPRESA”, na forma aqui representadas, declaram estar cientes das disposições destes “TERMOS GERAIS DE CONDUTA ÉTICA E ANTICORRUPÇÃO”, comprometendo-se em cumpri-lo e fazê-lo cumprir por seus empregados, prepostos ou quaisquer outras pessoas, eventualmente, envolvidas na presente relação existente.
+1.11. "P2" y esa "EMPRESA", en la forma aquí representada, declaran conocer las disposiciones de estos "TÉRMINOS GENERALES DE CONDUCTA ÉTICA Y ANTICORRUPCIÓN", comprometiéndose a cumplirlas y hacerlas cumplir por sus empleados, representantes o cualesquiera otras personas eventualmente involucradas en la relación existente.
 
-Brasil - São Paulo/SP - 30 de junho de 2022.
+Brasil - São Paulo/SP - 30 de junio de 2022.
 
-TIME PHISHX LEGAL & COMPLIANCE
+EQUIPO PHISHX LEGAL & COMPLIANCE
 
 P2 TECHNOLOGY INFORMÁTICA LTDA
 

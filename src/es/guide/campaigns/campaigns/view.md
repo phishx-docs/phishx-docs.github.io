@@ -1,29 +1,29 @@
 ---
-title: Visualizar
+title: Ver
 tags:
   - Campañas
-  - Modelos
+  - Plantillas
 ---
 
-# Visualizar
+# Ver
 
-::: tip Comparta la dirección de tu campaña
-Puedes compartir la dirección de vista previa de tu campaña.<br>
-Esta dirección permite ver el ciclo completo con todas las etapas de tu ruta de conocimiento y no generará resultados.<br>
-Excelente para involucrar a personas clave y acelerar la aprobación de tu campaña.
+::: tip Comparta la dirección de su campaña
+Puede compartir la dirección de visualización de su Campaña.<br>
+Esta dirección permite visualizar el ciclo completo con todas las etapas de su ruta de conocimiento y no generará resultados.<br>
+Excelente para involucrar a las personas clave y acelerar la aprobación de su Campaña.
 :::
 
-Visualizar la campaña con la dirección pública..
+Ver la campaña con la dirección pública.
 
-1. Acceder al menú **Campañas** -> **Campañas**.
+1. Acceda al menú **Campañas** -> **Campañas**.
 
-2. En el menú de **Campanha**.
+2. En el menú de la **Campaña**.
 
-   Hacer click en **Visualizar**.
+   Haga clic en **Ver**.
 
-   ::: tip Hacer click para autenticar
-   Opcionalmente, en cualquier momento durante la vista previa, puedes hacer clic en el icono de PhishX en la esquina superior izquierda.<br>
-   Serás encaminado para la autenticación y con eso generará nuevos resultados para tu Campaña e historial personal de conocimiento.
+   ::: tip Haga clic para autenticarse
+   Opcionalmente, en cualquier momento durante la visualización, puede hacer clic en el ícono de PhishX en la esquina superior izquierda.<br>
+   Será dirigido a la autenticación y, con ello, generará nuevos resultados para su Campaña y su historial personal de conocimiento.
    :::
 
-   ![Visualizar](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_view_01.webp)
+   ![Ver](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_view_01.webp)

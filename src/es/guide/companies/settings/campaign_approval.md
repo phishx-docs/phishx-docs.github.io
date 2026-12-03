@@ -2,33 +2,33 @@
 title: Aprobaciones de campañas
 tags:
   - Empresas
-  - Configuraciones
+  - Configuración
 ---
 
 # Aprobaciones de campañas
 
 ::: tip Aprobaciones adicionales
 Antes de enviar una campaña oficial, recomendamos definir un proceso de aprobación formal.<br>
-Este proceso puede ser interno en tu empresa, o integrado opcionalmente en la plataforma PhishX.
+Este proceso puede ser interno en su empresa o integrarse opcionalmente en la plataforma PhishX.
 :::
 
-Gestionar las configuraciones para el módulo de aprobación de campaña.
+Gestionar la configuración del módulo de aprobación de campañas.
 
-1. En **Configuraciones** -> **Aprobaciones de campañas**.
+1. En **Configuración** -> **Aprobaciones de Campañas**:
 
-   En **Habilitado** definir si el módulo estará habilitado.
+   En **Habilitado**, definir si el módulo estará habilitado.
 
-   Opcionalmente en **Propietario** definir si el autor de la campaña podrá ser parte de la aprobación.
+   Opcionalmente, en **Propietario**, definir si el autor de la campaña podrá formar parte de la aprobación.
 
-   Opcionalmente en **Notificación** definir si los miembros del equipo de aprobación recibirán un correo electrónico de notificación.
+   Opcionalmente, en **Notificación**, definir si los miembros del equipo de aprobación recibirán un correo electrónico de notificación.
 
-   En **Equipos** definir qué equipos de aprobación serán habilitados.
+   En **Equipos**, definir qué equipos de aprobación estarán habilitados.
 
    ::: tip Múltiples equipos y aprobadores
-   Tu empresa puede tener múltiples equipos de usuarios y aprobadores.<br>
+   Su empresa puede tener múltiples equipos de usuarios y aprobadores.<br>
    Cada equipo de usuarios puede asociarse a un equipo diferente de aprobadores.
    :::
 
-   Opcionalmente en **Cantidad** definir la cantidad mínima de aprobaciones.
+   Opcionalmente, en **Cantidad**, definir la cantidad mínima de aprobaciones.
 
-   ![Aprobaciones de Campañas](https://cdn.phishx.io/phishx-docs/images/phishx_companies_campaign_approval_01.webp)
+   ![Aprobación de Campañas](https://cdn.phishx.io/phishx-docs/images/phishx_companies_campaign_approval_01.webp)

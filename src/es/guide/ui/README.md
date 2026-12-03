@@ -1,8 +1,8 @@
 ---
-title: Menus
+title: Menús
 tags:
-  - Experiência
-  - Usuários
+  - Experiencia
+  - Usuarios
   - Interfaz
   - UI
   - UX
@@ -11,60 +11,60 @@ tags:
 # Menús
 
 ::: tip Permisos del usuario
-Cada usuario puede tener diferentes niveles de acceso y permisos.<br>
-Tu experiencia en la plataforma puede adaptarse a tu perfil actual.
+Cada usuario puede tener diferentes niveles y permisos de acceso.<br>
+Su experiencia en la plataforma puede adaptarse según su perfil actual.
 :::
 
 ## Menú Principal
 
 ::: tip Menú principal
-La plataforma identifica t acceso y expande la ruta completa de tu menú principal.
+La plataforma identifica su acceso y expande la ruta completa de su Menú Principal.
 :::
 
-Acceder al menú principal arrastrando el mouse hacia la esquina izquierda o haciendo clic en algún ícono lateral.
+Acceda al Menú Principal moviendo el cursor hacia el borde izquierdo o haciendo clic en cualquier ícono lateral.
 
    <br>
 
 ![Menú Principal](https://cdn.phishx.io/phishx-docs/images/phishx_ui_menu_01.webp)
 
-## Menú del Usuario
+## Menú de Usuario
 
-Hacer clic en el icono o en tu foto para acceder al menú de usuario.
+Haga clic en el ícono o en su foto para acceder al Menú de Usuario.
 
    <br>
 
-![Menú del Usuario](https://cdn.phishx.io/phishx-docs/images/phishx_ui_user_menu_01.webp)
+![Menú de Usuario](https://cdn.phishx.io/phishx-docs/images/phishx_ui_user_menu_01.webp)
 
-## Menú de Acciones del elemento
+## Menú de Acciones del Elemento
 
-Hacer clic en el icono del elemento en una tabla para acceder a las acciones permitidas para stu acceso.
+Haga clic en el ícono del elemento en una tabla para acceder a las acciones permitidas para su nivel de acceso.
 
    <br>
 
 ![Menú de Acciones del Elemento](https://cdn.phishx.io/phishx-docs/images/phishx_ui_actions_01.webp)
 
-## Informaciones extras del Elemento
+## Información adicional del Elemento
 
-Hacer clic en los **...** del Elemento en una tabla para acceder las informaciones extras.
-
-   <br>
-
-![Informaciones extras del Elemento](https://cdn.phishx.io/phishx-docs/images/phishx_ui_extra_information_01.webp)
-
-## Pasar el mouse sobre un elemento
-
-Pasar el mouse sobre un elemento puede traer información adicional..
+Haga clic en **...** del elemento en una tabla para acceder a la información adicional.
 
    <br>
 
-![Pasar el mouse sobre un elemento](https://cdn.phishx.io/phishx-docs/images/phishx_ui_hover_01.webp)
+![Información adicional del Elemento](https://cdn.phishx.io/phishx-docs/images/phishx_ui_extra_information_01.webp)
+
+## Pasar el cursor sobre un Elemento
+
+Pasar el cursor sobre un elemento puede mostrar información adicional.
+
+   <br>
+
+![Pasar el cursor sobre un Elemento](https://cdn.phishx.io/phishx-docs/images/phishx_ui_hover_01.webp)
 
 ## Confirmar una acción
 
-Algunas acciones importantes, como enviar una campaña o eliminar un objeto, deberán confirmar su acción.
+Algunas acciones importantes, como enviar una campaña o eliminar un objeto, requerirán que confirme su acción.
 
-Hacer clic en **Si**.
+Haga clic en **Sí**.
 
    <br>
 
-![Confirmar uma ação](https://cdn.phishx.io/phishx-docs/images/phishx_ui_confirmation_01.webp)
+![Confirmar una acción](https://cdn.phishx.io/phishx-docs/images/phishx_ui_confirmation_01.webp)

@@ -9,12 +9,12 @@ tags:
   - Exportar
 ---
 
-# entregados
+# Entregados
 
 ::: tip Mensajes no entregados
-Puede haber varias razones por las que no entregamos un mensaje.<br>
-Los más habituales son los destinos inexistentes, con un error en la dirección de correo electrónico, o bandeja de entrada llena, por ejemplo.<br>
-Si tienes dudas sobre problemas en la entrega de un mensaje, habla con [Customer Success](mailto:cs@phishx.io).
+Pueden existir varios motivos por los cuales un mensaje no se entregue.<br>
+Los más comunes son destinatarios inexistentes, errores en la dirección de correo electrónico o un buzón lleno, por ejemplo.<br>
+Si tiene dudas sobre problemas en la entrega de un mensaje, comuníquese con [Customer Success](mailto:cs@phishx.io).
 :::
 
 Visualizar los mensajes entregados.
@@ -29,7 +29,7 @@ Visualizar los mensajes entregados.
 
    ![Entregados](https://cdn.phishx.io/phishx-docs/images/phishx_results_events_delivered_01.webp)
 
-3. Opcionalmente en el menú de la **Acción**.
+3. Opcionalmente, en el menú de **Acción**.
 
    Hacer clic en **Detalles**.
 

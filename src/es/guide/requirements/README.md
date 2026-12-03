@@ -8,30 +8,30 @@ tags:
 
 ## Resumen
 
-1. Copia nuestras informaciones:
-   - Copia nuestra Lista de Dominios. [Dominios](/pt/guide/requirements/domains)
-   - Copia nuestra Lista de IPs. [IPs](/pt/guide/requirements/ips)
-2. Cambia tu entorno:
-   - Configuraciones de proteccion de E-mail.
-   - Configuraciones de proteccion de Filtro de Contenido Web.
-3. Verifica:
+1. Copie nuestra información:
+   - Copie nuestra Lista de Dominios. [Dominios](/es/guide/requirements/domains)
+   - Copie nuestra Lista de IPs. [IPs](/es/guide/requirements/ips)
+2. Modifique su entorno:
+   - Configuraciones de protección de Correo Electrónico.
+   - Configuraciones de protección de Filtro de Contenido Web.
+3. Verifique:
    - Defina las personas que participarán en la validación.
-   - Accede al portal, o solicita nuestro soporte, y envía una campaña de validación por correo electrónico.
+   - Acceda al portal, o solicite nuestro soporte, y envíe una campaña de validación por correo electrónico.
 
-## Configuraciones
+## Configuración
 
-Los requisitos técnicos son simples y tenemos esta excelente guía para ilustrarlos, con múltiples opciones y sugerencias de preferencias.
-En general, debes garantizar que el usuario recibirá nuestros mensajes y podrá acceder a nuestro portal de entrenamiento online.
+Los requisitos técnicos son sencillos y contamos con esta excelente guía para ilustrarlos, con varias opciones y sugerencias de preferencias.
+En general, debe asegurarse de que el usuario reciba nuestros mensajes y pueda acceder a nuestro portal de capacitación en línea.
 
-::: tip Pista
-Recomendamos permitir todos nuestros dominios y IPs.
+::: tip Consejo
+Recomendamos permitir todos nuestros dominios e IPs.
 :::
 
 ::: details Requisitos Mínimos
-Puedes elegir "phishx.io", "phishx.com" y cualquier otro dominio disponible como requisitos mínimos.<br>
-Si necesitas permitir apenas el nombre de dominio totalmente qualificado (FQDN), elige un nombre de host (Ej: "host") y permite apenas "cdn.phishx.io" y "host.PHISHX_DOMINIO_ESCOLHIDO".
+Puede elegir "phishx.io", "phishx.com" y cualquier otro dominio disponible como requisitos mínimos.<br>
+Si necesita permitir únicamente el nombre de dominio totalmente calificado (FQDN), elija un nombre de host (p. ej., "host") y permita solo "cdn.phishx.io" y "host.PHISHX_DOMINIO_ELEGIDO".
 :::
 
-Si tienes preguntas adicionales, podemos hacer una conferencia o envía un correo electrónico a [Customer Success](mailto:cs@phishx.io).
+Si tiene preguntas adicionales, podemos programar una conferencia o puede enviar un correo electrónico a [Customer Success](mailto:cs@phishx.io).
 
-> Estamos disponibles para ayudar a tus equipos.
+> Estamos a su disposición para ayudar a sus equipos.

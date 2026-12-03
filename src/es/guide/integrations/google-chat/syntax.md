@@ -1,23 +1,23 @@
 ---
-title: Google Chat - Formatação de Mensagens
+title: Google Chat - Formato de Mensajes
 tags:
-  - Integrações
+  - Integraciones
   - Google
   - Chat
 ---
 
-# Google Chat - Formatação de Mensagens
+# Google Chat - Formato de Mensajes
 
-::: tip Formatação de Mensagens
-Com o Google Chat, você pode adicionar formatação básica a uma mensagem de texto, incluindo negrito, itálico e tachado, usando um pequeno subconjunto da sintaxe Markdown.
+::: tip Formato de Mensajes
+Con Google Chat, puede agregar formato básico a un mensaje de texto, incluyendo negrita, cursiva y tachado, utilizando un pequeño subconjunto de la sintaxis Markdown.
 :::
 
-[Referência](https://developers.google.com/workspace/chat/format-messages)
+[Referencia](https://developers.google.com/workspace/chat/format-messages)
 
-## Formatação
+## Formato
 
-| Formatação | Símbolo Google Chat | Exemplo Resultante |
-| :--------- | :------------------ | :----------------- |
-| Negrito    | `*PhishX*`          | **PhishX**         |
-| Itálico    | `_PhishX_`          | _PhishX_           |
-| Tachado    | `~PhishX~`          | ~~PhishX~~         |
+| Formato | Símbolo de Google Chat | Ejemplo Resultante |
+| :------ | :--------------------- | :----------------- |
+| Negrita | `*PhishX*`             | **PhishX**         |
+| Cursiva | `_PhishX_`             | _PhishX_           |
+| Tachado | `~PhishX~`             | ~~PhishX~~         |

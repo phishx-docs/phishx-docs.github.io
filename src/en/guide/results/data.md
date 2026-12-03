@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Exported Data
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
@@ -12,54 +12,54 @@ tags:
 
 # Exported Data
 
-::: tip Data in numerical order or by action objective
-In the exported data we show both the objective and the numerical order of the action. For example, data_unique.1 can be equal to data_unique.training when the first stage of the campaign is of type training.
+::: tip Data by numerical order or by action objective
+In exported data, we show both the objective and the numerical order of the action. For example, data_unique.1 may be equal to data_unique.training when the first step of the campaign is of type training.
 :::
 
-When exporting data from the platform via reports or by integrating the API, the data will be exported according to the following definitions. [API](../companies/api)
+When exporting data from the platform via reports or integrating with the API, the data will be exported according to the definitions below. [API](../companies/api)
 
 Our API is documented at: [API Documentation](http://apidocs.phishx.io)
 
-::: details Want a new customized report?
+::: details Want a new ready-made, customized report?
 Talk to the Customer Success team. [Customer Success](mailto:cs@phishx.io)
 :::
 
-## About Actions
+## About actions
 
-Each new step (or action) reached by the user is logged.
-There is no single order on the platform, the actions are according to those defined in your campaign.
-By definitions of governance and compliance, only when the user actually interacts with the campaign, clicking on buttons, or sending information, for example, does he change his action.
+Each new step (or action) reached by the user is recorded.
+There is no single fixed order on the platform; actions follow the order defined in your campaign.
+By governance and compliance definitions, a user only moves to a new action when they actually interact with the campaign, such as by clicking buttons or submitting information.
 
-To consult the details of the main actions: [Actions](actions)
+To view details of the main actions: [Actions](actions)
 
 ## Total vs. Unique
 
-| Type                                               | Description                                                                                                                                                |
-| :------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <b>Total</b> <br> <small>(data.X)</small>          | Good for knowing how many times a person has done that action. Total Calculation. Ideal for analyzing distribution lists or multiple accesses per contact. |
-| <b>Unique</b> <br> <small>(data_unique.X )</small> | Good to know if the person did the action or not. Single Calculation. Ideal to add the amount of people. It is the default for the platform.               |
+| Type                                               | Description                                                                                                                                                   |
+| :------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| <b>Total</b> <br> <small>(data.X)</small>          | Useful for knowing how many times a person performed that action. Total calculation. Ideal for analyzing distribution lists or multiple accesses per contact. |
+| <b>Unique</b> <br> <small>(data_unique.X)</small> | Useful for knowing whether the person performed the action or not. Unique calculation. Ideal for counting the number of people. This is the platform default. |
 
-## Order of Major Actions
+## Order of Main Actions
 
-| Actions                                                                             | Totals                     | Unique                                   |
-| :---------------------------------------------------------------------------------- | :------------------------- | :--------------------------------------- |
-| <b>Sent</b>                                                                         | data.sent                  | data_unique.sent                         |
-| <b>Opened</b> <br> <small>(Traditional)</small>                                     | data.open_mail             | data_unique.open_mail                    |
-| <b>Clicked</b> <br> <small>(Conversion or Main Activity)</small>                    | data.1                     | data_unique.1                            |
-| <b>Interaction</b> <br> <small>(Opened or Clicked)</small>                          | data.open_mail <br> data.1 | data_unique.open_mail <br> data_unique.1 |
-| <b>Second Activity</b> <br> <small>(Finished Main Activity)</small>                 | data.2                     | data_unique.2                            |
-| <b>Other Activities</b> <br> <small>(...)</small>                                   | data.X                     | data_unique.X                            |
-| <b>Finished all Activities</b> <br> <small>(and redirected to default site)</small> | data.last                  | data_unique.last                         |
+| Actions                                                                                         | Totals                     | Unique                                   |
+| :---------------------------------------------------------------------------------------------- | :------------------------- | :--------------------------------------- |
+| <b>Sent</b>                                                                                     | data.sent                  | data_unique.sent                         |
+| <b>Open</b> <br> <small>(Traditional)</small>                                                   | data.open_mail             | data_unique.open_mail                    |
+| <b>Click</b> <br> <small>(Conversion or Main Activity)</small>                                  | data.1                     | data_unique.1                            |
+| <b>Interaction</b> <br> <small>(Open or Click)</small>                                          | data.open_mail <br> data.1 | data_unique.open_mail <br> data_unique.1 |
+| <b>Second Activity</b> <br> <small>(Completed Main Activity)</small>                            | data.2                     | data_unique.2                            |
+| <b>Other Activities</b> <br> <small>(...)</small>                                               | data.X                     | data_unique.X                            |
+| <b>Completed All Activities</b> <br> <small>(and was redirected to the default website)</small> | data.last                  | data_unique.last                         |
 
-## Key Metrics
+## Main Metrics
 
-| Métrica                                                        | Descrição                                                                                                                                                                                                                         |
-| :------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <b>Interactions</b> <br> <small>(Opened / Sent)</small>        | Secondary metric to measure the interest / reading rate of the target audience for the topic.                                                                                                                                     |
-| <b>Conversions</b> <br> <small>(Clicked / Opened)</small>      | Main metric to measure the conversion / click rate of the target audience by the theme.                                                                                                                                           |
-| <b>Finishes</b> <br> <small>(Finished / Main Activity)</small> | Optional metric to measure the rate of completion of the main activity by the target audience. The main activity may be different for each campaign. Examples: Finish Training, Answer the Questionnaire, Accept the Policy, etc. |
+| Metric                                                         | Description                                                                                                                                                                                                       |
+| :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <b>Interactions</b> <br> <small>(Opens / Sent)</small>         | Secondary metric to measure the target audience's interest/read rate for the topic.                                                                                                                               |
+| <b>Conversions</b> <br> <small>(Clicks / Opens)</small>        | Primary metric to measure the target audience's conversion/click rate for the topic.                                                                                                                              |
+| <b>Completions</b> <br> <small>(Completed / Main Step)</small> | Optional metric to measure the target audience's completion rate for the main activity. The main activity can vary by campaign. Examples: Completing the Training, Answering the Quiz, Accepting the Policy, etc. |
 
-## Main Objectives of Actions
+## Main Action Objectives
 
 | Objectives            | Totals              | Unique                     |
 | :-------------------- | :------------------ | :------------------------- |
@@ -71,33 +71,33 @@ To consult the details of the main actions: [Actions](actions)
 | <b>Policy</b>         | data.policy         | data_unique.policy         |
 | <b>Redirection</b>    | data.redirection    | data_unique.redirection    |
 
-## Top Examples of Campaign Templates
+## Main Campaign Template Examples
 
-### Message -> Opening -> Redirection
+### Message -> Open -> Redirection
 
-| Beginning          | End      | Totals                       | Unique                                     |
-| :----------------- | :------- | :--------------------------- | :----------------------------------------- |
-| <b>Sent</b>        |          | data.sent                    | data_unique.sent                           |
-| <b>Opened</b>      | Sent     | data.interaction             | data_unique.interaction                    |
-| <b>Redirection</b> | Abertura | data.1 <br> data.redirection | data_unique.1 <br> data_unique.redirection |
+| Start              | End  | Totals                       | Unique                                     |
+| :----------------- | :--- | :--------------------------- | :----------------------------------------- |
+| <b>Sent</b>        |      | data.sent                    | data_unique.sent                           |
+| <b>Open</b>        | Sent | data.interaction             | data_unique.interaction                    |
+| <b>Redirection</b> |      | data.1 <br> data.redirection | data_unique.1 <br> data_unique.redirection |
 
-### Message -> Opening -> Training -> Opinion
+### Message -> Open -> Training -> Feedback
 
-| Beginning       | End      | Totals                    | Unique                                  |
+| Start           | End      | Totals                    | Unique                                  |
 | :-------------- | :------- | :------------------------ | :-------------------------------------- |
 | <b>Sent</b>     |          | data.sent                 | data_unique.sent                        |
-| <b>Opened</b>   | Sent     | data.interaction          | data_unique.interaction                 |
-| <b>Training</b> | Opened   | data.1 <br> data.training | data_unique.1 <br> data_unique.training |
-| <b>Opinion</b>  | Training | data.2 <br> data.closure  | data_unique.2 <br> data_unique.closure  |
-| <b>Last</b>     | Opinion  | data.last                 | data_unique.last                        |
+| <b>Open</b>     | Sent     | data.interaction          | data_unique.interaction                 |
+| <b>Training</b> | Open     | data.1 <br> data.training | data_unique.1 <br> data_unique.training |
+| <b>Feedback</b> | Training | data.2 <br> data.closure  | data_unique.2 <br> data_unique.closure  |
+| <b>Last</b>     | Feedback | data.last                 | data_unique.last                        |
 
-### Message -> Opening -> Web Simulation -> Training -> Opinion
+### Message -> Open -> Web Simulation -> Training -> Feedback
 
-| Beginning             | End            | Totals                          | Unique                                        |
+| Start                 | End            | Totals                          | Unique                                        |
 | :-------------------- | :------------- | :------------------------------ | :-------------------------------------------- |
 | <b>Sent</b>           |                | data.sent                       | data_unique.sent                              |
-| <b>Opened</b>         | Sent           | data.interaction                | data_unique.interaction                       |
-| <b>Web Simulation</b> | Opened         | data.1 <br> data.web_simulation | data_unique.1 <br> data_unique.web_simulation |
+| <b>Open</b>           | Sent           | data.interaction                | data_unique.interaction                       |
+| <b>Web Simulation</b> | Open           | data.1 <br> data.web_simulation | data_unique.1 <br> data_unique.web_simulation |
 | <b>Training</b>       | Web Simulation | data.2 <br> data.training       | data_unique.2 <br> data_unique.training       |
-| <b>Opinion</b>        | Training       | data.3 <br> data.closure        | data_unique.3 <br> data_unique.closure        |
-| <b>Last</b>           | Opinion        | data.last                       | data_unique.last                              |
+| <b>Feedback</b>       | Training       | data.3 <br> data.closure        | data_unique.3 <br> data_unique.closure        |
+| <b>Last</b>           | Feedback       | data.last                       | data_unique.last                              |

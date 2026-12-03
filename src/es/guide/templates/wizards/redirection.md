@@ -1,30 +1,30 @@
 ---
-title: Redireccionamiento
+title: Redirección
 tags:
-  - Modelos
+  - Plantillas
   - Editor
   - Asistentes
 ---
 
-# Redireccionamiento
+# Redirección
 
-::: tip Encaminar la persona
-Peudes encaminar la persona a otro sistema, como su intranet o página corporativa.
+::: tip Redirigir a la persona
+Puede redirigir a la persona a otro sistema, como su intranet o página corporativa.
 :::
 
-Modelos para redireccionamiento.
+Plantillas para redirección.
 
-1. Acceder al menú **Modelos** -> **Empresa**.
+1. Acceder al menú **Plantillas** -> **Empresa**.
 
    Hacer clic en **Acciones** -> **Asistente**.
 
 2. En **Nuevo Asistente**.
 
-   En **Tipo** seleccionar **Redireccionamiento**.
+   En **Tipo**, seleccionar **Redirección**.
 
-   En **Objetivo** insertar la dirección del redireccionamiento.
+   En **Destino**, ingresar la dirección de redirección.
 
-   Opcionalmente en **Verificar** probar tu modelo.
+   Opcionalmente, en **Verificar**, probar su plantilla.
 
    Hacer clic en **Enviar**.
 

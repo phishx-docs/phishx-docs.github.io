@@ -1,29 +1,29 @@
 ---
 layout: TableLayout-2-25_75
-title: Exportar
+title: Export
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Exportar
+# Export
 
-::: tip Exporte o indicador pronto ou os resultados completos
-Você pode exportar qualquer indicador pronto para vários formatos de imagens ou tabelas.<br>
-Além disso, você pode obter os resultados completos em nossos relatórios e API.<br>
-Se precisar de um formato de arquivo diferente, converse com o [Customer Success](mailto:cs@phishx.io).
+::: tip Export the ready indicator or full results
+You can export any ready indicator in various image or table formats.<br>
+In addition, you can obtain the complete results in our reports and API.<br>
+If you need a different file format, contact [Customer Success](mailto:cs@phishx.io).
 :::
 
-Como exportar os seus indicadores.
+How to export your indicators.
 
-1. Em qualquer indicador.
+1. On any indicator.
 
-   Clicar **☰**.
+   Click **☰**.
 
-2. Escolher o formato de imagem ou tabela.
+2. Choose the image or table format.
 
-   ![Exportar](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_05_kpi_export.webp)
+   ![Export](https://cdn.phishx.io/phishx-docs/images/phishx_results_dashboard_main_05_kpi_export.webp)

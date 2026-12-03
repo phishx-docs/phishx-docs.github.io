@@ -3,7 +3,7 @@ layout: TableLayout-2-25_75
 title: Summary
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
@@ -12,10 +12,10 @@ tags:
 
 # Summary
 
-Manage the results settings.
+Manage results settings.
 
-| Module                         | Description                       |
-| :----------------------------- | :-------------------------------- |
-| [Edit settings](edit_settings) | Manage company and user settings. |
+| Module                         | Description                            |
+| :----------------------------- | :------------------------------------- |
+| [Edit settings](edit_settings) | Manage your company and user settings. |
 
 ![Settings](https://cdn.phishx.io/phishx-docs/images/phishx_results_settings_01.webp)

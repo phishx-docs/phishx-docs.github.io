@@ -1,32 +1,32 @@
 ---
-title: E-mails Permitidos
+title: Email Whitelist
 tags:
-  - Requisitos
+  - Requirements
   - Google
   - Workspace
   - Gmail
 ---
 
-# Lista de e-mails permitidos
+# Email whitelist
 
-## Resumo
+## Summary
 
-1. Adicionar nossa lista atual de IPs na sua **Lista de e-mails permitidos**: [IPs](../ips.html#separado-por-virgulas)
+1. Add our current list of IPs to your **Email whitelist**: [IPs](../ips.html#separated-by-commas)
 
-## Configurações
+## Settings
 
-1. Ir para **Spam, phishing e malware**.
+1. Go to **Spam, phishing and malware**.
 
-   [Spam, phishing e malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
+   [Spam, phishing and malware](https://admin.google.com/u/0/ac/apps/gmail/spam)
 
-   ![Spam, phishing e malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_005.png)
+   ![Spam, phishing and malware](https://cdn.phishx.io/phishx-docs/images/google_workplace_005.png)
 
-2. Editar **Lista de e-mails permitidos**.
+2. Edit **Email whitelist**.
 
-   [Referência](https://support.google.com/a/answer/60751)
+   [Reference](https://support.google.com/a/answer/60751)
 
-3. Adicionar nossa lista atual de IPs: [IPs](../ips.html#separado-por-virgulas)
+3. Add our current list of IPs: [IPs](../ips.html#separated-by-commas)
 
-   ![Lista de e-mails permitidos](https://cdn.phishx.io/phishx-docs/images/google_workplace_006.png)
+   ![Email whitelist](https://cdn.phishx.io/phishx-docs/images/google_workplace_006.png)
 
-4. Clicar **Salvar**.
+4. Click **Save**.

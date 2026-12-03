@@ -2,24 +2,24 @@
 layout: TableLayout-2-25_75
 title: Google Chat
 tags:
-  - Integrações
+  - Integrations
   - Google
   - Chat
 ---
 
 # Google Chat
 
-::: tip Consumo de Assinatura da Google
-Cada usuário cadastrado consome uma assinatura válida do seu contrato com a Google. Usuários podem ser reais, criados para canais de comunicações específicos, como segurança ou privacidade, ou temporários.
+::: tip Google Subscription Consumption
+Each registered user consumes a valid license from your Google contract. Users can be real, created for specific communication channels such as security or privacy, or temporary.
 :::
 
-## Configurações
+## Settings
 
-| Método                      | Descrição                          |
-| :-------------------------- | :--------------------------------- |
-| [Google Workspace](tenant/) | Configurações do Google Workspace. |
-| [Usuário](user/)            | Configurações dos Usuários.        |
-| [Mensagem](message/)        | Envio de mensagens de teste.       |
-| [Formatação](syntax/)       | Formatação de mensages.            |
+| Method                      | Description                |
+| :-------------------------- | :------------------------- |
+| [Google Workspace](tenant/) | Google Workspace settings. |
+| [User](user/)               | User settings.             |
+| [Message](message/)         | Sending test messages.     |
+| [Formatting](syntax/)       | Message formatting.        |
 
 <br>

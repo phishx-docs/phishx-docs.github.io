@@ -7,25 +7,25 @@ tags:
 
 ## Editar mensaje
 
-::: tip Reenvia tus mensajes
-Puedes reenviar cualquier mensaje si es necesario.
+::: tip Reenvíe sus mensajes
+Puede reenviar cualquier mensaje si es necesario.
 :::
 
-1. Acceder al menú **Campañas** -> **Mensajes**.
+1. Acceda al menú **Campañas** -> **Mensajes**.
 
-2. En el menú de **Mensaje**.
+2. En el menú del **Mensaje**.
 
-   Hacer clic en **Editar**.
+   Haga clic en **Editar**.
 
 3. En **Editar Mensaje**.
 
-   En **Status** cambiar el estado para **Programado**.
+   En **Estado**, cambie el estado a **Programado**.
 
-   Opcionalmente en **Fecha** cambiar a la nueva hora global **UTC**.
+   Opcionalmente, en **Fecha**, cambie al nuevo horario global **UTC**.
 
-   Opcionalmente en **Errores** reiniciar el valor.
+   Opcionalmente, en **Errores**, restablezca el valor a cero.
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Editar Mensaje](https://cdn.phishx.io/phishx-docs/images/phishx_campaigns_campaigns_message_edit_01.webp)
 

@@ -3,44 +3,44 @@ title: Agregar contactos
 tags:
   - Personas
   - Listas
-  - Objetos
+  - Objetivos
   - Contactos
 ---
 
 # Agregar contactos
 
 ::: tip Muchos contactos
-Si vas a importar múltiplos contactos o atributos, te sugerimos que los importes a través de una lista en formato xlsx.
+Si va a importar múltiples contactos o atributos, le sugerimos importar mediante una lista en formato XLSX.
 :::
 
-Agrega contactos a una lista.
+Agregue contactos a una lista.
 
-1. Acceder al menú **Personas** -> **Listas**.
+1. Acceda al menú **Personas** -> **Listas**.
 
    ![Listas](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_01.webp)
 
 2. En el menú de la **Lista**.
 
-   Hacer clic en **Agregar contactos**.
+   Haga clic en **Agregar Contactos**.
 
    ![Agregar Lista](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_add_01.webp)
 
-3. Agregar cuántos contactos en **+**.
+3. Agregue la cantidad de contactos que desee en **+**.
 
 4. En cada contacto:
 
-   En **Correo electrónico** insertar un correo electrónico válido.
+   En **Correo Electrónico**, ingrese un correo electrónico válido.
 
-   Opcionalmente, en ** Teléfono ** insertar un teléfono válido.
+   Opcionalmente, en **Teléfono**, ingrese un teléfono válido.
 
    ::: details Teléfonos
-   El teléfono debe ser informado en formato internacional. (Ej: +5511951570615)
+   El teléfono debe indicarse en formato internacional. (Ej.: +5511951570615)
    :::
 
-   Opcionalmente agregar cuántos atributos adicionales por contacto en **+**.
+   Opcionalmente, agregue la cantidad de atributos adicionales por contacto que desee en **+**.
 
-   Em cada atributo insertar el **Campo** y **Valor**. (Ej: nombre: Pedro Vieira)
+   En cada atributo, ingrese el **Campo** y **Valor**. (Ej.: nombre: Pedro Vieira)
 
-   Hacer clic en **Enviar**.
+   Haga clic en **Enviar**.
 
    ![Nueva Lista](https://cdn.phishx.io/phishx-docs/images/phishx_lists_people_add_02.webp)

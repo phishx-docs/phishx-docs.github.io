@@ -2,29 +2,29 @@
 layout: TableLayout-2-25_75
 title: Microsoft Sync
 tags:
-  - Integrações
+  - Integrations
   - Microsoft
   - Azure
   - AD
   - 365
 ---
 
-# Sincronização de Contatos da Microsoft
+# Microsoft Contact Sync
 
-::: tip Configuração simplificada via Powershell
-As configurações de registro de aplicações são mais fáceis através de comandos em Powershell.
+::: tip Simplified configuration via PowerShell
+App registration settings are easier to configure using PowerShell commands.
 :::
 
-## Configurações
+## Settings
 
-1. **Converse com seu time interno** e **escolha a melhor maneira** de configurar sua **Sincronização de Contatos da Microsoft**.
+1. **Talk with your internal team** and **choose the best way** to configure your **Microsoft Contact Sync**.
 
-| Método                                   | Descrição                                        |
-| :--------------------------------------- | :----------------------------------------------- |
-| [Powershell](powershell/)                | Executar as configurações através do Powershell. |
-| [Azure](azure/)                          | Configure através do portal da Azure.            |
-| [Assistente Azure](helper/)              | Assistente para Consentimento da Azure.          |
-| [Configurações Azure](settings/)         | Gerencie as configurações na Azure.              |
-| [Configurações PhishX](settings_phishx/) | Gerencie as configurações na PhishX.             |
+| Method                              | Description                               |
+| :---------------------------------- | :---------------------------------------- |
+| [PowerShell](powershell/)           | Run the configuration through PowerShell. |
+| [Azure](azure/)                     | Configure through the Azure portal.       |
+| [Azure Helper](helper/)             | Azure Consent Helper.                     |
+| [Azure Settings](settings/)         | Manage settings in Azure.                 |
+| [PhishX Settings](settings_phishx/) | Manage settings in PhishX.                |
 
 <br>

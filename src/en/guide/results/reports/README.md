@@ -1,26 +1,26 @@
 ---
 layout: TableLayout-2-25_75
-title: Resumo
+title: Summary
 tags:
   - Results
-  - Panels
+  - Dashboards
   - Indicators
   - Reports
   - Events
   - Export
 ---
 
-# Resumo
+# Summary
 
-Gerenciar e exportar os resultados em relatórios.
+Manage and export results in reports.
 
-| Módulo                            | Descrição                                                 |
-| :-------------------------------- | :-------------------------------------------------------- |
-| [Tipos de relatórios](types)      | Relatórios com dados específicos para sua análise.        |
-| [Formatos de relatórios](formats) | Vários formatos de relatórios para facilitar sua análise. |
-| [Relatórios globais](global)      | Como exportar um relatório global disponível.             |
-| [Relatórios da empresa](company)  | Como criar um relatório específico para a sua empresa.    |
-| [Armazenamento](storage)          | Gerenciar arquivos de seus relatórios.                    |
-| [Resultados](results)             | Descrição das principais informações em seu relatório.    |
+| Module                     | Description                                          |
+| :------------------------- | :--------------------------------------------------- |
+| [Report types](types)      | Reports with specific data for your analysis.        |
+| [Report formats](formats)  | Multiple report formats to facilitate your analysis. |
+| [Global reports](global)   | How to export an available global report.            |
+| [Company reports](company) | How to create a specific report for your company.    |
+| [Storage](storage)         | Manage your report files.                            |
+| [Results](results)         | Description of the main information in your report.  |
 
-![Relatórios](https://cdn.phishx.io/phishx-docs/images/phishx_results_menu_03_reports.webp)
+![Reports](https://cdn.phishx.io/phishx-docs/images/phishx_results_menu_03_reports.webp)
