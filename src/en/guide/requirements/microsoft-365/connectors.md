@@ -45,6 +45,8 @@ Sending via Connectors is optional for when it is not possible to configure the 
 
 5. Under **Authenticating sent email**, select **By verifying that the sender domain matches one of the following domains**. Add our list of Domains: [Domains](../domains.html#separated-by-lines).
 
+   **Recommended:** select instead **By verifying that the IP address of the sending server matches** and add `34.95.160.116` and `34.95.230.108`, PhishX's fixed sending IPs: a sender domain can be forged, the IP cannot. The domain option above still works. More: [Email delivery](../email_delivery.md#microsoft-365).
+
    Click **Next**.
 
    ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_004.png)
@@ -67,7 +69,9 @@ Sending via Connectors is optional for when it is not possible to configure the 
 
    ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_007.png)
 
-9. Access the new **Microsoft Defender**.
+9. **Only if your domain's MX record does not point to Microsoft 365** (for example, an email gateway in front of Microsoft 365). If your MX points to Microsoft 365, skip this step: Enhanced Filtering is not needed and can make Microsoft evaluate the wrong IP. Never add PhishX's IPs to the IPs to skip. More: [Email delivery](../email_delivery.md#microsoft-365).
+
+   Access the new **Microsoft Defender**.
 
    Go to **Email & Collaboration** -> **Policy & Rules**.
 

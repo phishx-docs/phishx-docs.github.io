@@ -45,6 +45,8 @@ El envío mediante Conectores es opcional cuando no es posible configurar las ca
 
 5. En **Autenticando correo electrónico enviado**, seleccione **Comprobar que el dominio de envío coincide con uno de los siguientes dominios**. Agregue nuestra lista de Dominios: [Dominios](../domains.html#separado-por-lineas).
 
+   **Recomendado:** seleccione en su lugar **Comprobar que la dirección IP del servidor de envío coincide** y agregue `34.95.160.116` y `34.95.230.108`, las IPs fijas de envío de PhishX: un dominio de envío se puede falsificar, la IP no. La opción por dominio de arriba sigue funcionando. Más: [Entrega de Correo Electrónico](../email_delivery.md#microsoft-365).
+
    Haga clic en **Siguiente**.
 
    ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_004.png)
@@ -67,7 +69,9 @@ El envío mediante Conectores es opcional cuando no es posible configurar las ca
 
    ![Exchange Admin Center](https://cdn.phishx.io/phishx-docs/images/microsoft_exchange_connectors_007.png)
 
-9. Acceda al nuevo **Microsoft Defender**.
+9. **Solo si el registro MX de su dominio no apunta a Microsoft 365** (por ejemplo, una puerta de enlace de correo delante de Microsoft 365). Si su MX apunta a Microsoft 365, omita este paso: el Filtrado mejorado no es necesario y puede hacer que Microsoft evalúe la IP equivocada. Nunca agregue las IPs de PhishX a las IPs que se omiten. Más: [Entrega de Correo Electrónico](../email_delivery.md#microsoft-365).
+
+   Acceda al nuevo **Microsoft Defender**.
 
    Vaya a **Email & Collaboration** -> **Policy & Rules**.
 

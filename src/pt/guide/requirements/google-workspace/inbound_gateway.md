@@ -9,6 +9,10 @@ tags:
 
 # Gateways de Entrada
 
+::: warning Use uma das duas
+Use **ou** o gateway de entrada **ou** a [lista de e-mails permitidos](./e-mail_whitelist.md), não as duas: o Google ignora a lista de permitidos para um IP que também é gateway de entrada. O gateway de entrada é o recomendado. Por que e como: [Entrega de E-mail](../email_delivery.md#google-workspace).
+:::
+
 ## Resumo
 
 1. Adicionar nossa lista atual de IPs na sua **Lista de Gateways de Entrada**: [IPs](../ips.html#separado-por-virgulas)

@@ -9,6 +9,10 @@ tags:
 
 # Email whitelist
 
+::: warning Use one of the two
+Use **either** this allowlist **or** the [inbound gateway](./inbound_gateway.md), not both: Google ignores the allowlist for an IP that is also an inbound gateway. The inbound gateway is the recommended one. Why and how: [Email delivery](../email_delivery.md#google-workspace).
+:::
+
 ## Summary
 
 1. Add our current list of IPs to your **Email whitelist**: [IPs](../ips.html#separated-by-commas)

@@ -107,6 +107,7 @@ function config_locales(locale, extra) {
               `/${locale}/${dir_guide}/${dir_requirements}/`,
               `/${locale}/${dir_guide}/${dir_requirements}/domains`,
               `/${locale}/${dir_guide}/${dir_requirements}/ips`,
+              `/${locale}/${dir_guide}/${dir_requirements}/email_delivery`,
               `/${locale}/${dir_guide}/${dir_requirements}/communications`,
               `/${locale}/${dir_guide}/${dir_requirements}/certificates`,
             ],

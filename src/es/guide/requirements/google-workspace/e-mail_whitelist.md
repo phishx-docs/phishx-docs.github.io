@@ -9,6 +9,10 @@ tags:
 
 # Lista de correos electrónicos permitidos
 
+::: warning Use una de las dos
+Use **o bien** esta lista de permitidos **o bien** la [puerta de enlace de entrada](./inbound_gateway.md), no ambas: Google ignora la lista de permitidos para una IP que también es puerta de enlace de entrada. La puerta de enlace de entrada es la recomendada. Por qué y cómo: [Entrega de Correo Electrónico](../email_delivery.md#google-workspace).
+:::
+
 ## Resumen
 
 1. Agregue nuestra lista actual de IPs a su **Lista de correos electrónicos permitidos**: [IPs](../ips.html#separado-por-comas)
