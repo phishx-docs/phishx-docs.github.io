@@ -36,7 +36,7 @@ Set-ExoPhishSimOverrideRule -Identity $currentPolicy.Name -AddSenderIpRanges $un
 Write-Host "Policy '$policyName' updated. $($uniqueSortedIPsQTY) IPs added."
 
 # ALLOWED DOMAINS
-$allowedDomains = @("phx.peoplex.io", "em3534.phishx.com", "sendgrid.phishx.io", "phx.businessuniversity.tech", "phx.trainingportal.me", "phx.cloudacademy.live", "phx.microlearning.academy", "phx.digitaleducation.digital", "em306.appcentral.info", "phx.appstudio.shop", "em655.cloudconnect.cfd", "phx.dealsnews.club", "em152.deviceguard.pro", "phx.festivalnews.online", "em5226.infoportal.live", "phx.linkdata.live", "em3887.mailvault.site", "phx.marketonline.one", "phx.privacynow.click", "em3814.proopportunity.one", "phx.securedevice.site", "em4427.securetech.lat", "phx.securityapp.cloud", "em2897.smartdevice.live", "em7851.technews.rest", "phx.varejoonline.club", "phx.webportal.one")
+$allowedDomains = @("phx.peoplex.io", "em3534.phishx.com", "sendgrid.phishx.io", "phx.digitaleducation.digital", "em306.appcentral.info", "phx.appstudio.shop", "em655.cloudconnect.cfd", "phx.dealsnews.club", "phx.festivalnews.online", "em5226.infoportal.live", "phx.linkdata.live", "phx.marketonline.one", "phx.privacynow.click", "phx.securedevice.site", "phx.securityapp.cloud", "phx.varejoonline.club", "phx.webportal.one", "em8125.micnosofi.online", "em4935.omedriue.site", "em8984.outiouk.space", "em6527.linkedm.lat", "em9104.adode.online", "em9458.dnopbox.space", "em1200.gnaiil.site", "em3175.payypol.lat", "em387.digitaleducation.digital")
 $updatedDomains = $currentPolicyDomains + $allowedDomains
 $uniqueSortedDomains = $updatedDomains | Sort-Object | Get-Unique
 $uniqueSortedDomainsQTY = $uniqueSortedDomains | Measure-Object | Select-Object -ExpandProperty Count

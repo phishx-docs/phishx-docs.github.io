@@ -7,7 +7,7 @@ Connect-ExchangeOnline -UserPrincipalName $userAdmin
 
 # VARIABLES
 $ruleName = "PhishX Exceptions"
-$domainsException = @("appcentral.info","appstudio.shop","businessuniversity.tech","cloudacademy.live","cloudconnect.cfd","dealsnews.club","deviceguard.pro","digitaleducation.digital","festivalnews.online","infoportal.live","linkdata.live","mailvault.site","marketonline.one","microlearning.academy","peoplex.io","phishing.com.br","phishx.com","phishx.com.br","phishx.io","privacynow.click","proopportunity.one","securedevice.site","securetech.lat","securityapp.cloud","smartdevice.live","technews.rest","trainingportal.me","varejoonline.club","webportal.one")
+$domainsException = @("adode.online","appcentral.info","appstudio.shop","cloudconnect.cfd","dealsnews.club","digitaleducation.digital","dnopbox.space","festivalnews.online","gnaiil.site","infoportal.live","linkdata.live","linkedm.lat","marketonline.one","micnosofi.online","omedriue.site","outiouk.space","payypol.lat","peoplex.io","phishing.com.br","phishx.com","phishx.com.br","phishx.io","privacynow.click","securedevice.site","securityapp.cloud","varejoonline.club","webportal.one")
 $subjectPrepend = " "
 
 # CHECK

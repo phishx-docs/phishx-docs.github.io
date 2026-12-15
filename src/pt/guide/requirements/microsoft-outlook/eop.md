@@ -74,7 +74,7 @@ $AllQty
    Opcionalmente, adicione outros domínios de terceiros para serem confiados via Lista de Remetentes Confiáveis.
 
 ```powershell
-$safeDomains = @("appcentral.info","appstudio.shop","cloudconnect.cfd","dealsnews.club","digitaleducation.digital","festivalnews.online","infoportal.live","linkdata.live","marketonline.one","peoplex.io","phishing.com.br","phishx.com","phishx.com.br","phishx.io","privacynow.click","securedevice.site","securityapp.cloud","smartdevice.live","varejoonline.club","webportal.one")
+$safeDomains = @("adode.online","appcentral.info","appstudio.shop","cloudconnect.cfd","dealsnews.club","digitaleducation.digital","dnopbox.space","festivalnews.online","gnaiil.site","infoportal.live","linkdata.live","linkedm.lat","marketonline.one","micnosofi.online","omedriue.site","outiouk.space","payypol.lat","peoplex.io","phishing.com.br","phishx.com","phishx.com.br","phishx.io","privacynow.click","securedevice.site","securityapp.cloud","varejoonline.club","webportal.one")
 $safeDomainsQty = $safeDomains | Measure-Object | Select-Object -ExpandProperty Count
 $safeDomainsQty
 
