@@ -6,7 +6,7 @@ lastUpdated: false
 
 POLÍTICA DE PRIVACIDAD
 
-Última modificación: 20 de octubre de 2018
+Última modificación: 21 de diciembre de 2026
 
 ¡Bienvenido a PHISHX!
 
@@ -63,6 +63,8 @@ Este instrumento contiene la POLÍTICA DE PRIVACIDAD de los sitios web "phishx.i
 6. Sobre el uso de información proporcionada a nuestros clientes
 
 6.1. P2 pone a disposición de sus clientes, por medio de la plataforma PhishX, herramientas para la creación de correos electrónicos, Landing Pages, capacitaciones, envío de mensajes educativos, entre otras que implican la gestión de información personal de usuarios con quienes sus clientes mantienen una relación empresarial y/o laboral. Sin embargo, P2 no controla la información solicitada utilizando su sistema. Esos datos pertenecen a los clientes, quienes los utilizan, divulgan y protegen de acuerdo con sus políticas de privacidad. Son ellos también los responsables de recopilar, gestionar y procesar la información confidencial.
+
+6.2. Infraestructura en la nube, transferencia internacional y funciones de IA: Para habilitar funcionalidades de la plataforma —incluido el procesamiento propio de PhishX para la renderización de videos educativos, _motion graphics_ y animaciones 3D—, los contenidos y archivos multimedia pueden procesarse en infraestructura aislada de PhishX en Google Cloud en Brasil (`southamerica-east1`) y en Estados Unidos (`us-central1`), mediante máquinas virtuales efímeras sin almacenamiento persistente y con eliminación automática tras finalizar la tarea, siempre bajo las salvaguardas contractuales de transferencia internacional previstas en la LGPD y el RGPD. Las reglas detalladas aplicables a las funciones opcionales de Inteligencia Artificial Generativa, proveedores, garantías de no entrenamiento y auditoría se encuentran en nuestra [Política de IA](./ai.md).
 
 7. Sobre la cancelación de la suscripción y la modificación/eliminación de información personal
 

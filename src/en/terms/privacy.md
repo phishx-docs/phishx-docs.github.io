@@ -6,7 +6,7 @@ lastUpdated: false
 
 PRIVACY POLICY
 
-Last modified: October 20, 2018
+Last modified: December 21, 2026
 
 Welcome to PHISHX!
 
@@ -63,6 +63,8 @@ This instrument contains the PRIVACY POLICY of the websites "phishx.io", "www.ph
 6. About the use of information provided to our clients
 
 6.1. Through the PhishX platform, P2 provides its clients with tools for creating emails, Landing Pages, training courses, sending educational messages, among others that involve managing personal information of users with whom its clients maintain a business and/or employment relationship. However, P2 does not control the information requested using its system. This data belongs to the clients, who use, disclose, and protect it in accordance with their privacy policies. They are also responsible for collecting, managing, and processing confidential information.
+
+6.2. Cloud infrastructure, international transfer, and AI features: To deliver platform capabilities — including PhishX's own processing for rendering educational videos, motion graphics, and 3D animations — media assets and content may be processed on isolated PhishX infrastructure on Google Cloud in Brazil (`southamerica-east1`) and in the United States (`us-central1`), using ephemeral virtual machines with no persistent storage and automatic deletion upon task completion, under the international transfer safeguards provided by LGPD and GDPR. Detailed rules covering optional Generative AI features, providers, non-training guarantees, and auditing are set out in our [AI Policy](./ai.md).
 
 7. About unsubscribing and changing/deleting personal information
 
