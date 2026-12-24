@@ -10,9 +10,8 @@ tags:
 # Entrega de Correo Electrónico
 
 ::: tip Consejo
-Actualización: 20261212. PhishX envía correos desde **IPs fijas y exclusivas**. Incluya **todas** las IPs de correo
-de la página [IPs](/es/guide/requirements/ips#proveedores-de-correo-electronico) en su configuración, incluidas las dos
-nuevas IPs de envío directo.
+Actualización: 20261224. PhishX envía correos desde **IPs fijas y exclusivas**. Incluya **todas** las 10 IPs de correo
+de la página [IPs](/es/guide/requirements/ips#proveedores-de-correo-electronico) en su configuración, incluidas las dos IPs de envío directo (`34.95.160.116`, `34.95.230.108`) y las dos IPs dedicadas de **PhishX MTA** (`35.247.220.234`, `35.199.92.221`, con PTR/FCrDNS `mta1.phishx.io` y `mta2.phishx.io`).
 :::
 
 ## Resumen
@@ -29,11 +28,11 @@ nuevas IPs de envío directo.
 
 | Destino                                                                                | Cómo llega el mensaje                                                                         | IPs de origen                     |
 | :------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------- | :-------------------------------- |
-| Envío directo (Microsoft 365 y Google Workspace, cuando está activado para su empresa) | Directo al Microsoft 365 o al Google Workspace de su organización, puerto 25, siempre con TLS | `34.95.160.116` y `34.95.230.108` |
-| Proveedor de correo (predeterminado)                                                   | A través de nuestro proveedor de correo, desde IPs exclusivas de PhishX                       | IPs del proveedor de correo       |
+| **PhishX MTA** (ruta MX tradicional, con PTR/FCrDNS dedicado y TLS 1.3 PQC)            | Ruta MX estándar de su organización (SEG, M365, Google, On-Prem), puerto 25 + TLS             | `35.247.220.234` (`mta1.phishx.io`) y `35.199.92.221` (`mta2.phishx.io`) |
+| **Envío directo** (Microsoft 365 y Google Workspace, cuando está activado)             | Directo al Microsoft 365 o al Google Workspace de su organización, puerto 25, siempre con TLS | `34.95.160.116` y `34.95.230.108` |
+| **Proveedor de correo** (SendGrid)                                                     | A través de nuestro proveedor de correo, desde IPs exclusivas de PhishX                       | 6 IPs SendGrid en [IPs](/es/guide/requirements/ips#proveedores-de-correo-electronico) |
 
-La forma de envío se define en la configuración de su empresa en PhishX. Los mensajes de envío directo se firman con **DKIM** del dominio del remitente y están autorizados por el **SPF** de ese dominio (las dos IPs fijas). Las IPs de envío directo son fijas: no cambian cuando se
-actualiza nuestra infraestructura.
+La forma de envío (`SendGrid`, `PhishX Direct`, `PhishX MTA` o `Hybrid`) se define en la configuración de su empresa en PhishX. Los mensajes de **PhishX MTA** salen desde hosts con **PTR/FCrDNS dedicado** (`mta1.phishx.io` / `mta2.phishx.io`), **STARTTLS** con preferencia poscuántica (`X25519MLKEM768`), **DKIM** firmado en el dominio remitente y **SPF alineado** (`bounces.<dominio>` para dominios PhishX o `pxm.<dominio>` mediante 3 registros CNAME para dominios propios). Todas las IPs de envío son fijas.
 
 ::: warning Atención
 Si su organización permitía las IPs antiguas de envío directo de PhishX (IPs que cambiaban), reemplácelas por las dos
@@ -67,11 +66,11 @@ El portal acepta hasta **50 dominios** y **10 IPs de envío**. Nuestras IPs de c
 falta espacio, priorice los dominios usados en sus campañas.
 :::
 
-Si su política ya existe, agregue las dos IPs de envío directo con PowerShell:
+Si su política ya existe, agregue las IPs de envío directo y de PhishX MTA con PowerShell:
 
 ```powershell
 Connect-ExchangeOnline
-Get-ExoPhishSimOverrideRule | Set-ExoPhishSimOverrideRule -AddSenderIpRanges 34.95.160.116,34.95.230.108
+Get-ExoPhishSimOverrideRule | Set-ExoPhishSimOverrideRule -AddSenderIpRanges 34.95.160.116,34.95.230.108,35.247.220.234,35.199.92.221
 Get-ExoPhishSimOverrideRule | Format-List Domains,SenderIpRanges
 ```
 
@@ -90,8 +89,8 @@ su IP de origen**:
 
 1. **Flujo de correo** -> **Conectores** -> **Agregar un conector**.
 2. **Conexión desde**: **Organización asociada**.
-3. **Autenticación del correo enviado**: **Por la dirección IP del servidor de envío**, con `34.95.160.116` y
-   `34.95.230.108`.
+3. **Autenticación del correo enviado**: **Por la dirección IP del servidor de envío**, con `34.95.160.116`,
+   `34.95.230.108`, `35.247.220.234` y `35.199.92.221`.
 4. **Restricciones de seguridad**: **Rechazar mensajes de correo si no se envían mediante TLS**.
 
 Paso a paso con imágenes: [Conectores](/es/guide/requirements/microsoft-365/connectors).
@@ -102,10 +101,13 @@ Active el **Filtrado mejorado** (_Enhanced Filtering_) solo si el registro MX de
 IPs que se omiten.
 :::
 
-### 4. Puertas de enlace y firewalls propios
+### 4. Puertas de enlace (SEG: Proofpoint, Mimecast, Cisco ESA, FortiMail) y firewalls propios
 
-Si hay una puerta de enlace de correo o un firewall con lista de IPs permitidas, agregue también las dos IPs de envío
-directo.
+Si existe una puerta de enlace de correo (SEG) o un firewall delante del buzón:
+- Agregue todas las IPs de correo (incluidas `35.247.220.234` y `35.199.92.221` de PhishX MTA, y `34.95.160.116` / `34.95.230.108` para envío directo) a la **Lista de IP permitidas** y exímalas de greylisting y controles de anti-spoofing/impersonation.
+- En reglas que filtran por **Envelope-From (`MAIL FROM`)**, permita el subdominio de retorno (`bounces.<dominio>` / `*.<dominio>`, o `pxm.<su-dominio>` para dominios propios mediante 3-CNAME).
+- Configure exclusión de **reescritura de URL (URL Defense / Protection)** y **sandbox de adjuntos** para nuestras IPs/dominios, evitando falsos clics automáticos.
+- En **Microsoft 365 detrás de un SEG**, active **Enhanced Filtering for Connectors (Skip Listing)** en el conector de entrada de M365 para preservar la IP real de PhishX.
 
 ## Google Workspace
 

@@ -45,7 +45,7 @@ Sending via Connectors is optional for when it is not possible to configure the 
 
 5. Under **Authenticating sent email**, select **By verifying that the sender domain matches one of the following domains**. Add our list of Domains: [Domains](../domains.html#separated-by-lines).
 
-   **Recommended:** select instead **By verifying that the IP address of the sending server matches** and add `34.95.160.116` and `34.95.230.108`, PhishX's fixed sending IPs: a sender domain can be forged, the IP cannot. The domain option above still works. More: [Email delivery](../email_delivery.md#microsoft-365).
+   **Recommended:** select instead **By verifying that the IP address of the sending server matches** and add `34.95.160.116`, `34.95.230.108`, `35.247.220.234`, and `35.199.92.221`, PhishX's fixed sending IPs: a sender domain can be forged, the IP cannot. The domain option above still works. More: [Email delivery](../email_delivery.md#microsoft-365).
 
    Click **Next**.
 

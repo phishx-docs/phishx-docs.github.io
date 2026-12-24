@@ -45,7 +45,7 @@ El envío mediante Conectores es opcional cuando no es posible configurar las ca
 
 5. En **Autenticando correo electrónico enviado**, seleccione **Comprobar que el dominio de envío coincide con uno de los siguientes dominios**. Agregue nuestra lista de Dominios: [Dominios](../domains.html#separado-por-lineas).
 
-   **Recomendado:** seleccione en su lugar **Comprobar que la dirección IP del servidor de envío coincide** y agregue `34.95.160.116` y `34.95.230.108`, las IPs fijas de envío de PhishX: un dominio de envío se puede falsificar, la IP no. La opción por dominio de arriba sigue funcionando. Más: [Entrega de Correo Electrónico](../email_delivery.md#microsoft-365).
+   **Recomendado:** seleccione en su lugar **Comprobar que la dirección IP del servidor de envío coincide** y agregue `34.95.160.116`, `34.95.230.108`, `35.247.220.234` y `35.199.92.221`, las IPs fijas de envío de PhishX: un dominio de envío se puede falsificar, la IP no. La opción por dominio de arriba sigue funcionando. Más: [Entrega de Correo Electrónico](../email_delivery.md#microsoft-365).
 
    Haga clic en **Siguiente**.
 

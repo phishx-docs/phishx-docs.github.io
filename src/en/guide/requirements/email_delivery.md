@@ -10,8 +10,8 @@ tags:
 # Email Delivery
 
 ::: tip Tip
-Updated: 20261212. PhishX sends email from **fixed, exclusive IPs**. Add **all** the email IPs of the
-[IPs](/en/guide/requirements/ips#email-providers) page to your settings, including the two new direct-sending IPs.
+Updated: 20261224. PhishX sends email from **fixed, exclusive IPs**. Add **all** 10 email IPs of the
+[IPs](/en/guide/requirements/ips#email-providers) page to your settings, including the two direct-sending IPs (`34.95.160.116`, `34.95.230.108`) and the two dedicated **PhishX MTA** IPs (`35.247.220.234`, `35.199.92.221`, with PTR/FCrDNS `mta1.phishx.io` and `mta2.phishx.io`).
 :::
 
 ## Summary
@@ -28,11 +28,11 @@ Updated: 20261212. PhishX sends email from **fixed, exclusive IPs**. Add **all**
 
 | Destination                                                                     | How the message arrives                                                                       | Source IPs                          |
 | :------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------- | :---------------------------------- |
-| Direct send (Microsoft 365 and Google Workspace, when enabled for your company) | Straight into your organization's Microsoft 365 or Google Workspace, port 25, always with TLS | `34.95.160.116` and `34.95.230.108` |
-| Email provider (default)                                                        | Through our email provider, from IPs exclusive to PhishX                                      | Email provider IPs                  |
+| **PhishX MTA** (traditional MX path, dedicated PTR/FCrDNS & TLS 1.3 PQC)        | Standard MX route of your organization (SEG, M365, Google, On-Prem), port 25 + TLS            | `35.247.220.234` (`mta1.phishx.io`) and `35.199.92.221` (`mta2.phishx.io`) |
+| **Direct send** (Microsoft 365 and Google Workspace, when enabled)              | Straight into your organization's Microsoft 365 or Google Workspace, port 25, always with TLS | `34.95.160.116` and `34.95.230.108` |
+| **Email provider** (SendGrid)                                                   | Through our email provider, from IPs exclusive to PhishX                                      | 6 SendGrid IPs in [IPs](/en/guide/requirements/ips#email-providers) |
 
-The sending method is set in your company's configuration at PhishX. Direct-send messages are signed with **DKIM** of the sender's domain and authorized by that domain's **SPF** (the two fixed IPs). The direct-sending IPs are fixed: they do not change
-when our infrastructure is updated.
+The sending method (`SendGrid`, `PhishX Direct`, `PhishX MTA`, or `Hybrid`) is set in your company's configuration at PhishX. **PhishX MTA** messages leave from dedicated **PTR/FCrDNS** hosts (`mta1.phishx.io` / `mta2.phishx.io`) with post-quantum preferred **STARTTLS** (`X25519MLKEM768`), **DKIM** signed for the sender domain, and **aligned SPF** (`bounces.<domain>` for PhishX domains or `pxm.<domain>` via 3 CNAME records for custom client domains). All sending IPs are fixed.
 
 ::: warning Attention
 If your organization allowed PhishX's old direct-sending IPs (IPs that used to change), replace them with the two
@@ -65,11 +65,11 @@ The portal accepts up to **50 domains** and **10 sending IPs**. Our email IPs fi
 of room, prioritize the domains used in your campaigns.
 :::
 
-If your policy already exists, add the two direct-sending IPs with PowerShell:
+If your policy already exists, add the direct-sending and PhishX MTA IPs with PowerShell:
 
 ```powershell
 Connect-ExchangeOnline
-Get-ExoPhishSimOverrideRule | Set-ExoPhishSimOverrideRule -AddSenderIpRanges 34.95.160.116,34.95.230.108
+Get-ExoPhishSimOverrideRule | Set-ExoPhishSimOverrideRule -AddSenderIpRanges 34.95.160.116,34.95.230.108,35.247.220.234,35.199.92.221
 Get-ExoPhishSimOverrideRule | Format-List Domains,SenderIpRanges
 ```
 
@@ -89,7 +89,7 @@ source IP**:
 1. **Mail flow** -> **Connectors** -> **Add a connector**.
 2. **Connection from**: **Partner organization**.
 3. **Authenticating sent email**: **By verifying that the IP address of the sending server matches**, with
-   `34.95.160.116` and `34.95.230.108`.
+   `34.95.160.116`, `34.95.230.108`, `35.247.220.234`, and `35.199.92.221`.
 4. **Security restrictions**: **Reject email messages if they aren't sent over TLS**.
 
 Step by step with pictures: [Connectors](/en/guide/requirements/microsoft-365/connectors).
@@ -99,9 +99,13 @@ Turn on **Enhanced Filtering** only if your domain's MX record does **not** poin
 email gateway in front of Microsoft 365). Do not add PhishX's IPs to the list of IPs to skip.
 :::
 
-### 4. Your own gateways and firewalls
+### 4. Secure Email Gateways (Proofpoint, Mimecast, Cisco ESA, FortiMail) and firewalls
 
-If an email gateway or firewall has an IP allow list, add the two direct-sending IPs to it too.
+If an email gateway (SEG) or firewall sits in front of your mailbox provider:
+- Add all email IPs (including `35.247.220.234` and `35.199.92.221` for PhishX MTA, and `34.95.160.116` / `34.95.230.108` for direct send) to your **IP Allow / Safe List** and exempt them from greylisting and anti-spoofing/impersonation checks.
+- For rules matching **Envelope-From (`MAIL FROM`)**, allow the return-path subdomain (`bounces.<domain>` / `*.<domain>`, or `pxm.<your-domain>` for 3-CNAME custom domains).
+- Bypass **URL Rewriting / Click-Time Protection** and **Attachment Sandboxing** for our IPs/domains to prevent automated false clicks in campaign reports.
+- On **Microsoft 365 behind a SEG**, enable **Enhanced Filtering for Connectors (Skip Listing)** on the inbound M365 connector so Defender sees the real PhishX IP for Advanced Delivery.
 
 ## Google Workspace
 

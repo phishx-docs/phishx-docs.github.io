@@ -45,7 +45,7 @@ O envio via Conectores é opcional para quando não for possível configurar as 
 
 5. Em **Autenticando e-mail enviado** selecionar **Verificar se o domínio de envio corresponde a um dos seguintes domínios**. Adicionar nossa lista de Domínios: [Domínios](../domains.html#separado-por-linhas).
 
-   **Recomendado:** selecionar em vez disso **Verificar se o endereço IP do servidor de envio corresponde** e adicionar `34.95.160.116` e `34.95.230.108`, os IPs fixos de envio da PhishX: um domínio de envio pode ser falsificado, o IP não. A opção por domínio acima continua funcionando. Mais: [Entrega de E-mail](../email_delivery.md#microsoft-365).
+   **Recomendado:** selecionar em vez disso **Verificar se o endereço IP do servidor de envio corresponde** e adicionar `34.95.160.116`, `34.95.230.108`, `35.247.220.234` e `35.199.92.221`, os IPs fixos de envio da PhishX: um domínio de envio pode ser falsificado, o IP não. A opção por domínio acima continua funcionando. Mais: [Entrega de E-mail](../email_delivery.md#microsoft-365).
 
    Clicar **Próximo**.
 
