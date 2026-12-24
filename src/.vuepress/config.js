@@ -1,4 +1,5 @@
 const { description } = require('../../package');
+const helpSidebar = require('./generated_help_sidebar');
 
 function config_base_locales(extra) {
   var config = {
@@ -70,6 +71,10 @@ function config_locales(locale, extra) {
       {
         text: extra.guide,
         link: `/${locale}/${dir_guide}/`,
+      },
+      {
+        text: extra.console_nav,
+        link: `/${locale}/${dir_guide}/console/`,
       },
       {
         text: extra.terms,
@@ -168,12 +173,25 @@ function config_locales(locale, extra) {
         collapsable: true,
         sidebarDepth: 0,
         children: [
+          `/${locale}/${dir_guide}/console/ui/ui-new-interface`,
+          `/${locale}/${dir_guide}/console/ui/ui-navigation`,
+          `/${locale}/${dir_guide}/console/ui/ui-accessibility`,
+          `/${locale}/${dir_guide}/console/`,
           `/${locale}/${dir_guide}/${dir_ui}/`,
           `/${locale}/${dir_guide}/${dir_ui}/filters`,
           `/${locale}/${dir_guide}/${dir_ui}/search`,
           `/${locale}/${dir_guide}/${dir_ui}/languages`,
           `/${locale}/${dir_guide}/${dir_ui}/companies`,
           `/${locale}/${dir_guide}/${dir_ui}/logout`,
+        ],
+      },
+      {
+        title: extra.console_sidebar,
+        collapsable: true,
+        sidebarDepth: 0,
+        children: [
+          `/${locale}/${dir_guide}/console/`,
+          ...(helpSidebar[locale] || []),
         ],
       },
       {
@@ -600,6 +618,8 @@ var config_locales_en = config_locales('en', {
   lang_selectText: 'Languages',
   lang_label: 'English',
   guide: 'Guide',
+  console_nav: 'Console',
+  console_sidebar: 'Console (Screen by Screen)',
   terms: 'Terms',
   lastUpdated: 'Last Updated',
   requirements: 'Requirements',
@@ -655,6 +675,8 @@ var config_locales_es = config_locales('es', {
   lang_selectText: 'Idiomas',
   lang_label: 'Español',
   guide: 'Guía',
+  console_nav: 'Consola',
+  console_sidebar: 'Consola (Pantalla por Pantalla)',
   terms: 'Condiciones',
   lastUpdated: 'Última Actualización',
   requirements: 'Requisitos',
@@ -710,6 +732,8 @@ var config_locales_pt = config_locales('pt', {
   lang_selectText: 'Idiomas',
   lang_label: 'Português',
   guide: 'Guia',
+  console_nav: 'Console',
+  console_sidebar: 'Console (Tela a Tela)',
   terms: 'Termos',
   lastUpdated: 'Última Atualização',
   requirements: 'Requisitos',
