@@ -8,11 +8,11 @@ tags:
 
 # Dashboards de Resultados
 
-> Analise indicadores de simulações, treinamentos, certificação, evolução e risco em 15 visões interativas com filtros avançados e drill-down.
+> Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 16 visões interativas com filtros avançados e drill-down.
 
 ## O que esta página faz
 
-A página de **Dashboards** é o centro analítico do PhishX. Ela consolida taxas de entrega, abertura, cliques, envio de dados, reporte de phishing e conclusão de treinamentos em 15 visões acessíveis pelo menu lateral (`?view=`).
+A página de **Dashboards** é o centro analítico do PhishX. Ela consolida taxas de entrega, abertura, cliques, envio de dados, reporte de phishing e conclusão de treinamentos em 16 visões acessíveis pelo menu lateral (`?view=`).
 
 ## Vídeo: ação principal passo a passo
 
@@ -29,13 +29,32 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 ## Tarefas secundárias
 
-### Conhecer as 15 visões disponíveis
+### Conhecer as 16 visões disponíveis
 
-Inclui **Principal**, **Personalizado**, **Simplificado**, **Certificação**, **Ciclo**, **Pessoa**, **Gamificação**, **Benchmarking**, **Evolução**, **Entrega**, **Linha do Tempo**, **Respostas**, **Dispositivos**, **Locais** e **Segurança**.
+Inclui **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (dados processados consolidados entre as empresas do seu grupo empresarial ou parceiro, filtrados por período, objetivo e categoria e agrupáveis por subdomínio ou domínio), **Certificação**, **Ciclo**, **Pessoa**, **Gamificação**, **Benchmarking**, **Evolução**, **Entrega**, **Linha do Tempo**, **Respostas**, **Dispositivos**, **Locais** e **Segurança**.
 
 ### Exportar gráficos e dados tabulares
 
 Cada gráfico permite exportação rápida no ícone de menu no canto superior direito do widget; no drill-down você pode filtrar colunas e exportar os registros.
+
+### Personalizar visualmente qualquer painel e salvar na sua conta
+
+Clique em **Personalizar painel** no cabeçalho de qualquer visão analítica (**Principal**, **Simplificado / Detalhes**, **Certificação**, **Ciclo**, **Evolução**, **Entrega**, **Detalhes por etapa**, **Linha do Tempo**, **Respostas**, **Recorrência**, **Dispositivos**, **Locais**, **Segurança**, **Gamificação** ou **Benchmarking**) para editar o layout:
+
+1. **Combinar até 10 KPIs de múltiplos painéis:** Clique em **Adicionar KPI** para reunir indicadores de diferentes painéis e **KPIs personalizados** da empresa na mesma tela.
+2. **Reordenar, redimensionar ou remover:** Arraste o cartão pela barra superior tracejada ou pela alça de 6 pontos (ou use as setas `←` / `→` e `Espaço` + setas do teclado), alterne entre meia largura e largura total ou remova cartões.
+3. **Verificação de peso e dados processados por padrão:** O medidor verifica o peso das fontes combinadas e ativa **Dados processados** por padrão para manter o carregamento rápido.
+4. **Salvar na conta ou restaurar padrão:** Clique em **Salvar na minha conta** para abrir sua versão automaticamente nos próximos acessos, ou use **Restaurar painel tradicional** a qualquer momento para voltar ao painel original.
+
+### Modelos compartilhados (Empresa, Perfil e Parceiro) e Envios Executivos Agendados
+
+1. **Explorar e aplicar modelos:** Clique em **Modelos** no cabeçalho para consultar layouts verificados por peso publicados para sua empresa, pelo Parceiro/MSSP ou pela PhishX. Use **Aplicar na minha conta** ou **Clonar no editor**. Seu layout pessoal na conta sempre prevalece sobre o modelo padrão da empresa, e o botão **Ver painel tradicional** permite consultar a visão original a qualquer momento.
+2. **Publicar como modelo (supervisores da conta, Parceiros e Gestão):** No modo de edição visual, clique em **Publicar como modelo** para compartilhar o painel com toda a empresa (ou com empresas atendidas pelo Parceiro), restringir por perfil de acesso ou definir como modelo padrão para quem não personalizou a visão.
+3. **Agendar envio executivo (Board Digest):** Em **Ações › Envios agendados**, programe um resumo semanal ou mensal com tabela executiva de KPIs no corpo do e-mail e instantâneo do painel em **PDF A4** anexo para até 25 destinatários verificados da organização.
+
+### Drill-down completo e Gráfico Dinâmico (`Entrega`, `Principal` e `Evolução`)
+
+Clique nos indicadores de **Entrega** (enviadas, entregues, motivos e status de falha), no primeiro bloco de **Principal** (*Contatos enviados*) e nos totais gerais, do período selecionado e de grupos em **Evolução** (mantendo o clique nas barras de períodos para trocar o período em foco) para inspecionar até 50.000 registros e agrupá-los no Gráfico Dinâmico (Pivot ECharts).
 
 ### Definir qual dashboard abre por padrão
 

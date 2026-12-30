@@ -32,6 +32,10 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 Você pode revogar qualquer link imediatamente ou baixar o bundle completo na tela de visualização do pack.
 
+### Aprovar o vídeo em co-branding
+
+Um vídeo novo com os dois logos e o corte vertical dele aguardam a aprovação da sua empresa. Na tela do pack, assista e escolha **Aprovar para clientes**: antes disso, o link compartilhado não mostra o vídeo. Um vídeo já aprovado não pede aprovação de novo em outros packs.
+
 ## Dicas e boas práticas
 
 ::: tip Dica

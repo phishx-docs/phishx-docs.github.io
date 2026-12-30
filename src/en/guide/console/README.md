@@ -30,10 +30,11 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 | [Custom Dashboards](/en/guide/console/results/results-custom-dashboard) | Assemble visual dashboards combining custom KPIs, executive notes, and your company branding. |
 | [Results Infographics](/en/guide/console/results/results-custom-infographic) | Design visual infographics backed by live platform metrics to share security awareness progress. |
 | [Custom KPIs](/en/guide/console/results/results-custom-kpi) | Build, clone, or acquire tailored KPIs to reuse inside custom dashboards and infographics. |
-| [Results Dashboards](/en/guide/console/results/results-dashboards) | Analyze simulation, training, certification, evolution, and risk metrics across 15 interactive dashboard views with filters and drill-down. |
+| [Results Dashboards](/en/guide/console/results/results-dashboards) | Analyze simulation, training, certification, evolution, business group, and risk metrics across 16 interactive dashboard views with filters and drill-down. |
 | [Campaign Events](/en/guide/console/results/results-events) | Audit granular user actions, delivered messages, devices, and locations captured across campaigns. |
 | [Executive Results (AI)](/en/guide/console/results/results-executive) | Generate and view AI-assisted executive summaries to communicate human-risk posture to leadership and boards. |
 | [Reports and Exports](/en/guide/console/results/results-reports) | Configure reusable report definitions and export consolidated campaign and results data to Excel, CSV, or PDF. |
+| [Reported E-mails](/en/guide/console/results/results-triage) | The queue of the e-mails people reported with the Outlook and Gmail button, one case per message. |
 
 ## Campaigns
 
@@ -71,7 +72,7 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 | [AI Quiz](/en/guide/console/aifeatures/ai-quiz) | Generate awareness quizzes from a prompt, video, or document and fine-tune questions before publishing. |
 | [AI Subtitles](/en/guide/console/aifeatures/ai-subtitle) | Generate, translate, and review synchronized captions (.vtt/.srt) for training videos across multiple languages. |
 | [Training Video Mascots](/en/guide/console/aifeatures/ai-training-mascots) | Create and manage company presenter mascots with reusable poses and scenes for AI training videos. |
-| [AI Training Videos](/en/guide/console/aifeatures/ai-training-videos) | Produce complete awareness training videos with script, illustrated scenes, presenter mascot, voiceover, captions, and 3D animation. |
+| [AI Training Videos](/en/guide/console/aifeatures/ai-training-videos) | Produce complete animated awareness training videos (motion graphics and 3D animation) with script, illustrated scenes, presenter mascot, voiceover, and captions. |
 | [Video Remake Studio (Video to 3D Animation)](/en/guide/console/aifeatures/ai-video-remake) | Turn existing videos (MP4 or YouTube) into structured storyboards and 3D training animations. |
 | [AI Videos (Dubbing & Translation)](/en/guide/console/aifeatures/ai-videos) | Dub and localize company or global training videos into multiple languages using AI. |
 
@@ -142,6 +143,7 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 
 | Página | Resumo |
 |---|---|
+| [Ask PhishX](/en/guide/console/help/help-ask) | Ask a question about how to use the console and get an answer written by AI from the help texts, with links to the pages of your menu. |
 | [Send Feedback](/en/guide/console/help/help-feedback) | Rate your console experience and submit product improvement suggestions directly to the PhishX team. |
 | [Platform News](/en/guide/console/help/help-news) | Stay up to date with recent releases, UI enhancements, AI features, and security updates. |
 | [Terms, Privacy & AI Guidelines](/en/guide/console/help/help-terms) | Review PhishX contractual terms, privacy policy, code of ethics, and responsible AI terms. |

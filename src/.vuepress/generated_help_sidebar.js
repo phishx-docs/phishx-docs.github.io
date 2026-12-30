@@ -33,7 +33,8 @@ module.exports = {
         "/pt/guide/console/results/results-dashboards",
         "/pt/guide/console/results/results-events",
         "/pt/guide/console/results/results-executive",
-        "/pt/guide/console/results/results-reports"
+        "/pt/guide/console/results/results-reports",
+        "/pt/guide/console/results/results-triage"
       ]
     },
     {
@@ -164,9 +165,78 @@ module.exports = {
       "collapsable": true,
       "sidebarDepth": 0,
       "children": [
+        "/pt/guide/console/help/help-ask",
         "/pt/guide/console/help/help-feedback",
         "/pt/guide/console/help/help-news",
         "/pt/guide/console/help/help-terms"
+      ]
+    },
+    {
+      "title": "Nova Interface, Navegação e Acessibilidade",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/ui/my-getting-started"
+      ]
+    },
+    {
+      "title": "Autenticação e Acesso",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/auth/my-auth-login"
+      ]
+    },
+    {
+      "title": "Atividades e Treinamentos",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/activities/my-activities"
+      ]
+    },
+    {
+      "title": "Comunicações de Conscientização",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/communications/my-communications"
+      ]
+    },
+    {
+      "title": "Resultados",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/results/my-dashboards-analytics",
+        "/pt/guide/my/results/my-dashboards-personal",
+        "/pt/guide/my/results/my-dashboards-team"
+      ]
+    },
+    {
+      "title": "Políticas e Conformidade",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/policies/my-policies-employee",
+        "/pt/guide/my/policies/my-policies-team",
+        "/pt/guide/my/policies/my-policy-read"
+      ]
+    },
+    {
+      "title": "Usuários",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/users/my-profile-directory"
+      ]
+    },
+    {
+      "title": "Ajuda",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/pt/guide/my/help/my-help-support"
       ]
     }
   ],
@@ -203,7 +273,8 @@ module.exports = {
         "/en/guide/console/results/results-dashboards",
         "/en/guide/console/results/results-events",
         "/en/guide/console/results/results-executive",
-        "/en/guide/console/results/results-reports"
+        "/en/guide/console/results/results-reports",
+        "/en/guide/console/results/results-triage"
       ]
     },
     {
@@ -334,9 +405,78 @@ module.exports = {
       "collapsable": true,
       "sidebarDepth": 0,
       "children": [
+        "/en/guide/console/help/help-ask",
         "/en/guide/console/help/help-feedback",
         "/en/guide/console/help/help-news",
         "/en/guide/console/help/help-terms"
+      ]
+    },
+    {
+      "title": "New Interface, Navigation & Accessibility",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/ui/my-getting-started"
+      ]
+    },
+    {
+      "title": "Authentication & Access",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/auth/my-auth-login"
+      ]
+    },
+    {
+      "title": "Activities & Trainings",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/activities/my-activities"
+      ]
+    },
+    {
+      "title": "Awareness Communications",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/communications/my-communications"
+      ]
+    },
+    {
+      "title": "Results",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/results/my-dashboards-analytics",
+        "/en/guide/my/results/my-dashboards-personal",
+        "/en/guide/my/results/my-dashboards-team"
+      ]
+    },
+    {
+      "title": "Policies & Compliance",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/policies/my-policies-employee",
+        "/en/guide/my/policies/my-policies-team",
+        "/en/guide/my/policies/my-policy-read"
+      ]
+    },
+    {
+      "title": "Users",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/users/my-profile-directory"
+      ]
+    },
+    {
+      "title": "Help",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/en/guide/my/help/my-help-support"
       ]
     }
   ],
@@ -373,7 +513,8 @@ module.exports = {
         "/es/guide/console/results/results-dashboards",
         "/es/guide/console/results/results-events",
         "/es/guide/console/results/results-executive",
-        "/es/guide/console/results/results-reports"
+        "/es/guide/console/results/results-reports",
+        "/es/guide/console/results/results-triage"
       ]
     },
     {
@@ -504,9 +645,78 @@ module.exports = {
       "collapsable": true,
       "sidebarDepth": 0,
       "children": [
+        "/es/guide/console/help/help-ask",
         "/es/guide/console/help/help-feedback",
         "/es/guide/console/help/help-news",
         "/es/guide/console/help/help-terms"
+      ]
+    },
+    {
+      "title": "Nueva Interfaz, Navegación y Accesibilidad",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/ui/my-getting-started"
+      ]
+    },
+    {
+      "title": "Autenticación y Acceso",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/auth/my-auth-login"
+      ]
+    },
+    {
+      "title": "Actividades y Capacitaciones",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/activities/my-activities"
+      ]
+    },
+    {
+      "title": "Comunicaciones de Concientización",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/communications/my-communications"
+      ]
+    },
+    {
+      "title": "Resultados",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/results/my-dashboards-analytics",
+        "/es/guide/my/results/my-dashboards-personal",
+        "/es/guide/my/results/my-dashboards-team"
+      ]
+    },
+    {
+      "title": "Políticas y Cumplimiento",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/policies/my-policies-employee",
+        "/es/guide/my/policies/my-policies-team",
+        "/es/guide/my/policies/my-policy-read"
+      ]
+    },
+    {
+      "title": "Usuarios",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/users/my-profile-directory"
+      ]
+    },
+    {
+      "title": "Ayuda",
+      "collapsable": true,
+      "sidebarDepth": 0,
+      "children": [
+        "/es/guide/my/help/my-help-support"
       ]
     }
   ]

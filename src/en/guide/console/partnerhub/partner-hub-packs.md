@@ -32,6 +32,10 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 Revoke any share token instantly or download the complete bundle from the view page.
 
+### Approve the co-branded film
+
+A new film with both logos and its vertical clip wait for your company's approval. On the pack page, watch them and choose **Approve for customers**: until then the share link does not show the film. A film approved once needs no approval in later packs.
+
 ## Tips and best practices
 
 ::: tip Tip

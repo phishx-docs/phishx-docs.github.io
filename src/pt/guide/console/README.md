@@ -30,10 +30,11 @@ title: "Mapa Consolidado de Telas da Plataforma"
 | [Dashboards Personalizados](/pt/guide/console/results/results-custom-dashboard) | Monte painéis visuais sob medida combinando seus KPIs personalizados, textos explicativos e identidade visual da empresa. |
 | [Infográficos de Resultados](/pt/guide/console/results/results-custom-infographic) | Crie infográficos visuais com indicadores da plataforma para divulgar avanços do programa de conscientização. |
 | [KPIs Personalizados](/pt/guide/console/results/results-custom-kpi) | Crie, clone ou adquira indicadores (KPIs) sob medida para compor seus dashboards e infográficos personalizados. |
-| [Dashboards de Resultados](/pt/guide/console/results/results-dashboards) | Analise indicadores de simulações, treinamentos, certificação, evolução e risco em 15 visões interativas com filtros avançados e drill-down. |
+| [Dashboards de Resultados](/pt/guide/console/results/results-dashboards) | Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 16 visões interativas com filtros avançados e drill-down. |
 | [Eventos de Campanhas](/pt/guide/console/results/results-events) | Consulte a trilha detalhada de ações de usuários, mensagens entregues, dispositivos e localizações registradas nas campanhas. |
 | [Resultados Executivos (IA)](/pt/guide/console/results/results-executive) | Gere e visualize sínteses executivas assistidas por IA para apresentar evolução de risco humano à liderança e ao conselho. |
 | [Relatórios e Exportações](/pt/guide/console/results/results-reports) | Crie configurações de relatório reutilizáveis e exporte dados consolidados de campanhas e resultados em Excel, CSV ou PDF. |
+| [E-mails relatados](/pt/guide/console/results/results-triage) | A fila dos e-mails que as pessoas relataram pelo botão do Outlook e do Gmail, um caso por mensagem. |
 
 ## Campanhas
 
@@ -71,7 +72,7 @@ title: "Mapa Consolidado de Telas da Plataforma"
 | [Quiz com IA](/pt/guide/console/aifeatures/ai-quiz) | Gere questionários de avaliação de conhecimento a partir de um tema, vídeo ou documento e edite perguntas antes de publicar. |
 | [Legendas com IA](/pt/guide/console/aifeatures/ai-subtitle) | Gere, traduza e revise legendas sincronizadas (.vtt/.srt) para seus vídeos de treinamento em múltiplos idiomas. |
 | [Mascotes de Vídeos de Treinamento](/pt/guide/console/aifeatures/ai-training-mascots) | Crie e gerencie personagens apresentadores da sua empresa com poses e cenários reutilizáveis nos vídeos de treinamento. |
-| [Vídeos de Treinamento com IA](/pt/guide/console/aifeatures/ai-training-videos) | Crie vídeos de treinamento completos com roteiro, cenas ilustradas, mascote apresentador, narração, legendas e animação 3D. |
+| [Vídeos de Treinamento com IA](/pt/guide/console/aifeatures/ai-training-videos) | Crie vídeos de treinamento animados (motion graphics e animação 3D) completos com roteiro, cenas ilustradas, mascote apresentador, narração e legendas. |
 | [Estúdio Video Remake (Vídeo para Animação 3D)](/pt/guide/console/aifeatures/ai-video-remake) | Transforme vídeos existentes (MP4 ou YouTube) em storyboards estruturados e animações 3D prontas para treinamento. |
 | [Vídeos com IA (Dublagem e Tradução)](/pt/guide/console/aifeatures/ai-videos) | Duble e adapte vídeos de treinamento próprios ou da biblioteca global para múltiplos idiomas usando IA. |
 
@@ -142,6 +143,7 @@ title: "Mapa Consolidado de Telas da Plataforma"
 
 | Página | Resumo |
 |---|---|
+| [Pergunte ao PhishX](/pt/guide/console/help/help-ask) | Faça uma pergunta sobre como usar o console e receba uma resposta escrita por IA a partir dos textos de ajuda, com links para as páginas do seu menu. |
 | [Enviar Feedback](/pt/guide/console/help/help-feedback) | Avalie sua experiência na plataforma e envie sugestões de melhoria diretamente ao time de produto PhishX. |
 | [Novidades da Plataforma](/pt/guide/console/help/help-news) | Acompanhe lançamentos recentes, melhorias da nova interface, recursos de IA e atualizações de segurança. |
 | [Termos de Uso, Privacidade e IA](/pt/guide/console/help/help-terms) | Consulte os termos contratuais, política de privacidade, código de ética e diretrizes de uso responsável de IA da PhishX. |

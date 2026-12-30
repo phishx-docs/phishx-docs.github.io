@@ -8,11 +8,11 @@ tags:
 
 # Paneles de Resultados
 
-> Analiza indicadores de simulaciones, capacitación, certificación, evolución y riesgo en 15 vistas interactivas con filtros y drill-down.
+> Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial y riesgo en 16 vistas interactivas con filtros y drill-down.
 
 ## Qué hace esta página
 
-**Paneles** consolida métricas de entrega, apertura, clics, envío de datos, reportes de phishing y cumplimiento de capacitación en 15 vistas (`?view=`).
+**Paneles** consolida métricas de entrega, apertura, clics, envío de datos, reportes de phishing y cumplimiento de capacitación en 16 vistas (`?view=`).
 
 ## Video: acción principal paso a paso
 
@@ -29,9 +29,17 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 ## Tareas secundarias
 
-### Conocer las 15 vistas disponibles
+### Conocer las 16 vistas disponibles
 
-Disponibles: **Principal**, **Personalizado**, **Simplificado**, **Certificación**, **Ciclo**, **Persona**, **Gamificación**, **Benchmarking**, **Evolución**, **Entrega**, **Línea de tiempo**, **Respuestas**, **Dispositivos**, **Ubicaciones** y **Seguridad**.
+Disponibles: **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (indicadores procesados consolidados entre las empresas de tu grupo empresarial o socio, filtrados por fecha, objetivo y categoría y agrupables por subdominio o dominio), **Certificación**, **Ciclo**, **Persona**, **Gamificación**, **Benchmarking**, **Evolución**, **Entrega**, **Línea de tiempo**, **Respuestas**, **Dispositivos**, **Ubicaciones** y **Seguridad**.
+
+### Personalizar visualmente cualquier panel y guardar en tu cuenta
+
+Haz clic en **Personalizar panel** en el encabezado de cualquier vista analítica para combinar hasta **10 KPIs** de distintos paneles y **KPIs personalizados**, reordenarlos arrastrando la barra superior o con las flechas `←` / `→`, verificar el peso del panel con **Datos procesados** activados por defecto, **Guardar en mi cuenta** para próximas visitas o **Restaurar panel tradicional** cuando quieras volver al diseño original.
+
+### Modelos compartidos y Envíos Ejecutivos Programados (Board Digests)
+
+Haz clic en **Modelos** para explorar, aplicar o clonar diseños verificados publicados por tu empresa, tu Socio/MSSP o PhishX (los supervisores y administradores de Socio pueden publicar nuevos modelos y definirlos como predeterminados sin sobrescribir diseños personales). Desde **Acciones › Envíos programados**, configura resúmenes ejecutivos semanales o mensuales por correo electrónico con instantánea adjunta en **PDF A4**. Además, las vistas **Entrega**, el primer indicador de **Principal** (*Contactos enviados*) y los totales y grupos por período de **Evolución** cuentan con **drill-down** completo (hasta 50.000 registros) y gráfico dinámico Pivot.
 
 ### Exportar gráficos y tablas
 

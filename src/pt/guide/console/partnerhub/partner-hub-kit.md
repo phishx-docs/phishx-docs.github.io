@@ -32,6 +32,10 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 Avance para [Deal Packs](/pt/guide/console/partnerhub/partner-hub-packs) para montar um pacote sob medida para um prospect específico com link compartilhável.
 
+### Usar um vídeo da PhishX na sua empresa
+
+Em **Vídeos da PhishX para a sua empresa**, escolha a sua marca ou o co-branding. O vídeo é copiado para a sua empresa e o rascunho é gerado; aprove o rascunho na página do vídeo para gerar o final. O conteúdo e o áudio não mudam.
+
 ## Dicas e boas práticas
 
 ::: tip Dica

@@ -32,6 +32,10 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 Switch to [Deal Packs](/en/guide/console/partnerhub/partner-hub-packs) to generate a tailored prospect bundle with an expiring share link.
 
+### Use a PhishX video in your company
+
+Under **PhishX videos for your company**, choose your own brand or co-branding. The video is copied into your company and its draft is made; approve the draft on the video's page to make the final. Content and audio do not change.
+
 ## Tips and best practices
 
 ::: tip Tip

@@ -46,6 +46,15 @@ Click **Write with AI**, describe the campaign scenario or request a title/summa
 Open the in-editor **AI Images** picker to create or reuse brand-aligned visuals from [AI Images](/en/guide/console/aifeatures/ai-images).
 
 
+### Start from a pattern or add common rows
+
+An empty e-mail template of a communication or a simulation opens in the **Visual Editor** with **Start from a pattern**: the formats most used in communications or in simulations, each with a small picture. Pick one, or **Start blank**; the **Patterns** button of the editor's top bar shows the list again and asks before it replaces a template that has content. In the **Rows** tab, **Common** holds ready rows (header, content, footer) to insert or drag. The example pictures of a pattern are grey frames: replace them before saving, or the editor asks first.
+
+### Dictate paragraphs by voice directly into the editor
+
+Click **Dictate with voice** (microphone icon) in the Visual or HTML editor toolbar, speak for up to 2 minutes, and click **Stop & transcribe**. Review or edit the transcribed text, switch between **AI paragraphs** and **Original transcript** (variables such as `%name%` or `{{name}}` stay preserved), and click **Insert at cursor**. One **Undo** step removes the inserted paragraphs cleanly, and audio is discarded immediately after transcription.
+
+
 ### Clone, acquire, or publish templates
 
 Cloning or acquiring pre-fills the editor safely without modifying the original template.

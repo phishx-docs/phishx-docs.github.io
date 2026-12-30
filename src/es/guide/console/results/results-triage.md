@@ -1,0 +1,54 @@
+---
+title: "Correos reportados"
+tags:
+  - Correos reportados
+  - Triaje
+  - SOC
+---
+
+# Correos reportados
+
+> La cola de los correos que las personas reportaron con el botón de Outlook y de Gmail, un caso por mensaje.
+
+## Qué hace esta página
+
+**Correos reportados** es la cola de lo que las personas reportaron con el botón de PhishX en Outlook y en Gmail. Los reportes del mismo mensaje forman un **caso**. Nada se responde solo, y nada de un correo reportado se carga, se ejecuta ni se sigue en la página.
+
+## Video: acción principal paso a paso
+
+::: tip Paso a paso: leer un correo reportado con seguridad
+El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el 15/01/2027).
+:::
+
+## Tarea principal: leer un correo reportado con seguridad
+
+1. Abra **Cola**: los casos en espera, primero lo que lleva más tiempo.
+2. Abra un caso por su asunto.
+3. Lea **Verificación de enlaces**: una pista sobre los enlaces del mensaje, con el nivel de cada host y dominio.
+4. Lea **Mensaje**: solo el texto. Los destinos están escritos de forma que no pueden pulsarse (`hxxp`, `[.]`).
+5. Abra **Aspecto original** solo si necesita el diseño: el servidor escribe el mensaje de nuevo, sin scripts, formularios ni enlaces activos.
+
+## Tareas secundarias
+
+### Vistas
+
+**Cola** tiene los casos nuevos y los que están en análisis. **Maliciosos**, **Spam**, **Seguros** y **Archivados** tienen los cerrados, **Todos** todos los casos. **Simulaciones** lista las simulaciones de PhishX que las personas reportaron: cuentan en su campaña y nunca entran en la cola.
+
+### Filtros
+
+Filtre por asunto, nivel de la verificación de enlaces y período. **Más filtros** añade el remitente, quién reportó, el dominio de quien reportó, adjuntos y "PhishX por los encabezados".
+
+### Reportes con cuerpos diferentes
+
+Cuando los reportes de un caso no tienen el mismo cuerpo, la página lo dice: lea cada cuerpo antes de decidir.
+
+## Consejos y buenas prácticas
+
+::: tip Consejo
+"Sin alerta" en la verificación de enlaces no es "seguro": solo dice que ninguna lista conoce los enlaces.
+:::
+
+## Ver también
+
+- [Resultados del Asistente](/es/guide/console/results/results-assistant)
+- [Dashboards de resultados](/es/guide/console/results/results-dashboards)

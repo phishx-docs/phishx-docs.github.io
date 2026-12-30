@@ -46,6 +46,15 @@ Haz clic en **Redactar con IA** para generar borradores, títulos o correcciones
 Genera o reutiliza imágenes desde [Imágenes (IA)](/es/guide/console/aifeatures/ai-images) directamente en el editor.
 
 
+### Empezar por un patrón o insertar filas comunes
+
+Una plantilla de correo vacía, de comunicación o de simulación, se abre en el **Editor Visual** con **Empiece por un patrón**: los formatos más usados en comunicaciones o en simulaciones, cada uno con una pequeña imagen. Elige uno, o **Empezar en blanco**; el botón **Patrones** de la barra del editor muestra la lista de nuevo y pregunta antes de sustituir una plantilla que ya tiene contenido. En la pestaña **Rows**, **Comunes** ofrece filas listas (encabezado, contenido, pie) para insertar o arrastrar. Las imágenes de ejemplo de un patrón son recuadros grises: sustitúyelas antes de guardar, o el editor pregunta primero.
+
+### Dictar párrafos por voz directamente en el editor
+
+Haz clic en **Dictar por voz** (icono de micrófono) en la barra del Editor Visual o HTML, habla hasta 2 minutos y selecciona **Detener y transcribir**. Revisa o edita el texto, alterna entre **Párrafos IA** y **Transcripción original** (las variables como `%nombre%` o `{{name}}` se conservan) y haz clic en **Insertar en el cursor**. Un solo paso de **Deshacer** revierte la inserción y el audio se descarta inmediatamente después de transcribirse.
+
+
 ## Consejos y buenas prácticas
 
 ::: tip Consejo

@@ -8,11 +8,11 @@ tags:
 
 # Videos de Capacitación con IA
 
-> Crea videos educativos completos con guion, escenas, mascota presentadora, narración, subtítulos y animación 3D.
+> Crea videos educativos animados (motion graphics y animación 3D) completos con guion, escenas, mascota presentadora, narración y subtítulos.
 
 ## Qué hace esta página
 
-El estudio **IA › Videos de Capacitación** produce videos listos para campañas con animaciones y cortes verticales.
+El estudio **IA › Videos de Capacitación** produce videos animados, en estilo motion graphics o en animación 3D, listos para campañas, con una versión interactiva y cortes verticales.
 
 ## Video: acción principal paso a paso
 

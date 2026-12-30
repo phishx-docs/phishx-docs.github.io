@@ -31,6 +31,10 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 Descarga todos los activos desde la vista del pack.
 
+### Aprobar el video en co-branding
+
+Un video nuevo con los dos logotipos y su clip vertical esperan la aprobación de tu empresa. En la vista del pack, míralos y elige **Aprobar para clientes**: hasta entonces el enlace no muestra el video. Un video ya aprobado no pide aprobación en otros packs.
+
 ## Consejos y buenas prácticas
 
 ::: tip Consejo

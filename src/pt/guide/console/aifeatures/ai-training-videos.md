@@ -8,11 +8,11 @@ tags:
 
 # Vídeos de Treinamento com IA
 
-> Crie vídeos de treinamento completos com roteiro, cenas ilustradas, mascote apresentador, narração, legendas e animação 3D.
+> Crie vídeos de treinamento animados (motion graphics e animação 3D) completos com roteiro, cenas ilustradas, mascote apresentador, narração e legendas.
 
 ## O que esta página faz
 
-O estúdio **IA › Vídeos de Treinamento** gera vídeos educativos prontos para campanhas e portais, com suporte a reutilização, troca de marca/cores, animação interativa e cortes verticais (9:16).
+O estúdio **IA › Vídeos de Treinamento** gera vídeos educativos animados, no estilo motion graphics ou em animação 3D, prontos para campanhas e portais, com suporte a reutilização, troca de marca/cores, animação interativa e cortes verticais (9:16).
 
 ## Vídeo: ação principal passo a passo
 

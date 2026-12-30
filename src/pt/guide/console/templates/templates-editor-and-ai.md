@@ -46,6 +46,15 @@ Clique em **Redigir com IA**, descreva o tema da campanha ou peça revisão orto
 Abra o painel de **Imagens com IA** dentro do editor para gerar uma ilustração sob medida ou reutilizar uma imagem do hub [Imagens (IA)](/pt/guide/console/aifeatures/ai-images) com um clique.
 
 
+### Começar por um padrão ou inserir linhas comuns
+
+Um modelo de e-mail vazio, de comunicação ou de simulação, abre no **Editor Visual** com **Comece por um padrão**: os formatos mais usados em comunicações ou em simulações, cada um com uma pequena imagem. Escolha um, ou **Começar em branco**; o botão **Padrões** da barra do editor mostra a lista de novo e pergunta antes de substituir um modelo que já tem conteúdo. Na aba **Rows**, **Comuns** traz linhas prontas (cabeçalho, conteúdo, rodapé) para inserir ou arrastar. As imagens de exemplo de um padrão são quadros cinza: troque-as antes de salvar, ou o editor pergunta primeiro.
+
+### Ditar parágrafos por voz diretamente no editor
+
+Clique em **Ditar por voz** (ícone de microfone) na barra do Editor Visual ou HTML, fale por até 2 minutos e clique em **Parar e transcrever**. Revise ou edite o texto antes de aplicar, alterne entre **Parágrafos IA** e **Transcrição original** (variáveis como `%nome%` ou `{{name}}` são preservadas) e clique em **Inserir no cursor**. Um único passo de **Desfazer** remove os parágrafos inseridos, e o áudio é descartado imediatamente após a transcrição.
+
+
 ### Clonar, adquirir ou publicar modelos
 
 Ao abrir a tela em modo **Clonar** ou **Adquirir**, todos os campos vêm preenchidos com base no modelo original para edição segura sem sobrescrever o item de origem.

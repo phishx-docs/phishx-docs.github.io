@@ -30,6 +30,10 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 Crea paquetes personalizados en [Deal Packs](/es/guide/console/partnerhub/partner-hub-packs).
 
+### Usar un video de PhishX en tu empresa
+
+En **Videos de PhishX para su empresa**, elige tu marca o el co-branding. El video se copia en tu empresa y se genera el borrador; apruébalo en la página del video para generar el final. El contenido y el audio no cambian.
+
 ## Consejos y buenas prácticas
 
 ::: tip Consejo

@@ -30,10 +30,11 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | [Paneles Personalizados](/es/guide/console/results/results-custom-dashboard) | Diseña paneles visuales combinando KPIs personalizados, textos e identidad de tu empresa. |
 | [Infografías de Resultados](/es/guide/console/results/results-custom-infographic) | Crea infografías visuales con indicadores reales para compartir avances de concientización. |
 | [KPIs Personalizados](/es/guide/console/results/results-custom-kpi) | Crea, clona o adquiere KPIs a medida para usarlos en tus paneles e infografías personalizadas. |
-| [Paneles de Resultados](/es/guide/console/results/results-dashboards) | Analiza indicadores de simulaciones, capacitación, certificación, evolución y riesgo en 15 vistas interactivas con filtros y drill-down. |
+| [Paneles de Resultados](/es/guide/console/results/results-dashboards) | Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial y riesgo en 16 vistas interactivas con filtros y drill-down. |
 | [Eventos de Campañas](/es/guide/console/results/results-events) | Consulta el registro detallado de acciones de usuarios, mensajes, dispositivos y ubicaciones. |
 | [Resultados Ejecutivos (IA)](/es/guide/console/results/results-executive) | Genera y visualiza resúmenes ejecutivos asistidos por IA para presentar la evolución del riesgo humano a la dirección. |
 | [Informes y Exportaciones](/es/guide/console/results/results-reports) | Crea configuraciones de informes reutilizables y exporta resultados consolidados en Excel, CSV o PDF. |
+| [Correos reportados](/es/guide/console/results/results-triage) | La cola de los correos que las personas reportaron con el botón de Outlook y de Gmail, un caso por mensaje. |
 
 ## Campañas
 
@@ -71,7 +72,7 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | [Cuestionario (Quiz) con IA](/es/guide/console/aifeatures/ai-quiz) | Genera evaluaciones a partir de un tema, video o documento y edita las preguntas antes de publicar. |
 | [Subtítulos con IA](/es/guide/console/aifeatures/ai-subtitle) | Genera, traduce y revisa subtítulos sincronizados (.vtt/.srt) en múltiples idiomas. |
 | [Mascotas de Videos de Capacitación](/es/guide/console/aifeatures/ai-training-mascots) | Crea y gestiona personajes presentadores con poses y escenarios reutilizables. |
-| [Videos de Capacitación con IA](/es/guide/console/aifeatures/ai-training-videos) | Crea videos educativos completos con guion, escenas, mascota presentadora, narración, subtítulos y animación 3D. |
+| [Videos de Capacitación con IA](/es/guide/console/aifeatures/ai-training-videos) | Crea videos educativos animados (motion graphics y animación 3D) completos con guion, escenas, mascota presentadora, narración y subtítulos. |
 | [Estudio Video Remake (Video a Animación 3D)](/es/guide/console/aifeatures/ai-video-remake) | Convierte videos existentes en storyboards y animaciones 3D para capacitación. |
 | [Videos con IA (Doblaje y Traducción)](/es/guide/console/aifeatures/ai-videos) | Dobla y adapta videos de capacitación propios o globales a múltiples idiomas con IA. |
 
@@ -142,6 +143,7 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 
 | Página | Resumo |
 |---|---|
+| [Pregunte a PhishX](/es/guide/console/help/help-ask) | Haga una pregunta sobre cómo usar la consola y reciba una respuesta escrita por IA a partir de los textos de ayuda, con enlaces a las páginas de su menú. |
 | [Enviar Comentarios](/es/guide/console/help/help-feedback) | Evalúa tu experiencia y envía sugerencias directamente al equipo de producto PhishX. |
 | [Novedades de la Plataforma](/es/guide/console/help/help-news) | Consulta lanzamientos recientes, mejoras de interfaz y nuevas funciones de IA. |
 | [Términos, Privacidad e IA](/es/guide/console/help/help-terms) | Consulta contrato, privacidad, ética y lineamientos de uso responsable de IA. |
