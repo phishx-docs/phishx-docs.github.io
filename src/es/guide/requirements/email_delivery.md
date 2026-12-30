@@ -10,7 +10,7 @@ tags:
 # Entrega de Correo Electrónico
 
 ::: tip Consejo
-Actualización: 20261224. PhishX envía correos desde **IPs fijas y exclusivas**. Incluya **todas** las 10 IPs de correo
+Actualización: 20261230. PhishX envía correos desde **IPs fijas y exclusivas**. Incluya **todas** las 6 IPs de correo
 de la página [IPs](/es/guide/requirements/ips#proveedores-de-correo-electronico) en su configuración, incluidas las dos IPs de envío directo (`34.95.160.116`, `34.95.230.108`) y las dos IPs dedicadas de **PhishX MTA** (`35.247.220.234`, `35.199.92.221`, con PTR/FCrDNS `mta1.phishx.io` y `mta2.phishx.io`).
 :::
 
@@ -30,7 +30,7 @@ de la página [IPs](/es/guide/requirements/ips#proveedores-de-correo-electronico
 | :------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------- | :-------------------------------- |
 | **PhishX MTA** (ruta MX tradicional, con PTR/FCrDNS dedicado y TLS 1.3 PQC)            | Ruta MX estándar de su organización (SEG, M365, Google, On-Prem), puerto 25 + TLS             | `35.247.220.234` (`mta1.phishx.io`) y `35.199.92.221` (`mta2.phishx.io`) |
 | **Envío directo** (Microsoft 365 y Google Workspace, cuando está activado)             | Directo al Microsoft 365 o al Google Workspace de su organización, puerto 25, siempre con TLS | `34.95.160.116` y `34.95.230.108` |
-| **Proveedor de correo** (SendGrid)                                                     | A través de nuestro proveedor de correo, desde IPs exclusivas de PhishX                       | 6 IPs SendGrid en [IPs](/es/guide/requirements/ips#proveedores-de-correo-electronico) |
+| **Proveedor de correo** (SendGrid)                                                     | A través de nuestro proveedor de correo, desde IPs exclusivas de PhishX                       | 2 IPs SendGrid (`168.245.39.85` y `149.72.191.22`) en [IPs](/es/guide/requirements/ips#proveedores-de-correo-electronico) |
 
 La forma de envío (`SendGrid`, `PhishX Direct`, `PhishX MTA` o `Hybrid`) se define en la configuración de su empresa en PhishX. Los mensajes de **PhishX MTA** salen desde hosts con **PTR/FCrDNS dedicado** (`mta1.phishx.io` / `mta2.phishx.io`), **STARTTLS** con preferencia poscuántica (`X25519MLKEM768`), **DKIM** firmado en el dominio remitente y **SPF alineado** (`bounces.<dominio>` para dominios PhishX o `pxm.<dominio>` mediante 3 registros CNAME para dominios propios). Todas las IPs de envío son fijas.
 

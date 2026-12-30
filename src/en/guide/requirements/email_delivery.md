@@ -10,7 +10,7 @@ tags:
 # Email Delivery
 
 ::: tip Tip
-Updated: 20261224. PhishX sends email from **fixed, exclusive IPs**. Add **all** 10 email IPs of the
+Updated: 20261230. PhishX sends email from **fixed, exclusive IPs**. Add **all** 6 email IPs of the
 [IPs](/en/guide/requirements/ips#email-providers) page to your settings, including the two direct-sending IPs (`34.95.160.116`, `34.95.230.108`) and the two dedicated **PhishX MTA** IPs (`35.247.220.234`, `35.199.92.221`, with PTR/FCrDNS `mta1.phishx.io` and `mta2.phishx.io`).
 :::
 
@@ -30,7 +30,7 @@ Updated: 20261224. PhishX sends email from **fixed, exclusive IPs**. Add **all**
 | :------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------- | :---------------------------------- |
 | **PhishX MTA** (traditional MX path, dedicated PTR/FCrDNS & TLS 1.3 PQC)        | Standard MX route of your organization (SEG, M365, Google, On-Prem), port 25 + TLS            | `35.247.220.234` (`mta1.phishx.io`) and `35.199.92.221` (`mta2.phishx.io`) |
 | **Direct send** (Microsoft 365 and Google Workspace, when enabled)              | Straight into your organization's Microsoft 365 or Google Workspace, port 25, always with TLS | `34.95.160.116` and `34.95.230.108` |
-| **Email provider** (SendGrid)                                                   | Through our email provider, from IPs exclusive to PhishX                                      | 6 SendGrid IPs in [IPs](/en/guide/requirements/ips#email-providers) |
+| **Email provider** (SendGrid)                                                   | Through our email provider, from IPs exclusive to PhishX                                      | 2 SendGrid IPs (`168.245.39.85` and `149.72.191.22`) in [IPs](/en/guide/requirements/ips#email-providers) |
 
 The sending method (`SendGrid`, `PhishX Direct`, `PhishX MTA`, or `Hybrid`) is set in your company's configuration at PhishX. **PhishX MTA** messages leave from dedicated **PTR/FCrDNS** hosts (`mta1.phishx.io` / `mta2.phishx.io`) with post-quantum preferred **STARTTLS** (`X25519MLKEM768`), **DKIM** signed for the sender domain, and **aligned SPF** (`bounces.<domain>` for PhishX domains or `pxm.<domain>` via 3 CNAME records for custom client domains). All sending IPs are fixed.
 

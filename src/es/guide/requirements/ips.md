@@ -18,7 +18,7 @@ Todas las IPs de PhishX son exclusivas y seguras.
 <br>
 
 ```
-168.245.39.85/32,149.72.191.22/32,159.183.145.48/32,149.72.40.80/32,134.128.91.198/32,149.72.164.83/32,34.95.160.116/32,34.95.230.108/32,35.247.220.234/32,35.199.92.221/32
+168.245.39.85/32,149.72.191.22/32,34.95.160.116/32,34.95.230.108/32,35.247.220.234/32,35.199.92.221/32
 ```
 
 ### Separado por líneas
@@ -28,10 +28,6 @@ Todas las IPs de PhishX son exclusivas y seguras.
 ```
 168.245.39.85/32
 149.72.191.22/32
-159.183.145.48/32
-149.72.40.80/32
-134.128.91.198/32
-149.72.164.83/32
 34.95.160.116/32
 34.95.230.108/32
 35.247.220.234/32
@@ -69,10 +65,6 @@ Todas las IPs de PhishX son exclusivas y seguras.
 | :--------------------------- | :-------------------- | :-------------------- |
 | 168.245.39.85/32             | SENDGRID              | CORREO ELECTRÓNICO    |
 | 149.72.191.22/32             | SENDGRID              | CORREO ELECTRÓNICO    |
-| 159.183.145.48/32            | SENDGRID              | CORREO ELECTRÓNICO    |
-| 149.72.40.80/32              | SENDGRID              | CORREO ELECTRÓNICO    |
-| 134.128.91.198/32            | SENDGRID              | CORREO ELECTRÓNICO    |
-| 149.72.164.83/32             | SENDGRID              | CORREO ELECTRÓNICO    |
 | 35.244.220.112/32            | GOOGLE CLOUD PLATFORM | CDN LOAD BALANCER     |
 | 35.244.220.66/32             | GOOGLE CLOUD PLATFORM | CDN LOAD BALANCER     |
 | 34.151.199.55/32             | GOOGLE CLOUD PLATFORM | CLUSTER LOAD BALANCER |

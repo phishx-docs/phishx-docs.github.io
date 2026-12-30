@@ -10,7 +10,7 @@ tags:
 # Entrega de E-mail
 
 ::: tip Dica
-Atualização: 20261224. A PhishX envia e-mails a partir de **IPs fixos e exclusivos**. Inclua **todos** os 10 IPs de
+Atualização: 20261230. A PhishX envia e-mails a partir de **IPs fixos e exclusivos**. Inclua **todos** os 6 IPs de
 e-mail da página [IPs](/pt/guide/requirements/ips#provedores-de-e-mail) nas suas configurações, inclusive os dois IPs de
 envio direto (`34.95.160.116`, `34.95.230.108`) e os dois IPs dedicados do **PhishX MTA** (`35.247.220.234`, `35.199.92.221`, com PTR/FCrDNS `mta1.phishx.io` e `mta2.phishx.io`).
 :::
@@ -31,7 +31,7 @@ envio direto (`34.95.160.116`, `34.95.230.108`) e os dois IPs dedicados do **Phi
 | :--------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------ | :-------------------------------- |
 | **PhishX MTA** (SMTP tradicional via MX, com PTR/FCrDNS dedicado e TLS 1.3 PQC)    | Pelo caminho MX tradicional da sua organização (SEG, M365, Google, On-Prem), porta 25 + TLS | `35.247.220.234` (`mta1.phishx.io`) e `35.199.92.221` (`mta2.phishx.io`) |
 | **Envio direto** (Microsoft 365 e Google Workspace, quando ativado)                | Direto no Microsoft 365 ou no Google Workspace da sua organização, porta 25, sempre com TLS | `34.95.160.116` e `34.95.230.108` |
-| **Provedor de e-mail** (SendGrid)                                                  | Pelo nosso provedor de e-mail, a partir de IPs exclusivos da PhishX                         | 6 IPs SendGrid em [IPs](/pt/guide/requirements/ips#provedores-de-e-mail) |
+| **Provedor de e-mail** (SendGrid)                                                  | Pelo nosso provedor de e-mail, a partir de IPs exclusivos da PhishX                         | 2 IPs SendGrid (`168.245.39.85` e `149.72.191.22`) em [IPs](/pt/guide/requirements/ips#provedores-de-e-mail) |
 
 A forma de envio (`SendGrid`, `PhishX Direct`, `PhishX MTA` ou `Hybrid`) é definida na configuração da sua empresa na PhishX. As mensagens do **PhishX MTA** saem com **PTR/FCrDNS dedicado** (`mta1.phishx.io` / `mta2.phishx.io`), **STARTTLS** com preferência pós-quântica (`X25519MLKEM768`), **DKIM** assinado no domínio remetente e **SPF alinhado** (`bounces.<dominio>` para domínios PhishX ou `pxm.<dominio>` via 3 entradas CNAME para domínios próprios). Todos os IPs de envio são fixos.
 
