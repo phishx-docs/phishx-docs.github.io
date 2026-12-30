@@ -1,5 +1,6 @@
 const { description } = require('../../package');
 const helpSidebar = require('./generated_help_sidebar');
+const myHelpSidebar = require('./generated_my_help_sidebar');
 
 function config_base_locales(extra) {
   var config = {
@@ -75,6 +76,10 @@ function config_locales(locale, extra) {
       {
         text: extra.console_nav,
         link: `/${locale}/${dir_guide}/console/`,
+      },
+      {
+        text: extra.my_nav,
+        link: `/${locale}/${dir_guide}/my/`,
       },
       {
         text: extra.terms,
@@ -192,6 +197,15 @@ function config_locales(locale, extra) {
         children: [
           `/${locale}/${dir_guide}/console/`,
           ...(helpSidebar[locale] || []),
+        ],
+      },
+      {
+        title: extra.my_sidebar,
+        collapsable: true,
+        sidebarDepth: 0,
+        children: [
+          `/${locale}/${dir_guide}/my/`,
+          ...(myHelpSidebar[locale] || []),
         ],
       },
       {
@@ -620,6 +634,8 @@ var config_locales_en = config_locales('en', {
   guide: 'Guide',
   console_nav: 'Console',
   console_sidebar: 'Console (Screen by Screen)',
+  my_nav: 'My PhishX',
+  my_sidebar: 'My PhishX (Screen by Screen)',
   terms: 'Terms',
   lastUpdated: 'Last Updated',
   requirements: 'Requirements',
@@ -677,6 +693,8 @@ var config_locales_es = config_locales('es', {
   guide: 'Guía',
   console_nav: 'Consola',
   console_sidebar: 'Consola (Pantalla por Pantalla)',
+  my_nav: 'My PhishX',
+  my_sidebar: 'My PhishX (Pantalla por Pantalla)',
   terms: 'Condiciones',
   lastUpdated: 'Última Actualización',
   requirements: 'Requisitos',
@@ -734,6 +752,8 @@ var config_locales_pt = config_locales('pt', {
   guide: 'Guia',
   console_nav: 'Console',
   console_sidebar: 'Console (Tela a Tela)',
+  my_nav: 'My PhishX',
+  my_sidebar: 'My PhishX (Tela a Tela)',
   terms: 'Termos',
   lastUpdated: 'Última Atualização',
   requirements: 'Requisitos',
