@@ -48,7 +48,7 @@ Open the in-editor **AI Images** picker to create or reuse brand-aligned visuals
 
 ### Start from a pattern or add common rows
 
-An empty e-mail template of a communication or a simulation opens in the **Visual Editor** with **Start from a pattern**: the formats most used in communications or in simulations, each with a small picture. Pick one, or **Start blank**; the **Patterns** button of the editor's top bar shows the list again and asks before it replaces a template that has content. In the **Rows** tab, **Common** holds ready rows (header, content, footer) to insert or drag. The example pictures of a pattern are grey frames: replace them before saving, or the editor asks first.
+An empty e-mail template of a communication or a simulation, and an empty web simulation page, open in the **Visual Editor** with **Start from a pattern**: the formats most used in each kind (on a page, with its sign-in form), each with a small picture. Pick one, or **Start blank**; the **Patterns** button of the editor's top bar shows the list again and asks before it replaces a template that has content. In the **Rows** tab, **Common** holds ready rows (header, content, footer) to insert or drag. The example pictures of a pattern are grey frames: replace them before saving, or the editor asks first.
 
 ### Create an AI image from an image block
 

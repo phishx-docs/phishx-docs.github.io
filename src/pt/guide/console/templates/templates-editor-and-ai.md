@@ -48,7 +48,7 @@ Abra o painel de **Imagens com IA** dentro do editor para gerar uma ilustração
 
 ### Começar por um padrão ou inserir linhas comuns
 
-Um modelo de e-mail vazio, de comunicação ou de simulação, abre no **Editor Visual** com **Comece por um padrão**: os formatos mais usados em comunicações ou em simulações, cada um com uma pequena imagem. Escolha um, ou **Começar em branco**; o botão **Padrões** da barra do editor mostra a lista de novo e pergunta antes de substituir um modelo que já tem conteúdo. Na aba **Rows**, **Comuns** traz linhas prontas (cabeçalho, conteúdo, rodapé) para inserir ou arrastar. As imagens de exemplo de um padrão são quadros cinza: troque-as antes de salvar, ou o editor pergunta primeiro.
+Um modelo de e-mail vazio, de comunicação ou de simulação, e uma página vazia de simulação web abrem no **Editor Visual** com **Comece por um padrão**: os formatos mais usados em cada tipo (em uma página, com o formulário de acesso), cada um com uma pequena imagem. Escolha um, ou **Começar em branco**; o botão **Padrões** da barra do editor mostra a lista de novo e pergunta antes de substituir um modelo que já tem conteúdo. Na aba **Rows**, **Comuns** traz linhas prontas (cabeçalho, conteúdo, rodapé) para inserir ou arrastar. As imagens de exemplo de um padrão são quadros cinza: troque-as antes de salvar, ou o editor pergunta primeiro.
 
 ### Criar uma imagem com IA a partir de um bloco de imagem
 
