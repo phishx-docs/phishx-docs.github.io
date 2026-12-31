@@ -38,6 +38,17 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 Filter by subject, link check level and period. **More filters** adds the sender, who reported, the reporter's domain, attachments and "PhishX by its headers".
 
+### Take, decide and reopen
+
+Who may change things (the administration profiles) has, on a case:
+
+- **Take**: the case is under analysis with you. Somebody else can take it over later, and the history keeps who had it. It is also in the menu of each row of the queue.
+- **Verdict** and **Close the case**: choose **Malicious**, **Spam** or **Safe**, and write a comment for the team if you want. Switch **Tell who reported** on or off (and, when changing a verdict already sent, **Send a correction**). Use **Preview answer** to check the message before closing: each enabled person of the company gets the answer in their language, with no links or pieces of the reported e-mail and `Reply-To` set to the company's report address.
+- **Keep “verdict”**: when a closed case is reported again it comes back to the queue, and the earlier verdict is not applied by itself. Check that it is the same message; the page asks before it keeps the verdict and lets you tell only the people who reported later.
+- **Reopen**: a closed or archived case is under analysis with you again.
+
+If somebody else changes the case while you look at it, your action is not applied: the page says who changed it and shows the case as it is. Everything is in the **History**, with who and when.
+
 ### Reports with different bodies
 
 When the reports of one case do not have the same body the page says so: read each body before deciding.

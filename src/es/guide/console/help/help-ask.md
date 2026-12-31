@@ -28,9 +28,17 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 ## Tareas secundarias
 
+### En la búsqueda rápida
+
+En la nueva interfaz, abra la búsqueda rápida (Ctrl+K o /), escriba la pregunta y elija **Pregunte a PhishX**, la última opción de la lista. La respuesta aparece en la propia búsqueda, sin salir de la página; **Nueva pregunta** vuelve a la búsqueda, y la última respuesta queda disponible en la búsqueda vacía hasta que la página se cargue de nuevo.
+
 ### Cuando la ayuda no responde
 
-Si los textos de ayuda no cubren la pregunta, la página lo dice, muestra las guías más cercanas y permite preguntar de nuevo. Escribir la pregunta con otras palabras suele ayudar.
+Si los textos de ayuda no cubren la pregunta, la página lo dice, muestra las guías más cercanas y permite preguntar de nuevo. Escribir la pregunta con otras palabras suele ayudar. La pregunta pasa entonces a la lista del equipo de PhishX, con el nombre de su empresa y sin el suyo, para que se escriba la ayuda que falta.
+
+### ¿Le ayudó la respuesta?
+
+Debajo de una respuesta, **¿Le ayudó esta respuesta?** acepta **Sí** o **No**, y puede cambiarlo. La valoración se registra con su usuario, como los comentarios de **Ayuda › Comentarios**. Un **No** también pone la pregunta en la lista del equipo de PhishX, con el nombre de su empresa y sin el suyo, y la misma pregunta se responde de nuevo en lugar de recibir la misma respuesta; un **Sí** después la quita de la lista.
 
 ### Límites de uso
 
@@ -38,7 +46,7 @@ Cada persona puede hacer 5 preguntas por minuto y 30 por día, y la empresa 300 
 
 ### Qué se envía
 
-La pregunta se envía al servicio de IA junto con los textos de ayuda y los nombres de su menú. Ningún dato de la empresa va con ella. No escriba datos personales ni de clientes en la pregunta.
+La pregunta se envía al servicio de IA junto con los textos de ayuda y los nombres de su menú. Ningún dato de la empresa va con ella. No escriba datos personales ni de clientes en la pregunta. La pregunta queda guardada en los registros de uso de IA de su propia empresa; **IA › Actividad** muestra que usted preguntó y cuándo, no la pregunta. Solo pasa a la lista del equipo de PhishX en los dos casos anteriores: no cubierta por los textos de ayuda, o marcada como no útil.
 
 ## Consejos y buenas prácticas
 

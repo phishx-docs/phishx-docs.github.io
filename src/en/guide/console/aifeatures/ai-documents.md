@@ -33,6 +33,10 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 From a finished document, launch [AI Quiz](/en/guide/console/aifeatures/ai-quiz) or [AI Campaign Packs](/en/guide/console/aifeatures/ai-campaign-packs) directly.
 
+### Create a template from a Communication or a Simulation
+
+On a finished **Communication** or **Simulation**, click **Create template** (in the row menu or on the document's page; **Create template from this message** uses the message written for one highlight). A new e-mail template opens in the [Visual Editor](/en/guide/console/templates/templates-editor-and-ai) with the document's name, kind and language, and the patterns are shown with the generated text already in them, the best fit first. Pick one, adjust and save: nothing is stored before that, and no new AI call is made.
+
 ## Tips and best practices
 
 ::: tip Tip

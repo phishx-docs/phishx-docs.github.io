@@ -33,6 +33,10 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 No documento concluído, use os atalhos contextuais para gerar um [Quiz (IA)](/pt/guide/console/aifeatures/ai-quiz) ou um [Campaign Pack](/pt/guide/console/aifeatures/ai-campaign-packs) baseado no mesmo conteúdo.
 
+### Criar um modelo a partir de uma Comunicação ou Simulação
+
+Em uma **Comunicação** ou **Simulação** concluída, clique em **Criar modelo** (no menu da linha ou na página do documento; **Criar modelo desta mensagem** usa a mensagem escrita para um destaque). Abre-se um novo modelo de e-mail no [Editor Visual](/pt/guide/console/templates/templates-editor-and-ai) com o nome, o tipo e o idioma do documento, e os padrões aparecem já com o texto gerado, o mais adequado primeiro. Escolha um, ajuste e salve: nada é gravado antes disso, e nenhuma nova chamada de IA é feita.
+
 ## Dicas e boas práticas
 
 ::: tip Dica

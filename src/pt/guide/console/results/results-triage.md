@@ -38,6 +38,17 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 Filtre por assunto, nível da verificação de links e período. **Mais filtros** traz o remetente, quem relatou, o domínio de quem relatou, anexos e "PhishX pelos cabeçalhos".
 
+### Assumir, decidir e reabrir
+
+Quem pode alterar (perfis de administração) tem, no caso:
+
+- **Assumir**: o caso fica em análise com você. Outra pessoa pode assumi-lo depois, e o histórico guarda quem estava com ele. Também está no menu de cada linha da fila.
+- **Veredito** e **Fechar o caso**: escolha **Malicioso**, **Spam** ou **Seguro**, escreva um comentário para a equipe se quiser. Ative ou desative **Avisar quem relatou** (e, se o veredito mudar depois de um envio anterior, **Enviar uma correção**). Use **Ver a resposta** para conferir o texto antes de fechar: cada pessoa habilitada da empresa recebe a resposta no seu idioma, sem links nem trechos do e-mail relatado, com `Responder para` no e-mail de relatos da empresa.
+- **Manter «veredito»**: quando um caso fechado é relatado de novo, ele volta para a fila e o veredito anterior não é aplicado sozinho. Confira se é a mesma mensagem; a página pergunta antes de manter e permite avisar apenas quem relatou depois.
+- **Reabrir**: um caso fechado ou arquivado volta a ficar em análise com você.
+
+Se outra pessoa alterar o caso enquanto você olha, a sua ação não é aplicada: a página diz quem alterou e mostra o caso como está. Tudo fica no **Histórico**, com quem e quando.
+
 ### Relatos com corpos diferentes
 
 Quando os relatos de um caso não têm o mesmo corpo, a página avisa: leia cada corpo antes de decidir.

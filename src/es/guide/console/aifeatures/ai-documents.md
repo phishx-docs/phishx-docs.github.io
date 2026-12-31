@@ -32,6 +32,10 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 Desde el documento finalizado puedes crear un [Quiz IA](/es/guide/console/aifeatures/ai-quiz) o un [Campaign Pack](/es/guide/console/aifeatures/ai-campaign-packs).
 
+### Crear una plantilla a partir de una Comunicación o Simulación
+
+En una **Comunicación** o **Simulación** finalizada, haga clic en **Crear plantilla** (en el menú de la fila o en la página del documento; **Crear plantilla de este mensaje** usa el mensaje escrito para un punto destacado). Se abre una nueva plantilla de correo en el [Editor Visual](/es/guide/console/templates/templates-editor-and-ai) con el nombre, el tipo y el idioma del documento, y los patrones aparecen ya con el texto generado, el más adecuado primero. Elija uno, ajústelo y guarde: no se almacena nada antes de eso y no se hace ninguna nueva llamada de IA.
+
 ## Consejos y buenas prácticas
 
 ::: tip Consejo

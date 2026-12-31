@@ -50,6 +50,11 @@ Genera o reutiliza imágenes desde [Imágenes (IA)](/es/guide/console/aifeatures
 
 Una plantilla de correo vacía, de comunicación o de simulación, se abre en el **Editor Visual** con **Empiece por un patrón**: los formatos más usados en comunicaciones o en simulaciones, cada uno con una pequeña imagen. Elige uno, o **Empezar en blanco**; el botón **Patrones** de la barra del editor muestra la lista de nuevo y pregunta antes de sustituir una plantilla que ya tiene contenido. En la pestaña **Rows**, **Comunes** ofrece filas listas (encabezado, contenido, pie) para insertar o arrastrar. Las imágenes de ejemplo de un patrón son recuadros grises: sustitúyelas antes de guardar, o el editor pregunta primero.
 
+### Crear una imagen con IA desde un bloque de imagen
+
+En el **Editor Visual**, seleccione un bloque de imagen y haga clic en **Crear con IA**, debajo de **Browse / Upload Image**. La solicitud **Imagen** se abre para ese bloque: elija **De la plantilla** (el texto de la plantilla indica lo que la imagen debe mostrar; puede añadir algunas palabras) o **De un prompt** (usted describe la imagen) y haga clic en **Generar borrador**. **Usar esta** coloca la imagen en el bloque que la pidió, aunque haya seleccionado otro mientras se generaba. El botón solo aparece donde se permiten imágenes con IA (nunca en un correo de simulación, una simulación web o una redirección), y la plantilla debe estar guardada.
+
+
 ### Dictar párrafos por voz directamente en el editor
 
 Haz clic en **Dictar por voz** (icono de micrófono) en la barra del Editor Visual o HTML, habla hasta 2 minutos y selecciona **Detener y transcribir**. Revisa o edita el texto, alterna entre **Párrafos IA** y **Transcripción original** (las variables como `%nombre%` o `{{name}}` se conservan) y haz clic en **Insertar en el cursor**. Un solo paso de **Deshacer** revierte la inserción y el audio se descarta inmediatamente después de transcribirse.

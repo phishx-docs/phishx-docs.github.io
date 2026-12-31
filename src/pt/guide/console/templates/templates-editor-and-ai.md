@@ -50,6 +50,11 @@ Abra o painel de **Imagens com IA** dentro do editor para gerar uma ilustração
 
 Um modelo de e-mail vazio, de comunicação ou de simulação, abre no **Editor Visual** com **Comece por um padrão**: os formatos mais usados em comunicações ou em simulações, cada um com uma pequena imagem. Escolha um, ou **Começar em branco**; o botão **Padrões** da barra do editor mostra a lista de novo e pergunta antes de substituir um modelo que já tem conteúdo. Na aba **Rows**, **Comuns** traz linhas prontas (cabeçalho, conteúdo, rodapé) para inserir ou arrastar. As imagens de exemplo de um padrão são quadros cinza: troque-as antes de salvar, ou o editor pergunta primeiro.
 
+### Criar uma imagem com IA a partir de um bloco de imagem
+
+No **Editor Visual**, selecione um bloco de imagem e clique em **Criar com IA**, abaixo de **Browse / Upload Image**. O pedido **Imagem** abre para esse bloco: escolha **Do modelo** (o texto do modelo conta o que a imagem deve mostrar; você pode acrescentar algumas palavras) ou **De um prompt** (você descreve a imagem) e clique em **Gerar rascunho**. **Usar esta** coloca a imagem no bloco que pediu, mesmo que você tenha selecionado outro enquanto ela era feita. O botão só aparece onde imagens com IA são permitidas (nunca em um e-mail de simulação, uma simulação web ou um redirecionamento), e o modelo precisa estar salvo.
+
+
 ### Ditar parágrafos por voz diretamente no editor
 
 Clique em **Ditar por voz** (ícone de microfone) na barra do Editor Visual ou HTML, fale por até 2 minutos e clique em **Parar e transcrever**. Revise ou edite o texto antes de aplicar, alterne entre **Parágrafos IA** e **Transcrição original** (variáveis como `%nome%` ou `{{name}}` são preservadas) e clique em **Inserir no cursor**. Um único passo de **Desfazer** remove os parágrafos inseridos, e o áudio é descartado imediatamente após a transcrição.
