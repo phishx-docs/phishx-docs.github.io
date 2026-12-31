@@ -19,12 +19,13 @@ App registration settings are easier to configure using PowerShell commands.
 
 1. **Talk with your internal team** and **choose the best way** to configure your **Microsoft Contact Sync**.
 
-| Method                              | Description                               |
-| :---------------------------------- | :---------------------------------------- |
-| [PowerShell](powershell/)           | Run the configuration through PowerShell. |
-| [Azure](azure/)                     | Configure through the Azure portal.       |
-| [Azure Helper](helper/)             | Azure Consent Helper.                     |
-| [Azure Settings](settings/)         | Manage settings in Azure.                 |
-| [PhishX Settings](settings_phishx/) | Manage settings in PhishX.                |
+| Method                              | Description                                     |
+| :---------------------------------- | :---------------------------------------------- |
+| [PowerShell](powershell/)           | Run the configuration through PowerShell.       |
+| [Azure](azure/)                     | Configure through the Azure portal.             |
+| [Azure Helper](helper/)             | Azure Consent Helper.                           |
+| [Azure Settings](settings/)         | Manage settings in Azure.                       |
+| [PhishX Settings](settings_phishx/) | Manage settings in PhishX.                      |
+| [State and alerts](../sync-health/) | What each state and alert means and what to do. |
 
 <br>

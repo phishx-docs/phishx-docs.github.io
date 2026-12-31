@@ -26,5 +26,6 @@ La configuración del registro de aplicaciones es más sencilla mediante comando
 | [Asistente de Azure](helper/)               | Asistente para Consentimiento de Azure.           |
 | [Configuración de Azure](settings/)         | Administrar la configuración en Azure.            |
 | [Configuración de PhishX](settings_phishx/) | Administrar la configuración en PhishX.           |
+| [Estado y alertas](../sync-health/)         | Qué significa cada estado y alerta y qué hacer.   |
 
 <br>

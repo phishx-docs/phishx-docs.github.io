@@ -14,8 +14,9 @@ tags:
 
 1. **Talk to your internal team** and **choose the best way** to configure your **Google Contact Sync**.
 
-| Method                | Description      |
-| :-------------------- | :--------------- |
-| [Settings](settings/) | Manage settings. |
+| Method                              | Description                                     |
+| :---------------------------------- | :---------------------------------------------- |
+| [Settings](settings/)               | Manage settings.                                |
+| [State and alerts](../sync-health/) | What each state and alert means and what to do. |
 
 <br>

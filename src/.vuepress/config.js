@@ -25,6 +25,7 @@ function config_locales(locale, extra) {
   var dir_microsoft_scim = 'microsoft-scim';
   var dir_microsoft_auth = 'microsoft-auth';
   var dir_google_sync = 'google-sync';
+  var dir_sync_health = 'sync-health';
   var dir_microsoft_teams = 'microsoft-teams';
   var dir_google_chat = 'google-chat';
   var dir_assistant = 'assistant';
@@ -538,6 +539,7 @@ function config_locales(locale, extra) {
             children: [
               `/${locale}/${dir_guide}/${dir_integrations}/${dir_google_sync}/`,
               `/${locale}/${dir_guide}/${dir_integrations}/${dir_google_sync}/settings`,
+              `/${locale}/${dir_guide}/${dir_integrations}/${dir_sync_health}/`,
             ],
           },
           {
@@ -578,6 +580,7 @@ function config_locales(locale, extra) {
               `/${locale}/${dir_guide}/${dir_integrations}/${dir_microsoft_sync}/helper`,
               `/${locale}/${dir_guide}/${dir_integrations}/${dir_microsoft_sync}/settings`,
               `/${locale}/${dir_guide}/${dir_integrations}/${dir_microsoft_sync}/settings_phishx`,
+              `/${locale}/${dir_guide}/${dir_integrations}/${dir_sync_health}/`,
             ],
           },
           {
