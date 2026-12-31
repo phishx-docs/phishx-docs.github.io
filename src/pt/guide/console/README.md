@@ -30,7 +30,7 @@ title: "Mapa Consolidado de Telas da Plataforma"
 | [Dashboards Personalizados](/pt/guide/console/results/results-custom-dashboard) | Monte painéis visuais sob medida combinando seus KPIs personalizados, textos explicativos e identidade visual da empresa. |
 | [Infográficos de Resultados](/pt/guide/console/results/results-custom-infographic) | Crie infográficos visuais com indicadores da plataforma para divulgar avanços do programa de conscientização. |
 | [KPIs Personalizados](/pt/guide/console/results/results-custom-kpi) | Crie, clone ou adquira indicadores (KPIs) sob medida para compor seus dashboards e infográficos personalizados. |
-| [Dashboards de Resultados](/pt/guide/console/results/results-dashboards) | Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 16 visões interativas com filtros avançados e drill-down. |
+| [Dashboards de Resultados](/pt/guide/console/results/results-dashboards) | Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 17 visões interativas com filtros avançados e drill-down. |
 | [Eventos de Campanhas](/pt/guide/console/results/results-events) | Consulte a trilha detalhada de ações de usuários, mensagens entregues, dispositivos e localizações registradas nas campanhas. |
 | [Resultados Executivos (IA)](/pt/guide/console/results/results-executive) | Gere e visualize sínteses executivas assistidas por IA para apresentar evolução de risco humano à liderança e ao conselho. |
 | [Relatórios e Exportações](/pt/guide/console/results/results-reports) | Crie configurações de relatório reutilizáveis e exporte dados consolidados de campanhas e resultados em Excel, CSV ou PDF. |

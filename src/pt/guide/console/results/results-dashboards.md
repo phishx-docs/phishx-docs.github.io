@@ -8,11 +8,11 @@ tags:
 
 # Dashboards de Resultados
 
-> Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 16 visões interativas com filtros avançados e drill-down.
+> Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 17 visões interativas com filtros avançados e drill-down.
 
 ## O que esta página faz
 
-A página de **Dashboards** é o centro analítico do PhishX. Ela consolida taxas de entrega, abertura, cliques, envio de dados, reporte de phishing e conclusão de treinamentos em 16 visões acessíveis pelo menu lateral (`?view=`).
+A página de **Dashboards** é o centro analítico do PhishX. Ela consolida taxas de entrega, abertura, cliques, envio de dados, reporte de phishing e conclusão de treinamentos em 17 visões acessíveis pelo menu lateral (`?view=`).
 
 ## Vídeo: ação principal passo a passo
 
@@ -29,9 +29,20 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 ## Tarefas secundárias
 
-### Conhecer as 16 visões disponíveis
+### Conhecer as 17 visões disponíveis
 
-Inclui **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (dados processados consolidados entre as empresas do seu grupo empresarial ou parceiro, filtrados por período, objetivo e categoria e agrupáveis por subdomínio ou domínio), **Certificação**, **Ciclo**, **Pessoa**, **Gamificação**, **Benchmarking**, **Evolução**, **Entrega**, **Linha do Tempo**, **Respostas**, **Dispositivos**, **Locais** e **Segurança**.
+Inclui **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (dados processados consolidados entre as empresas do seu grupo empresarial ou parceiro, filtrados por período, objetivo e categoria e agrupáveis por subdomínio ou domínio), **Certificação**, **Ciclo**, **Pessoa**, **Gamificação**, **Benchmarking**, **Evolução**, **Entrega**, **Linha do Tempo**, **Respostas**, **Dispositivos**, **Locais**, **Segurança** e **Risco humano**.
+
+### Ler a visão Risco humano
+
+**Risco humano** mostra quanto risco cada grupo tem, de 0 a 100: quanto maior, mais risco. Contam só as simulações oficiais entregues à pessoa, e as recentes pesam mais.
+
+1. Leia os números do topo: pessoas avaliadas, parcela no **nível médio ou acima**, pontuação média, treinamentos concluídos e a mudança desde o último registro semanal.
+2. Em **Níveis por grupo**, escolha **Departamento**, **Gestor** ou **Domínio**. Abra **Números de cada grupo** para ver os mesmos dados em tabela.
+3. Abra **Como é calculado** para ver as regras e os limites de cada nível.
+4. Use **Ações › Exportar os totais por grupo (.xlsx)** para baixar um arquivo sem nenhuma pessoa.
+
+Esta visão não tem filtro de data nem de campanha: a pontuação é a de hoje. Nenhuma pessoa é mostrada. Os níveis de um grupo aparecem a partir de 5 pessoas avaliadas, e um grupo é somado em **Demais grupos** quando, comparado com um grupo de outro agrupamento, mostraria os números de menos de 5 pessoas. Um administrador da empresa liga ou desliga a pontuação em **Configurações › Perfil da empresa**; enquanto está desligada, nada é calculado, e o que estava guardado é removido na próxima atualização dos resultados.
 
 ### Exportar gráficos e dados tabulares
 

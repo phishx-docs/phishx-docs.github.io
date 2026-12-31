@@ -53,6 +53,20 @@ If somebody else changes the case while you look at it, your action is not appli
 
 When the reports of one case do not have the same body the page says so: read each body before deciding.
 
+### Queue measures
+
+At the top of the queue, four figures show how many cases are waiting, how long the oldest has waited, and the median time to first look and verdict for the filtered period. Open **See the numbers** for the last-three-months breakdown, reports per person, and link-check vs. verdict comparison (archived cases are excluded from timing measures).
+
+### Bulk actions, similar cases, merge and split
+
+- **Bulk actions**: select up to 100 cases in the queue to **Take**, **Mark as**, **Keep verdict**, or **Merge**. Every action asks first and skips cases changed by someone else; re-reported cases and cases with differing bodies are never decided in bulk.
+- **Similar and merge**: on a case, **Similar** lists other open cases with the same sender and subject or sharing a critical hostname. Merging moves reports into the earliest case and stays in history.
+- **Split out**: on a multi-report case, the **Split out** button splits a report into its own new case in the queue.
+
+### Forwarding e-mails to the security team
+
+In **Settings › Company Profile**, the **Send e-mail to the security team on every report** switch (on by default) lets tenants turn off report forwarding when the team works exclusively from the queue.
+
 ## Tips and best practices
 
 ::: tip Tip

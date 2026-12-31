@@ -30,7 +30,7 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 | [Custom Dashboards](/en/guide/console/results/results-custom-dashboard) | Assemble visual dashboards combining custom KPIs, executive notes, and your company branding. |
 | [Results Infographics](/en/guide/console/results/results-custom-infographic) | Design visual infographics backed by live platform metrics to share security awareness progress. |
 | [Custom KPIs](/en/guide/console/results/results-custom-kpi) | Build, clone, or acquire tailored KPIs to reuse inside custom dashboards and infographics. |
-| [Results Dashboards](/en/guide/console/results/results-dashboards) | Analyze simulation, training, certification, evolution, business group, and risk metrics across 16 interactive dashboard views with filters and drill-down. |
+| [Results Dashboards](/en/guide/console/results/results-dashboards) | Analyze simulation, training, certification, evolution, business group, and risk metrics across 17 interactive dashboard views with filters and drill-down. |
 | [Campaign Events](/en/guide/console/results/results-events) | Audit granular user actions, delivered messages, devices, and locations captured across campaigns. |
 | [Executive Results (AI)](/en/guide/console/results/results-executive) | Generate and view AI-assisted executive summaries to communicate human-risk posture to leadership and boards. |
 | [Reports and Exports](/en/guide/console/results/results-reports) | Configure reusable report definitions and export consolidated campaign and results data to Excel, CSV, or PDF. |

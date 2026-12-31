@@ -53,6 +53,20 @@ Se outra pessoa alterar o caso enquanto você olha, a sua ação não é aplicad
 
 Quando os relatos de um caso não têm o mesmo corpo, a página avisa: leia cada corpo antes de decidir.
 
+### Números da fila
+
+No topo da fila, quatro números mostram quantos casos aguardam, há quanto tempo está o mais antigo e as medianas de primeiro olhar e veredito no período filtrado. Abra **Ver os números** para consultar o resumo dos últimos três meses, os relatos por pessoa e a comparação entre verificação de links e veredito (casos arquivados ficam fora dos tempos).
+
+### Ações em massa, parecidos, mesclar e separar
+
+- **Ações em massa**: selecione até 100 casos na fila para **Assumir**, **Marcar como**, **Manter o veredito** ou **Mesclar**. Cada ação pergunta antes e ignora casos alterados por outra pessoa; casos relatados de novo ou com corpos diferentes não são decididos em massa.
+- **Parecidos e mesclar**: no caso, **Parecidos** lista outros casos abertos com o mesmo remetente e assunto ou o mesmo host crítico. Mesclar reúne os relatos no caso mais antigo e pode ser desfeito tirando um relato.
+- **Tirar do caso**: em um caso com mais de um relato, o botão **Tirar do caso** separa aquele relato em um caso novo na fila.
+
+### Encaminhamento por e-mail para a equipe de segurança
+
+Em **Configurações › Perfil da empresa**, o interruptor **Enviar e-mail à equipe de segurança a cada relato** (ativo por padrão) permite desligar o encaminhamento por e-mail quando a equipe prefere trabalhar apenas na fila.
+
 ## Dicas e boas práticas
 
 ::: tip Dica

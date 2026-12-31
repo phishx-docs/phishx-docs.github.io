@@ -48,7 +48,7 @@ Genera o reutiliza imágenes desde [Imágenes (IA)](/es/guide/console/aifeatures
 
 ### Empezar por un patrón o insertar filas comunes
 
-Una plantilla de correo vacía, de comunicación o de simulación, y una página vacía de simulación web se abren en el **Editor Visual** con **Empiece por un patrón**: los formatos más usados en cada tipo (en una página, con el formulario de acceso), cada uno con una pequeña imagen. Elige uno, o **Empezar en blanco**; el botón **Patrones** de la barra del editor muestra la lista de nuevo y pregunta antes de sustituir una plantilla que ya tiene contenido. En la pestaña **Rows**, **Comunes** ofrece filas listas (encabezado, contenido, pie) para insertar o arrastrar. Las imágenes de ejemplo de un patrón son recuadros grises: sustitúyelas antes de guardar, o el editor pregunta primero.
+Una plantilla de correo vacía, de comunicación o de simulación, y una página vacía de simulación web se abren en el **Editor Visual** con **Empiece por un patrón**: los formatos más usados en cada tipo (en una página, con el formulario de acceso), cada uno con una pequeña imagen. Elige uno, o **Empezar en blanco**; el botón **Patrones** de la barra del editor muestra la lista de nuevo y pregunta antes de sustituir una plantilla que ya tiene contenido. En la pestaña **Rows**, **Comunes** ofrece filas listas (encabezado, contenido, pie) para insertar o arrastrar. Las imágenes de ejemplo de un patrón o de un bloque nuevo son recuadros grises: sustitúyelas antes de guardar, o el editor pregunta primero.
 
 ### Crear una imagen con IA desde un bloque de imagen
 

@@ -8,11 +8,11 @@ tags:
 
 # Results Dashboards
 
-> Analyze simulation, training, certification, evolution, business group, and risk metrics across 16 interactive dashboard views with filters and drill-down.
+> Analyze simulation, training, certification, evolution, business group, and risk metrics across 17 interactive dashboard views with filters and drill-down.
 
 ## What this page does
 
-**Dashboards** is the analytics hub of PhishX, consolidating delivery, open, click, credential submission, phishing report, and training completion rates across 16 views (`?view=`).
+**Dashboards** is the analytics hub of PhishX, consolidating delivery, open, click, credential submission, phishing report, and training completion rates across 17 views (`?view=`).
 
 ## Video: primary task step by step
 
@@ -29,9 +29,20 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 ## Secondary tasks
 
-### Explore all 16 dashboard views
+### Explore all 17 dashboard views
 
-Switch between **Main**, **Custom**, **Simplified**, **Business Group** (multi-tenant processed indicators across your company group or partner tenants, filtered by date, objective, and category and grouped by subdomain or domain), **Certification**, **Cycle**, **Person**, **Gamification**, **Benchmarking**, **Evolution**, **Delivery**, **Chart Timeline**, **Answers**, **Devices**, **Locations**, and **Security**.
+Switch between **Main**, **Custom**, **Simplified**, **Business Group** (multi-tenant processed indicators across your company group or partner tenants, filtered by date, objective, and category and grouped by subdomain or domain), **Certification**, **Cycle**, **Person**, **Gamification**, **Benchmarking**, **Evolution**, **Delivery**, **Chart Timeline**, **Answers**, **Devices**, **Locations**, **Security**, and **Human Risk**.
+
+### Read the Human Risk view
+
+**Human Risk** shows how much risk each group carries, from 0 to 100: the higher, the more risk. Only official simulations delivered to the person count, and recent ones weigh more.
+
+1. Read the tiles: people rated, share at the **medium level or above**, average score, trainings finished and the change since the last weekly record.
+2. Under **Levels by group**, choose **Department**, **Manager** or **Domain**. Open **Numbers of each group** for the same data as a table.
+3. Open **How it is calculated** for the rules and the limits of each level.
+4. Use **Actions › Export the totals by group (.xlsx)** for a file without any person in it.
+
+This view has no date or campaign filter: the score is today's. No person is shown. The levels of a group appear from 5 rated people on, and a group is added to **Remaining groups** when, compared with a group of another grouping, it would show the numbers of fewer than 5 people. A company admin turns the score on or off under **Settings › Company profile**; while it is off, nothing is calculated, and what was stored is removed at the next update of the results.
 
 ### Export charts and drill-down tables
 

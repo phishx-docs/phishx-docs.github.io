@@ -8,11 +8,11 @@ tags:
 
 # Paneles de Resultados
 
-> Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial y riesgo en 16 vistas interactivas con filtros y drill-down.
+> Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial y riesgo en 17 vistas interactivas con filtros y drill-down.
 
 ## Qué hace esta página
 
-**Paneles** consolida métricas de entrega, apertura, clics, envío de datos, reportes de phishing y cumplimiento de capacitación en 16 vistas (`?view=`).
+**Paneles** consolida métricas de entrega, apertura, clics, envío de datos, reportes de phishing y cumplimiento de capacitación en 17 vistas (`?view=`).
 
 ## Video: acción principal paso a paso
 
@@ -29,9 +29,20 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 ## Tareas secundarias
 
-### Conocer las 16 vistas disponibles
+### Conocer las 17 vistas disponibles
 
-Disponibles: **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (indicadores procesados consolidados entre las empresas de tu grupo empresarial o socio, filtrados por fecha, objetivo y categoría y agrupables por subdominio o dominio), **Certificación**, **Ciclo**, **Persona**, **Gamificación**, **Benchmarking**, **Evolución**, **Entrega**, **Línea de tiempo**, **Respuestas**, **Dispositivos**, **Ubicaciones** y **Seguridad**.
+Disponibles: **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (indicadores procesados consolidados entre las empresas de tu grupo empresarial o socio, filtrados por fecha, objetivo y categoría y agrupables por subdominio o dominio), **Certificación**, **Ciclo**, **Persona**, **Gamificación**, **Benchmarking**, **Evolución**, **Entrega**, **Línea de tiempo**, **Respuestas**, **Dispositivos**, **Ubicaciones**, **Seguridad** y **Riesgo humano**.
+
+### Leer la vista Riesgo humano
+
+**Riesgo humano** muestra cuánto riesgo tiene cada grupo, de 0 a 100: cuanto mayor, más riesgo. Solo cuentan las simulaciones oficiales entregadas a la persona, y las recientes pesan más.
+
+1. Lee las cifras de arriba: personas evaluadas, parte en el **nivel medio o superior**, puntuación media, capacitaciones completadas y el cambio desde el último registro semanal.
+2. En **Niveles por grupo**, elige **Departamento**, **Responsable** o **Dominio**. Abre **Números de cada grupo** para ver los mismos datos en una tabla.
+3. Abre **Cómo se calcula** para ver las reglas y los límites de cada nivel.
+4. Usa **Acciones › Exportar los totales por grupo (.xlsx)** para descargar un archivo sin ninguna persona.
+
+Esta vista no tiene filtro de fecha ni de campaña: la puntuación es la de hoy. No se muestra a ninguna persona. Los niveles de un grupo aparecen a partir de 5 personas evaluadas, y un grupo se suma en **Demás grupos** cuando, comparado con un grupo de otra agrupación, mostraría los números de menos de 5 personas. Un administrador de la empresa activa o desactiva la puntuación en **Configuración › Perfil de la empresa**; mientras está desactivada, no se calcula nada, y lo que estaba guardado se elimina en la próxima actualización de los resultados.
 
 ### Personalizar visualmente cualquier panel y guardar en tu cuenta
 

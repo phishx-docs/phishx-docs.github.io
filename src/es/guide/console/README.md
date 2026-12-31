@@ -30,7 +30,7 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | [Paneles Personalizados](/es/guide/console/results/results-custom-dashboard) | Diseña paneles visuales combinando KPIs personalizados, textos e identidad de tu empresa. |
 | [Infografías de Resultados](/es/guide/console/results/results-custom-infographic) | Crea infografías visuales con indicadores reales para compartir avances de concientización. |
 | [KPIs Personalizados](/es/guide/console/results/results-custom-kpi) | Crea, clona o adquiere KPIs a medida para usarlos en tus paneles e infografías personalizadas. |
-| [Paneles de Resultados](/es/guide/console/results/results-dashboards) | Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial y riesgo en 16 vistas interactivas con filtros y drill-down. |
+| [Paneles de Resultados](/es/guide/console/results/results-dashboards) | Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial y riesgo en 17 vistas interactivas con filtros y drill-down. |
 | [Eventos de Campañas](/es/guide/console/results/results-events) | Consulta el registro detallado de acciones de usuarios, mensajes, dispositivos y ubicaciones. |
 | [Resultados Ejecutivos (IA)](/es/guide/console/results/results-executive) | Genera y visualiza resúmenes ejecutivos asistidos por IA para presentar la evolución del riesgo humano a la dirección. |
 | [Informes y Exportaciones](/es/guide/console/results/results-reports) | Crea configuraciones de informes reutilizables y exporta resultados consolidados en Excel, CSV o PDF. |

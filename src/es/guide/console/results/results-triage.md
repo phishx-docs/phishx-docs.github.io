@@ -53,6 +53,20 @@ Si otra persona modifica el caso mientras usted lo mira, su acción no se aplica
 
 Cuando los reportes de un caso no tienen el mismo cuerpo, la página lo dice: lea cada cuerpo antes de decidir.
 
+### Números de la cola
+
+En la parte superior de la cola, cuatro indicadores muestran cuántos casos esperan, cuánto lleva el más antiguo y las medianas de primer vistazo y veredicto en el período filtrado. Abra **Ver los números** para consultar el resumen de los últimos tres meses, los reportes por persona y la comparación entre verificación de enlaces y veredicto (los casos archivados no entran en los tiempos).
+
+### Acciones en masa, similares, combinar y separar
+
+- **Acciones en masa**: seleccione hasta 100 casos en la cola para **Asumir**, **Marcar como**, **Mantener veredicto** o **Combinar**. Cada acción pregunta antes y omite casos modificados por otra persona; los casos reportados de nuevo o con cuerpos diferentes nunca se deciden en masa.
+- **Similares y combinar**: en un caso, **Similares** muestra otros casos abiertos con el mismo remitente y asunto o el mismo host crítico. Combinar mueve los reportes al caso más antiguo y queda en el historial.
+- **Separar del caso**: en un caso con varios reportes, el botón **Separar del caso** separa ese reporte en un caso nuevo en la cola.
+
+### Reenvío por correo al equipo de seguridad
+
+En **Configuración › Perfil de la empresa**, el interruptor **Enviar correo al equipo de seguridad en cada reporte** (activo por defecto) permite desactivar el reenvío cuando el equipo trabaja únicamente en la cola.
+
 ## Consejos y buenas prácticas
 
 ::: tip Consejo
