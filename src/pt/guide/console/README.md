@@ -30,9 +30,12 @@ title: "Mapa Consolidado de Telas da Plataforma"
 | [Dashboards Personalizados](/pt/guide/console/results/results-custom-dashboard) | Monte painéis visuais sob medida combinando seus KPIs personalizados, textos explicativos e identidade visual da empresa. |
 | [Infográficos de Resultados](/pt/guide/console/results/results-custom-infographic) | Crie infográficos visuais com indicadores da plataforma para divulgar avanços do programa de conscientização. |
 | [KPIs Personalizados](/pt/guide/console/results/results-custom-kpi) | Crie, clone ou adquira indicadores (KPIs) sob medida para compor seus dashboards e infográficos personalizados. |
-| [Dashboards de Resultados](/pt/guide/console/results/results-dashboards) | Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 17 visões interativas com filtros avançados e drill-down. |
+| [Dashboard de Risco Humano](/pt/guide/console/results/results-dashboards-human-risk) | Acompanhe a pontuação de risco humano (0 a 100) por Departamento, Gestor ou Domínio, consulte pessoas com auditoria obrigatória, exporte totais e envie campanhas direcionadas por nível. |
+| [Dashboard de Triagem (E-mails Relatados)](/pt/guide/console/results/results-dashboards-triage) | Acompanhe volume de casos reportados, tempos p90 de veredito, histórico de 12 meses, top 20 relatores, concordância da verificação de links e exportação agregada sem PII. |
+| [Dashboards de Resultados](/pt/guide/console/results/results-dashboards) | Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial, risco humano e triagem em 18 visões interativas com filtros e drill-down. |
 | [Eventos de Campanhas](/pt/guide/console/results/results-events) | Consulte a trilha detalhada de ações de usuários, mensagens entregues, dispositivos e localizações registradas nas campanhas. |
 | [Resultados Executivos (IA)](/pt/guide/console/results/results-executive) | Gere e visualize sínteses executivas assistidas por IA para apresentar evolução de risco humano à liderança e ao conselho. |
+| [Relatórios Humanos Executivos](/pt/guide/console/results/results-human-reports) | Gere retrospectivas executivas co-branded (Anual, Trimestral e Ano contra Ano) com exemplos reais de campanhas, ROI de HRM & SBCP, narrativa por IA e exportação em PDF. |
 | [Relatórios e Exportações](/pt/guide/console/results/results-reports) | Crie configurações de relatório reutilizáveis e exporte dados consolidados de campanhas e resultados em Excel, CSV ou PDF. |
 | [E-mails relatados](/pt/guide/console/results/results-triage) | A fila dos e-mails que as pessoas relataram pelo botão do Outlook e do Gmail, um caso por mensagem. |
 
@@ -73,7 +76,7 @@ title: "Mapa Consolidado de Telas da Plataforma"
 | [Legendas com IA](/pt/guide/console/aifeatures/ai-subtitle) | Gere, traduza e revise legendas sincronizadas (.vtt/.srt) para seus vídeos de treinamento em múltiplos idiomas. |
 | [Mascotes de Vídeos de Treinamento](/pt/guide/console/aifeatures/ai-training-mascots) | Crie e gerencie personagens apresentadores da sua empresa com poses e cenários reutilizáveis nos vídeos de treinamento. |
 | [Vídeos de Treinamento com IA](/pt/guide/console/aifeatures/ai-training-videos) | Crie vídeos de treinamento animados (motion graphics e animação 3D) completos com roteiro, cenas ilustradas, mascote apresentador, narração e legendas. |
-| [Estúdio Video Remake (Vídeo para Animação 3D)](/pt/guide/console/aifeatures/ai-video-remake) | Transforme vídeos existentes (MP4 ou YouTube) em storyboards estruturados e animações 3D prontas para treinamento. |
+| [Estúdio Video Remake (Vídeo para Animação 3D)](/pt/guide/console/aifeatures/ai-video-remake) | Transforme vídeos existentes (MP4 ou YouTube) em storyboards estruturados (até 25 cenas) e animações 3D prontas para treinamento. |
 | [Vídeos com IA (Dublagem e Tradução)](/pt/guide/console/aifeatures/ai-videos) | Duble e adapte vídeos de treinamento próprios ou da biblioteca global para múltiplos idiomas usando IA. |
 
 ## Políticas e Conformidade
@@ -81,7 +84,7 @@ title: "Mapa Consolidado de Telas da Plataforma"
 | Página | Resumo |
 |---|---|
 | [Painel de Conformidade de Políticas](/pt/guide/console/policies/policies-compliance) | Monitore taxas de aceite, pendências em atraso, aprovação em quiz e aderência por departamento. |
-| [Ciclo de Vida de Políticas](/pt/guide/console/policies/policies-lifecycle) | Gerencie criação, revisão, aprovação, publicação, distribuição e controle de versões das políticas de segurança da empresa. |
+| [Ciclo de Vida de Políticas](/pt/guide/console/policies/policies-lifecycle) | Gerencie criação, revisão, aprovação, publicação, distribuição multicanal (E-mail, Teams, Slack e Calendário) e controle de versões das políticas. |
 
 ## Arquivos e Catálogo
 
@@ -119,7 +122,7 @@ title: "Mapa Consolidado de Telas da Plataforma"
 | Página | Resumo |
 |---|---|
 | [Auditoria da Empresa](/pt/guide/console/settings/settings-audit) | Consulte o histórico completo de ações administrativas realizadas no console (logins, edições, aprovações e envios). |
-| [Perfil da Empresa](/pt/guide/console/settings/settings-company-profile) | Configure identidade visual (logo, paleta), idiomas, segurança (SSO e política de senha), gamificação e ativação de IA da empresa. |
+| [Perfil da Empresa](/pt/guide/console/settings/settings-company-profile) | Configure identidade visual (logo, paleta), idiomas, segurança (SSO e política de senha), gamificação, triagem, risco humano e ativação de IA. |
 | [Assinatura da Empresa](/pt/guide/console/settings/settings-subscriptions) | Consulte o plano contratado, vigência, limite de colaboradores e módulos ativos no seu tenant. |
 
 ## Integrações

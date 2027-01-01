@@ -26,10 +26,14 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 1. Open **Campaigns › Campaigns**, click **New**, and pick the objective (**Simulation** or **Communication**).
 2. In **Settings**, enter name, sender/domain, delivery channel (Email, Teams, Slack, etc.), and tracking options.
 3. In **Templates**, select the message, landing/simulation page, training, quiz, and certificate templates.
-4. In **Audience & Schedule**, choose target people lists, start date/time, and staggered delivery window.
+4. In **Audience & Schedule**, choose target people lists (including dynamic **Risk level** lists), start date/time, and staggered delivery window.
 5. Review the summary, click **Submit**, and confirm.
 
 ## Secondary tasks
+
+### Target campaigns by human risk level
+
+When per-person risk scores are enabled, pick a **Risk level** [Results List](/en/guide/console/people/people-results) (such as **Medium risk and above** or **High risk and above**): membership is evaluated fresh at dispatch time without exposing individuals in the form.
 
 ### Create a follow-up list from campaign interactions
 
@@ -41,7 +45,7 @@ Clone existing campaigns for rapid reuse, or build multi-track bundles in [AI Ca
 
 ### Campaign approvals workflow
 
-When approval gates are enabled, new campaigns queue under [Campaign Approvals](/en/guide/console/campaigns/campaigns-approvals) prior to dispatch.
+When approval gates are enabled, both new campaigns and restarted schedules queue under [Campaign Approvals](/en/guide/console/campaigns/campaigns-approvals) prior to dispatch.
 
 ## Tips and best practices
 
@@ -55,3 +59,4 @@ Run a quick pilot with an internal test list before scheduling a company-wide ro
 - [Recurring Campaigns](/en/guide/console/campaigns/campaigns-recurring)
 - [Create & edit templates with the AI Assistant](/en/guide/console/templates/templates-editor-and-ai)
 - [People Lists & Contact Import](/en/guide/console/people/people-lists)
+- [Results Lists](/en/guide/console/people/people-results)

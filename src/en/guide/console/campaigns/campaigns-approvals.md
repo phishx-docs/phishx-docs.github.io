@@ -11,7 +11,7 @@ tags:
 
 ## What this page does
 
-When governance approvals are enabled, **Campaign Approvals** queues pending campaigns for review of content, target audience, and schedule.
+When governance approvals are enabled, **Campaign Approvals** queues pending campaigns—including restarted schedules—for review of content, target audience, and dispatch window.
 
 ## Video: primary task step by step
 
@@ -23,9 +23,13 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 1. Open a pending item under **Campaigns › Approvals**.
 2. Verify linked templates, target lists, and scheduled window.
-3. Choose **Approve** (or reject with notes) and click **Save**.
+3. Choose **Approve** (or reject with mandatory notes) and click **Save**.
 
 ## Secondary tasks
+
+### Schedule restarts enforce approval
+
+Restarting a batch in [Schedules](/en/guide/console/campaigns/campaigns-schedules) cannot bypass governance—it requires approval whenever the company approval gate is enabled.
 
 ### Filter pending approvals by objective
 
@@ -40,4 +44,5 @@ Every approval decision is recorded in your company [Audit log](/en/guide/consol
 ## See also
 
 - [Campaigns (Create & Manage)](/en/guide/console/campaigns/campaigns-campaigns)
+- [Campaign Schedules](/en/guide/console/campaigns/campaigns-schedules)
 - [Global Library & Template Approvals](/en/guide/console/templates/templates-global-and-approvals)

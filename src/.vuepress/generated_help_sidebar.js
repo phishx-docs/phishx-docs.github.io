@@ -30,9 +30,12 @@ module.exports = {
         "/pt/guide/console/results/results-custom-dashboard",
         "/pt/guide/console/results/results-custom-infographic",
         "/pt/guide/console/results/results-custom-kpi",
+        "/pt/guide/console/results/results-dashboards-human-risk",
+        "/pt/guide/console/results/results-dashboards-triage",
         "/pt/guide/console/results/results-dashboards",
         "/pt/guide/console/results/results-events",
         "/pt/guide/console/results/results-executive",
+        "/pt/guide/console/results/results-human-reports",
         "/pt/guide/console/results/results-reports",
         "/pt/guide/console/results/results-triage"
       ]
@@ -210,7 +213,8 @@ module.exports = {
       "children": [
         "/pt/guide/my/results/my-dashboards-analytics",
         "/pt/guide/my/results/my-dashboards-personal",
-        "/pt/guide/my/results/my-dashboards-team"
+        "/pt/guide/my/results/my-dashboards-team",
+        "/pt/guide/my/results/my-risk-score"
       ]
     },
     {
@@ -270,9 +274,12 @@ module.exports = {
         "/en/guide/console/results/results-custom-dashboard",
         "/en/guide/console/results/results-custom-infographic",
         "/en/guide/console/results/results-custom-kpi",
+        "/en/guide/console/results/results-dashboards-human-risk",
+        "/en/guide/console/results/results-dashboards-triage",
         "/en/guide/console/results/results-dashboards",
         "/en/guide/console/results/results-events",
         "/en/guide/console/results/results-executive",
+        "/en/guide/console/results/results-human-reports",
         "/en/guide/console/results/results-reports",
         "/en/guide/console/results/results-triage"
       ]
@@ -450,7 +457,8 @@ module.exports = {
       "children": [
         "/en/guide/my/results/my-dashboards-analytics",
         "/en/guide/my/results/my-dashboards-personal",
-        "/en/guide/my/results/my-dashboards-team"
+        "/en/guide/my/results/my-dashboards-team",
+        "/en/guide/my/results/my-risk-score"
       ]
     },
     {
@@ -510,9 +518,12 @@ module.exports = {
         "/es/guide/console/results/results-custom-dashboard",
         "/es/guide/console/results/results-custom-infographic",
         "/es/guide/console/results/results-custom-kpi",
+        "/es/guide/console/results/results-dashboards-human-risk",
+        "/es/guide/console/results/results-dashboards-triage",
         "/es/guide/console/results/results-dashboards",
         "/es/guide/console/results/results-events",
         "/es/guide/console/results/results-executive",
+        "/es/guide/console/results/results-human-reports",
         "/es/guide/console/results/results-reports",
         "/es/guide/console/results/results-triage"
       ]
@@ -690,7 +701,8 @@ module.exports = {
       "children": [
         "/es/guide/my/results/my-dashboards-analytics",
         "/es/guide/my/results/my-dashboards-personal",
-        "/es/guide/my/results/my-dashboards-team"
+        "/es/guide/my/results/my-dashboards-team",
+        "/es/guide/my/results/my-risk-score"
       ]
     },
     {

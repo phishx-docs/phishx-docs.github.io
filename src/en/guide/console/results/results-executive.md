@@ -28,6 +28,10 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 ## Secondary tasks
 
+### Co-branded Annual, Quarterly, and YoY PDF decks
+
+For co-branded A4 Landscape board retrospectives with real campaign showcases, HRM & SBCP ROI, and PDF/HTML export (working with or without AI), open [Executive Human Reports](/en/guide/console/results/results-human-reports).
+
 ### AI feature availability
 
 This screen is available whenever AI features are enabled under **Settings › Company Profile**.
@@ -40,5 +44,6 @@ Pair Executive Results with the **Evolution** dashboard to showcase cycle-over-c
 
 ## See also
 
+- [Executive Human Reports](/en/guide/console/results/results-human-reports)
 - [Results Dashboards](/en/guide/console/results/results-dashboards)
 - [AI Activity & Compliance Log](/en/guide/console/aifeatures/ai-activity)

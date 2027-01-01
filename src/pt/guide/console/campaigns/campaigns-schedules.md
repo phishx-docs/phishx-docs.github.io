@@ -31,6 +31,10 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 **Agendado** aguarda a janela; **Preparado** já montou as mensagens individuais; **Enviado** concluiu o disparo.
 
+### Aprovação obrigatória ao reiniciar agendamentos
+
+Quando a empresa exige aprovação de campanhas, reiniciar um agendamento também exige aprovação prévia em [Aprovações de Campanhas](/pt/guide/console/campaigns/campaigns-approvals) antes de liberar novos envios.
+
 ## Dicas e boas práticas
 
 ::: tip Dica
@@ -40,4 +44,5 @@ Acompanhe entregas individuais de cada destinatário em [Mensagens](/pt/guide/co
 ## Veja também
 
 - [Campanhas (Criar e Gerenciar)](/pt/guide/console/campaigns/campaigns-campaigns)
+- [Aprovações de Campanhas](/pt/guide/console/campaigns/campaigns-approvals)
 - [Mensagens de Campanhas](/pt/guide/console/campaigns/campaigns-messages)

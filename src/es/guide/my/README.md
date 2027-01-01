@@ -37,6 +37,7 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | [Paneles Analíticos del Equipo y Datos Procesados (Gestores)](/es/guide/my/results/my-dashboards-analytics) | Explore Evolución, Respuestas, Dispositivos, Ubicaciones, Seguridad y Rankings en ventanas en vivo y procesadas. |
 | [Paneles Personales de Concientización](/es/guide/my/results/my-dashboards-personal) | Compare sus tarjetas 100% Sí/No de Leídos, Iniciados y Finalizados frente al promedio anónimo de su Equipo y Empresa. |
 | [Embudo del Equipo y Comparación entre Pares (Gestores)](/es/guide/my/results/my-dashboards-team) | Inspeccione tarjetas 100% Sí/No de Pendientes, Leídos, Iniciados y Finalizados de su equipo con desglose interactivo. |
+| [Mi Puntuación de Riesgo](/es/guide/my/results/my-risk-score) | Vea su propia puntuación de riesgo de phishing, de dónde viene, sus simulaciones y qué la reduce. |
 
 ## Políticas y Cumplimiento
 

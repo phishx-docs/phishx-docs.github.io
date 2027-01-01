@@ -8,7 +8,7 @@ tags:
 
 # Ciclo de Vida de Políticas
 
-> Gestiona revisión, aprobación, publicación, distribución y versiones de las políticas de seguridad.
+> Gestiona revisión, aprobación, publicación, distribución multicanal (Correo, Teams, Slack y Calendario) y versiones de políticas.
 
 ## Qué hace esta página
 
@@ -23,9 +23,13 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 ## Tarea principal: Aprobar y distribuir una política
 
 1. Abre un flujo en **Políticas** y completa la aprobación formal.
-2. Publica e inicia la distribución hacia las listas de colaboradores.
+2. Publica e inicia la distribución eligiendo los canales conectados (**Correo**, **Microsoft Teams**, **Slack** o **Invitación de calendario**) y la fecha límite.
 
 ## Tareas secundarias
+
+### Entrega por Microsoft Teams, Slack e Invitación de Calendario
+
+El formulario muestra solo los canales de chat conectados en **Integraciones** ([Microsoft Teams](/es/guide/console/integrations/integrations-microsoftteams) y [Slack](/es/guide/console/integrations/integrations-slack)). La opción **Calendario** envía una invitación privada que vence en la fecha límite, con recordatorios por correo.
 
 ### Auditoría y versiones
 
@@ -41,3 +45,5 @@ Funciona incluso cuando la IA está desactivada en la empresa.
 
 - [Panel de Cumplimiento de Políticas](/es/guide/console/policies/policies-compliance)
 - [Generador de Políticas con IA](/es/guide/console/aifeatures/ai-policies)
+- [Integración Microsoft Teams](/es/guide/console/integrations/integrations-microsoftteams)
+- [Integración Slack](/es/guide/console/integrations/integrations-slack)

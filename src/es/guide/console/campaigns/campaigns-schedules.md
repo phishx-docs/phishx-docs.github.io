@@ -30,6 +30,10 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 Programado espera inicio; Preparado ya generó los envíos; Enviado finalizó.
 
+### Aprobación obligatoria al reiniciar programaciones
+
+Si la empresa exige aprobación de campañas, reiniciar una programación también requiere aprobación previa en [Aprobaciones de Campañas](/es/guide/console/campaigns/campaigns-approvals).
+
 ## Consejos y buenas prácticas
 
 ::: tip Consejo
@@ -39,4 +43,5 @@ Consulta entregas individuales en [Mensajes](/es/guide/console/campaigns/campaig
 ## Ver también
 
 - [Campañas (Crear y Gestionar)](/es/guide/console/campaigns/campaigns-campaigns)
+- [Aprobaciones de Campañas](/es/guide/console/campaigns/campaigns-approvals)
 - [Mensajes de Campañas](/es/guide/console/campaigns/campaigns-messages)

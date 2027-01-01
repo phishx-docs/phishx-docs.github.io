@@ -7,11 +7,11 @@ tags:
 
 # Video Remake Studio (Video to 3D Animation)
 
-> Turn existing videos (MP4 or YouTube) into structured storyboards and 3D training animations.
+> Turn existing videos (MP4 or YouTube) into structured storyboards (up to 25 scenes) and 3D training animations.
 
 ## What this page does
 
-**Video Remake** analyzes a source video, drafts long and resumed storyboards, and renders a self-contained 3D animation with keyframes.
+**Video Remake** analyzes a source video, drafts long and resumed storyboards (preserving chart and process scenes in the chosen video language), validates all scenes before paying for voice synthesis, and renders a self-contained 3D animation with per-scene backdrops.
 
 ## Video: primary task step by step
 
@@ -21,15 +21,19 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 ## Primary task: Convert a video into a 3D animation
 
-1. Provide the source video and target language.
-2. Choose **Long** or **Resumed** storyboard mode and start the run.
-3. Open the completed project to preview the 3D animation and deliverables.
+1. Provide the source video, target language, and visual style (**Auto**, **Illustrated**, or other styles).
+2. Choose **Long** or **Resumed** storyboard mode, review or edit scenes (up to **25 scenes** max), and start the run.
+3. Open the completed project to preview the 3D animation, optionally switch voice, and download deliverables.
 
 ## Secondary tasks
 
-### Inspect keyframes and assets
+### Per-scene backdrops, charts, and 25-scene limit
 
-Review generated keyframes inside the project detail page before publishing.
+In **Illustrated** mode (automatically chosen by **Auto** when artwork exists), each scene renders its own key picture behind its segment while chart and process scenes stay intact. Styles showing only a closing image generate 1 image instead of 4. Storyboards are capped at **25 scenes** (`+ Add Scene` stops at 25) and validated before voice generation runs.
+
+### Language consistency, word-safe wrapping, and new voice
+
+Short narrations and newly added scenes stay in the video's language, on-screen copy wraps strictly at word boundaries without cutting words or numbers, and switching to a new voice renders cleanly end to end.
 
 ## Tips and best practices
 

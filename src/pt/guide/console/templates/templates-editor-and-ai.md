@@ -60,9 +60,14 @@ No **Editor Visual**, selecione um bloco de imagem e clique em **Criar com IA**,
 Clique em **Ditar por voz** (ícone de microfone) na barra do Editor Visual ou HTML, fale por até 2 minutos e clique em **Parar e transcrever**. Revise ou edite o texto antes de aplicar, alterne entre **Parágrafos IA** e **Transcrição original** (variáveis como `%nome%` ou `{{name}}` são preservadas) e clique em **Inserir no cursor**. Um único passo de **Desfazer** remove os parágrafos inseridos, e o áudio é descartado imediatamente após a transcrição.
 
 
-### Clonar, adquirir ou publicar modelos
+### Clonar, adquirir, publicar ou criar rascunho a partir de E-mails relatados
 
-Ao abrir a tela em modo **Clonar** ou **Adquirir**, todos os campos vêm preenchidos com base no modelo original para edição segura sem sobrescrever o item de origem.
+Ao abrir a tela em modo **Clonar** ou **Adquirir**, todos os campos vêm preenchidos com base no modelo original para edição segura sem sobrescrever o item de origem. Também é possível iniciar um rascunho HTML de simulação higienizado (com todos os links convertidos em `%link%`) diretamente de um caso em [E-mails relatados](/pt/guide/console/results/results-triage), mesmo com a IA desativada.
+
+### Proteção de comandos no Assistente de IA
+
+Pedidos abertos que tentam alterar instruções do sistema são recusados no console e no servidor, e toda resposta do Assistente de IA é exibida estritamente como texto (nunca como tags HTML executáveis).
+
 
 ## Dicas e boas práticas
 
@@ -75,4 +80,5 @@ O Assistente de IA respeita a chave de IA da empresa (`Configurações › Perfi
 - [Modelos da Empresa](/pt/guide/console/templates/templates-account-index)
 - [Wizard de Criação de Modelos](/pt/guide/console/templates/templates-wizards)
 - [Hub de Imagens com IA](/pt/guide/console/aifeatures/ai-images)
+- [E-mails relatados](/pt/guide/console/results/results-triage)
 - [Campanhas (Criar e Gerenciar)](/pt/guide/console/campaigns/campaigns-campaigns)

@@ -60,9 +60,14 @@ In the **Visual Editor**, select an image block and click **Create with AI**, un
 Click **Dictate with voice** (microphone icon) in the Visual or HTML editor toolbar, speak for up to 2 minutes, and click **Stop & transcribe**. Review or edit the transcribed text, switch between **AI paragraphs** and **Original transcript** (variables such as `%name%` or `{{name}}` stay preserved), and click **Insert at cursor**. One **Undo** step removes the inserted paragraphs cleanly, and audio is discarded immediately after transcription.
 
 
-### Clone, acquire, or publish templates
+### Clone, acquire, publish, or draft from Reported E-mails
 
-Cloning or acquiring pre-fills the editor safely without modifying the original template.
+Cloning or acquiring pre-fills the editor safely without modifying the original template. You can also launch a sanitized HTML simulation draft (with all links rewritten to `%link%`) directly from a case in [Reported E-mails](/en/guide/console/results/results-triage), even when AI is turned off.
+
+### AI prompt safety guardrails
+
+Open commands attempting to override system prompts are refused in both the console and backend, and every AI response renders strictly as plain text—never raw executable tags.
+
 
 ## Tips and best practices
 
@@ -75,4 +80,5 @@ The AI Assistant is governed by your company's AI switch and logs usage in AI Ac
 - [Company Templates](/en/guide/console/templates/templates-account-index)
 - [Template Creation Wizard](/en/guide/console/templates/templates-wizards)
 - [AI Images Hub](/en/guide/console/aifeatures/ai-images)
+- [Reported E-mails](/en/guide/console/results/results-triage)
 - [Campaigns (Create & Manage)](/en/guide/console/campaigns/campaigns-campaigns)

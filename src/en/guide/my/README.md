@@ -37,6 +37,7 @@ Page-by-page reference mirrored directly from the My PhishX portal (`my_admin`) 
 | [Team Analytical Dashboards & Processed Data (Managers)](/en/guide/my/results/my-dashboards-analytics) | Explore Evolution, Answers, Devices, Locations, Security, and Rankings for your team across 30-day live and 90–365 day processed windows. |
 | [Personal Awareness Dashboards](/en/guide/my/results/my-dashboards-personal) | Compare your Read, Started, and Finished 100% Yes/No Rate Cards against anonymized Team and Company benchmarks. |
 | [Team Funnel & Peer Comparison Dashboards (Managers)](/en/guide/my/results/my-dashboards-team) | Inspect Pending, Read, Started, and Finished 100% Yes/No Rate Cards for your reporting tree with dual Yes/No drill-downs. |
+| [My Risk Score](/en/guide/my/results/my-risk-score) | See your own phishing risk score, where it comes from, your simulations, and what lowers it. |
 
 ## Policies & Compliance
 

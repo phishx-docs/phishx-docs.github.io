@@ -7,11 +7,11 @@ tags:
 
 # Estudio Video Remake (Video a Animación 3D)
 
-> Convierte videos existentes en storyboards y animaciones 3D para capacitación.
+> Convierte videos existentes en storyboards estructurados (hasta 25 escenas) y animaciones 3D para capacitación.
 
 ## Qué hace esta página
 
-**Video Remake** genera versiones larga y resumida de storyboard y produce animaciones 3D interactivas.
+**Video Remake** genera versiones larga y resumida de storyboard (preservando gráficos, procesos e idioma), valida todas las escenas antes de sintetizar la voz y produce animaciones 3D interactivas con fondos por escena.
 
 ## Video: acción principal paso a paso
 
@@ -21,15 +21,19 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 ## Tarea principal: Convertir un video en animación 3D
 
-1. Selecciona el video fuente e idioma.
-2. Elige storyboard largo o resumido y ejecuta el proceso.
-3. Revisa la animación 3D generada.
+1. Selecciona el video fuente, idioma y estilo visual (**Auto**, **Ilustrado**, etc.).
+2. Elige storyboard largo o resumido, ajusta las escenas (máximo **25 escenas**) y ejecuta el proceso.
+3. Revisa la animación 3D generada y sus archivos.
 
 ## Tareas secundarias
 
-### Revisar keyframes
+### Imágenes por escena, gráficos y límite de 25 escenas
 
-Inspecciona los fotogramas clave desde el detalle del proyecto.
+En estilo **Ilustrado** (seleccionado por **Auto** cuando hay imágenes), cada escena muestra su propia imagen de fondo y se preservan gráficos y diagramas de proceso. Los estilos con solo imagen de cierre generan 1 imagen en lugar de 4, y las escenas se validan (hasta 25) antes de generar la voz.
+
+### Idioma y ajuste de texto en pantalla
+
+Las narraciones cortas y escenas añadidas mantienen el idioma del video y el texto en pantalla solo se corta entre palabras, nunca dentro de palabras o números.
 
 ## Consejos y buenas prácticas
 

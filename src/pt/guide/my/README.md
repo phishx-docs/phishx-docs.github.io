@@ -37,6 +37,7 @@ title: "Mapa de Telas do Portal My PhishX"
 | [Dashboards Analíticos da Equipe e Dados Processados (Gestores)](/pt/guide/my/results/my-dashboards-analytics) | Explore Evolução, Respostas, Dispositivos, Localizações, Segurança e Rankings da sua equipe em janelas ao vivo e processadas. |
 | [Dashboards Pessoais de Conscientização](/pt/guide/my/results/my-dashboards-personal) | Compare seus cartões 100% Sim/Não de Lidos, Iniciados e Concluídos com as médias anônimas da Equipe e da Empresa. |
 | [Funil da Equipe e Comparativo entre Pares (Gestores)](/pt/guide/my/results/my-dashboards-team) | Analise cartões 100% Sim/Não de Pendentes, Lidos, Iniciados e Concluídos da sua equipe com drill-down duplo Sim/Não. |
+| [Minha Pontuação de Risco](/pt/guide/my/results/my-risk-score) | Veja a sua pontuação de risco de phishing, de onde ela vem, as suas simulações e o que a diminui. |
 
 ## Políticas e Conformidade
 

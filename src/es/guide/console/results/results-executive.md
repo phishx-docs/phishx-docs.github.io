@@ -27,6 +27,10 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 ## Tareas secundarias
 
+### Retrospectivas co-branded en PDF (Anual, Trimestral y YoY)
+
+Para presentaciones co-branded en A4 Horizontal con ejemplos reales de campañas, ROI de HRM/SBCP y exportación PDF/HTML (con o sin IA), usa [Informes Humanos Ejecutivos](/es/guide/console/results/results-human-reports).
+
 ### Disponibilidad de IA
 
 Visible cuando las funciones de IA están habilitadas en el Perfil de la Empresa.
@@ -39,5 +43,6 @@ Ideal para comités de seguridad y presentaciones trimestrales.
 
 ## Ver también
 
+- [Informes Humanos Ejecutivos](/es/guide/console/results/results-human-reports)
 - [Paneles de Resultados](/es/guide/console/results/results-dashboards)
 - [Actividad y Cumplimiento de IA](/es/guide/console/aifeatures/ai-activity)

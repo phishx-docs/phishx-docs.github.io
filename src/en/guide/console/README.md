@@ -30,9 +30,12 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 | [Custom Dashboards](/en/guide/console/results/results-custom-dashboard) | Assemble visual dashboards combining custom KPIs, executive notes, and your company branding. |
 | [Results Infographics](/en/guide/console/results/results-custom-infographic) | Design visual infographics backed by live platform metrics to share security awareness progress. |
 | [Custom KPIs](/en/guide/console/results/results-custom-kpi) | Build, clone, or acquire tailored KPIs to reuse inside custom dashboards and infographics. |
-| [Results Dashboards](/en/guide/console/results/results-dashboards) | Analyze simulation, training, certification, evolution, business group, and risk metrics across 17 interactive dashboard views with filters and drill-down. |
+| [Human Risk Dashboard](/en/guide/console/results/results-dashboards-human-risk) | Track human risk scores (0 to 100) by Department, Manager, or Domain, inspect individuals with mandatory auditing, export group totals, and launch risk-level remediation campaigns. |
+| [Triage Dashboard (Reported E-mails)](/en/guide/console/results/results-dashboards-triage) | Monitor reported-email volume, p90 verdict times, 12-month history, top-20 reporters, link-check agreement, and zero-PII aggregate Excel exports. |
+| [Results Dashboards](/en/guide/console/results/results-dashboards) | Analyze simulation, training, certification, evolution, business group, human risk, and triage metrics across 18 interactive dashboard views with filters and drill-down. |
 | [Campaign Events](/en/guide/console/results/results-events) | Audit granular user actions, delivered messages, devices, and locations captured across campaigns. |
 | [Executive Results (AI)](/en/guide/console/results/results-executive) | Generate and view AI-assisted executive summaries to communicate human-risk posture to leadership and boards. |
+| [Executive Human Reports](/en/guide/console/results/results-human-reports) | Generate co-branded Annual, Quarterly, and Year-over-Year board retrospectives with real campaign showcases, HRM & SBCP ROI, AI executive narratives, and PDF export. |
 | [Reports and Exports](/en/guide/console/results/results-reports) | Configure reusable report definitions and export consolidated campaign and results data to Excel, CSV, or PDF. |
 | [Reported E-mails](/en/guide/console/results/results-triage) | The queue of the e-mails people reported with the Outlook and Gmail button, one case per message. |
 
@@ -73,7 +76,7 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 | [AI Subtitles](/en/guide/console/aifeatures/ai-subtitle) | Generate, translate, and review synchronized captions (.vtt/.srt) for training videos across multiple languages. |
 | [Training Video Mascots](/en/guide/console/aifeatures/ai-training-mascots) | Create and manage company presenter mascots with reusable poses and scenes for AI training videos. |
 | [AI Training Videos](/en/guide/console/aifeatures/ai-training-videos) | Produce complete animated awareness training videos (motion graphics and 3D animation) with script, illustrated scenes, presenter mascot, voiceover, and captions. |
-| [Video Remake Studio (Video to 3D Animation)](/en/guide/console/aifeatures/ai-video-remake) | Turn existing videos (MP4 or YouTube) into structured storyboards and 3D training animations. |
+| [Video Remake Studio (Video to 3D Animation)](/en/guide/console/aifeatures/ai-video-remake) | Turn existing videos (MP4 or YouTube) into structured storyboards (up to 25 scenes) and 3D training animations. |
 | [AI Videos (Dubbing & Translation)](/en/guide/console/aifeatures/ai-videos) | Dub and localize company or global training videos into multiple languages using AI. |
 
 ## Policies & Compliance
@@ -81,7 +84,7 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 | Página | Resumo |
 |---|---|
 | [Policy Compliance Dashboard](/en/guide/console/policies/policies-compliance) | Track acknowledgment rates, overdue assignments, quiz pass rates, and compliance by department. |
-| [Policy Lifecycle](/en/guide/console/policies/policies-lifecycle) | Manage drafting, review, approval, publication, distribution, and versioning of security policies. |
+| [Policy Lifecycle](/en/guide/console/policies/policies-lifecycle) | Manage drafting, review, approval, publication, multi-channel distribution (Email, Teams, Slack & Calendar), and versioning of security policies. |
 
 ## Files & Catalog
 
@@ -119,7 +122,7 @@ Page-by-page reference mirrored directly from the PhishX console (`live_admin`) 
 | Página | Resumo |
 |---|---|
 | [Company Audit Log](/en/guide/console/settings/settings-audit) | Inspect the complete history of administrative actions (sign-ins, edits, approvals, and dispatches). |
-| [Company Profile](/en/guide/console/settings/settings-company-profile) | Configure branding (logo, palette), languages, security (SSO & password rules), gamification, and the company AI toggle. |
+| [Company Profile](/en/guide/console/settings/settings-company-profile) | Configure branding (logo, palette), languages, security (SSO & password rules), gamification, triage, human risk, and the company AI toggle. |
 | [Company Subscription](/en/guide/console/settings/settings-subscriptions) | Review your active plan, validity dates, user limits, and enabled platform modules. |
 
 ## Integrations

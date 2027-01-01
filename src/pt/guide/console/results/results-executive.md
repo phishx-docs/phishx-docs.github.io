@@ -28,6 +28,10 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 ## Tarefas secundárias
 
+### Retrospectivas co-branded em PDF (Anual, Trimestral e YoY)
+
+Para decks executivos co-branded em A4 Paisagem com miniaturas reais de campanhas, ROI de HRM & SBCP e exportação em PDF/HTML (inclusive com IA desativada), use [Relatórios Humanos Executivos](/pt/guide/console/results/results-human-reports).
+
 ### Disponibilidade do recurso
 
 Esta página aparece no menu quando a opção de IA está habilitada em **Configurações › Perfil da Empresa**.
@@ -40,5 +44,6 @@ Combine o Relatório Executivo com o dashboard **Evolução** para demonstrar re
 
 ## Veja também
 
+- [Relatórios Humanos Executivos](/pt/guide/console/results/results-human-reports)
 - [Dashboards de Resultados](/pt/guide/console/results/results-dashboards)
 - [Atividade e Conformidade de IA](/pt/guide/console/aifeatures/ai-activity)

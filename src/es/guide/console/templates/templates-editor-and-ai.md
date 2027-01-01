@@ -60,6 +60,15 @@ En el **Editor Visual**, seleccione un bloque de imagen y haga clic en **Crear c
 Haz clic en **Dictar por voz** (icono de micrófono) en la barra del Editor Visual o HTML, habla hasta 2 minutos y selecciona **Detener y transcribir**. Revisa o edita el texto, alterna entre **Párrafos IA** y **Transcripción original** (las variables como `%nombre%` o `{{name}}` se conservan) y haz clic en **Insertar en el cursor**. Un solo paso de **Deshacer** revierte la inserción y el audio se descarta inmediatamente después de transcribirse.
 
 
+### Clonar, adquirir o crear borrador desde Correos reportados
+
+Clonar o adquirir precarga el editor sin modificar el original. También puedes abrir un borrador HTML saneado de simulación (con enlaces convertidos a `%link%`) directamente desde un caso en [Correos reportados](/es/guide/console/results/results-triage), incluso sin IA activa.
+
+### Protección frente a comandos abiertos en IA
+
+Los comandos abiertos que intentan alterar instrucciones del sistema se rechazan y toda respuesta de IA se muestra únicamente como texto plano, nunca como etiquetas ejecutables.
+
+
 ## Consejos y buenas prácticas
 
 ::: tip Consejo
@@ -71,4 +80,5 @@ El Asistente de IA aparece cuando la IA está habilitada en el Perfil de la Empr
 - [Plantillas de la Empresa](/es/guide/console/templates/templates-account-index)
 - [Asistente (Wizard) de Plantillas](/es/guide/console/templates/templates-wizards)
 - [Imágenes con IA](/es/guide/console/aifeatures/ai-images)
+- [Correos reportados](/es/guide/console/results/results-triage)
 - [Campañas (Crear y Gestionar)](/es/guide/console/campaigns/campaigns-campaigns)

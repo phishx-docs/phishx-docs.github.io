@@ -11,7 +11,7 @@ tags:
 
 ## Qué hace esta página
 
-**Aprobaciones de Campañas** centraliza las solicitudes pendientes cuando la gobernanza de envíos está activa.
+**Aprobaciones de Campañas** centraliza las solicitudes pendientes —incluidos los reinicios de programaciones— cuando la gobernanza de envíos está activa.
 
 ## Video: acción principal paso a paso
 
@@ -23,9 +23,13 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 1. Abre una campaña pendiente en **Campañas › Aprobaciones**.
 2. Valida plantillas, público y horario.
-3. Selecciona **Aprobar** (o rechaza con comentario) y guarda.
+3. Selecciona **Aprobar** (o rechaza con comentario obligatorio) y guarda.
 
 ## Tareas secundarias
+
+### Reinicios sujetos a aprobación
+
+Reiniciar una ejecución en [Programaciones](/es/guide/console/campaigns/campaigns-schedules) también exige aprobación cuando la gobernanza está activa.
 
 ### Trazabilidad de aprobaciones
 
@@ -40,4 +44,5 @@ Filtra por Simulaciones o Comunicaciones para priorizar revisiones.
 ## Ver también
 
 - [Campañas (Crear y Gestionar)](/es/guide/console/campaigns/campaigns-campaigns)
+- [Programaciones de Campañas](/es/guide/console/campaigns/campaigns-schedules)
 - [Biblioteca Global y Aprobaciones de Plantillas](/es/guide/console/templates/templates-global-and-approvals)

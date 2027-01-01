@@ -8,11 +8,11 @@ tags:
 
 # Results Dashboards
 
-> Analyze simulation, training, certification, evolution, business group, and risk metrics across 17 interactive dashboard views with filters and drill-down.
+> Analyze simulation, training, certification, evolution, business group, human risk, and triage metrics across 18 interactive dashboard views with filters and drill-down.
 
 ## What this page does
 
-**Dashboards** is the analytics hub of PhishX, consolidating delivery, open, click, credential submission, phishing report, and training completion rates across 17 views (`?view=`).
+**Dashboards** is the analytics hub of PhishX, consolidating delivery, open, click, credential submission, phishing report, training completion, human risk, and triage metrics across 18 views (`?view=`).
 
 ## Video: primary task step by step
 
@@ -22,27 +22,20 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 ## Primary task: Filter KPIs and inspect drill-down details
 
-1. Pick a view under **Dashboards** in the side menu (such as **Main**, **Simplified**, **Certification**, **Evolution**, or **Security**).
+1. Pick a view under **Dashboards** in the side menu (such as **Main**, **Simplified**, **Certification**, **Evolution**, **Human Risk**, or **Triage**).
 2. Open **Filters** to narrow results by date range, campaign, department, team, or tags.
 3. Click any chart bar, slice, or KPI card to open the **drill-down** table of underlying events.
 4. Use the chart menu to export visual assets or tabular data.
 
 ## Secondary tasks
 
-### Explore all 17 dashboard views
+### Explore all 18 dashboard views
 
-Switch between **Main**, **Custom**, **Simplified**, **Business Group** (multi-tenant processed indicators across your company group or partner tenants, filtered by date, objective, and category and grouped by subdomain or domain), **Certification**, **Cycle**, **Person**, **Gamification**, **Benchmarking**, **Evolution**, **Delivery**, **Chart Timeline**, **Answers**, **Devices**, **Locations**, **Security**, and **Human Risk**.
+Switch between **Main**, **Custom**, **Simplified**, **Business Group** (multi-tenant processed indicators across your company group or partner tenants, filtered by date, objective, and category and grouped by subdomain or domain), **Certification**, **Cycle**, **Person**, **Gamification**, **Benchmarking**, **Evolution**, **Delivery**, **Chart Timeline**, **Answers**, **Devices**, **Locations**, **Security**, [**Human Risk**](/en/guide/console/results/results-dashboards-human-risk), and [**Triage**](/en/guide/console/results/results-dashboards-triage).
 
-### Read the Human Risk view
+### Read the Human Risk and Triage views
 
-**Human Risk** shows how much risk each group carries, from 0 to 100: the higher, the more risk. Only official simulations delivered to the person count, and recent ones weigh more.
-
-1. Read the tiles: people rated, share at the **medium level or above**, average score, trainings finished and the change since the last weekly record.
-2. Under **Levels by group**, choose **Department**, **Manager** or **Domain**. Open **Numbers of each group** for the same data as a table.
-3. Open **How it is calculated** for the rules and the limits of each level.
-4. Use **Actions › Export the totals by group (.xlsx)** for a file without any person in it.
-
-This view has no date or campaign filter: the score is today's. No person is shown. The levels of a group appear from 5 rated people on, and a group is added to **Remaining groups** when, compared with a group of another grouping, it would show the numbers of fewer than 5 people. A company admin turns the score on or off under **Settings › Company profile**; while it is off, nothing is calculated, and what was stored is removed at the next update of the results.
+Both **Human Risk** (`?view=human_risk`) and **Triage** (`?view=triage`) have dedicated guides: see [Human Risk Dashboard](/en/guide/console/results/results-dashboards-human-risk) for group scores (0–100), audited individual lookups, remediation lists, and the KPI API, and [Triage Dashboard](/en/guide/console/results/results-dashboards-triage) for 12-month reported-email trends, p90 verdict times, and aggregate `.xlsx` exports.
 
 ### Export charts and drill-down tables
 
@@ -74,11 +67,14 @@ Company admins can choose the default dashboard view under **Settings › Compan
 ## Tips and best practices
 
 ::: tip Tip
-Press `Ctrl+K` and type any view name (e.g., *Benchmarking* or *Security*) to jump straight to it.
+Press `Ctrl+K` and type any view name (e.g., *Human Risk*, *Triage*, or *Security*) to jump straight to it.
 :::
 
 ## See also
 
+- [Human Risk Dashboard](/en/guide/console/results/results-dashboards-human-risk)
+- [Triage Dashboard (Reported E-mails)](/en/guide/console/results/results-dashboards-triage)
+- [Executive Human Reports](/en/guide/console/results/results-human-reports)
 - [Campaign Events](/en/guide/console/results/results-events)
 - [Reports and Exports](/en/guide/console/results/results-reports)
 - [Custom Dashboards](/en/guide/console/results/results-custom-dashboard)

@@ -12,7 +12,7 @@ tags:
 
 ## What this page does
 
-Dedicated editors support **Web Simulations** (safe credential-entry simulations that never store real passwords), **Attachments**, and **Calendar Invites**.
+Dedicated editors support **Web Simulations** (safe credential-entry simulations with password masking), **Attachments**, and **Calendar Invites**.
 
 ## Video: primary task step by step
 
@@ -28,9 +28,9 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 ## Secondary tasks
 
-### Privacy in Web Simulations
+### Privacy & password masking in Web Simulations
 
-PhishX records only the submission event for awareness metrics—real user passwords are never stored.
+PhishX records only the submission event for awareness metrics: typed passwords on simulated pages are masked both in the form and in audit logs—real credentials are never stored in plain text.
 
 ## Tips and best practices
 

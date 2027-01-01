@@ -30,9 +30,12 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | [Paneles Personalizados](/es/guide/console/results/results-custom-dashboard) | Diseña paneles visuales combinando KPIs personalizados, textos e identidad de tu empresa. |
 | [Infografías de Resultados](/es/guide/console/results/results-custom-infographic) | Crea infografías visuales con indicadores reales para compartir avances de concientización. |
 | [KPIs Personalizados](/es/guide/console/results/results-custom-kpi) | Crea, clona o adquiere KPIs a medida para usarlos en tus paneles e infografías personalizadas. |
-| [Paneles de Resultados](/es/guide/console/results/results-dashboards) | Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial y riesgo en 17 vistas interactivas con filtros y drill-down. |
+| [Panel de Riesgo Humano](/es/guide/console/results/results-dashboards-human-risk) | Supervisa la puntuación de riesgo humano (0 a 100) por Departamento, Responsable o Dominio, consulta personas con auditoría obligatoria, exporta totales y lanza campañas por nivel. |
+| [Panel de Triaje (Correos Reportados)](/es/guide/console/results/results-dashboards-triage) | Supervisa el volumen de correos reportados, tiempo p90 de veredicto, historial de 12 meses, top 20 reportadores, concordancia de enlaces y exportación agregada sin PII. |
+| [Paneles de Resultados](/es/guide/console/results/results-dashboards) | Analiza indicadores de simulaciones, capacitación, certificación, evolución, grupo empresarial, riesgo humano y triaje en 18 vistas interactivas con filtros y drill-down. |
 | [Eventos de Campañas](/es/guide/console/results/results-events) | Consulta el registro detallado de acciones de usuarios, mensajes, dispositivos y ubicaciones. |
 | [Resultados Ejecutivos (IA)](/es/guide/console/results/results-executive) | Genera y visualiza resúmenes ejecutivos asistidos por IA para presentar la evolución del riesgo humano a la dirección. |
+| [Informes Humanos Ejecutivos](/es/guide/console/results/results-human-reports) | Genere retrospectivas ejecutivas co-branded (Anual, Trimestral y Año contra Año) con ejemplos reales de campañas, ROI de HRM y SBCP, narrativa por IA y exportación en PDF. |
 | [Informes y Exportaciones](/es/guide/console/results/results-reports) | Crea configuraciones de informes reutilizables y exporta resultados consolidados en Excel, CSV o PDF. |
 | [Correos reportados](/es/guide/console/results/results-triage) | La cola de los correos que las personas reportaron con el botón de Outlook y de Gmail, un caso por mensaje. |
 
@@ -73,7 +76,7 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | [Subtítulos con IA](/es/guide/console/aifeatures/ai-subtitle) | Genera, traduce y revisa subtítulos sincronizados (.vtt/.srt) en múltiples idiomas. |
 | [Mascotas de Videos de Capacitación](/es/guide/console/aifeatures/ai-training-mascots) | Crea y gestiona personajes presentadores con poses y escenarios reutilizables. |
 | [Videos de Capacitación con IA](/es/guide/console/aifeatures/ai-training-videos) | Crea videos educativos animados (motion graphics y animación 3D) completos con guion, escenas, mascota presentadora, narración y subtítulos. |
-| [Estudio Video Remake (Video a Animación 3D)](/es/guide/console/aifeatures/ai-video-remake) | Convierte videos existentes en storyboards y animaciones 3D para capacitación. |
+| [Estudio Video Remake (Video a Animación 3D)](/es/guide/console/aifeatures/ai-video-remake) | Convierte videos existentes en storyboards estructurados (hasta 25 escenas) y animaciones 3D para capacitación. |
 | [Videos con IA (Doblaje y Traducción)](/es/guide/console/aifeatures/ai-videos) | Dobla y adapta videos de capacitación propios o globales a múltiples idiomas con IA. |
 
 ## Políticas y Cumplimiento
@@ -81,7 +84,7 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | Página | Resumo |
 |---|---|
 | [Panel de Cumplimiento de Políticas](/es/guide/console/policies/policies-compliance) | Supervisa tasas de confirmación, vencimientos, aprobación de cuestionarios y cumplimiento por departamento. |
-| [Ciclo de Vida de Políticas](/es/guide/console/policies/policies-lifecycle) | Gestiona revisión, aprobación, publicación, distribución y versiones de las políticas de seguridad. |
+| [Ciclo de Vida de Políticas](/es/guide/console/policies/policies-lifecycle) | Gestiona revisión, aprobación, publicación, distribución multicanal (Correo, Teams, Slack y Calendario) y versiones de políticas. |
 
 ## Archivos y Catálogo
 
@@ -119,7 +122,7 @@ Referencia página por página reflejada directamente desde la ayuda contextual 
 | Página | Resumo |
 |---|---|
 | [Auditoría de la Empresa](/es/guide/console/settings/settings-audit) | Consulta el historial de acciones administrativas realizadas en la consola. |
-| [Perfil de la Empresa](/es/guide/console/settings/settings-company-profile) | Configura identidad visual, idiomas, seguridad (SSO y contraseñas), gamificación e interruptor de IA. |
+| [Perfil de la Empresa](/es/guide/console/settings/settings-company-profile) | Configura identidad visual, idiomas, seguridad (SSO y contraseñas), gamificación, triaje, riesgo humano e interruptor de IA. |
 | [Suscripción de la Empresa](/es/guide/console/settings/settings-subscriptions) | Consulta el plan contratado, vigencia, límite de usuarios y módulos habilitados. |
 
 ## Integraciones

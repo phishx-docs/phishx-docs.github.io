@@ -27,9 +27,9 @@ El video paso a paso final de esta pantalla se publicará en la Fase 7 (hasta el
 
 ## Tareas secundarias
 
-### Seguridad de datos
+### Privacidad y enmascaramiento de contraseñas
 
-Las simulaciones web nunca almacenan contraseñas reales ingresadas por los usuarios.
+Las contraseñas escritas en páginas simuladas se enmascaran tanto en el formulario como en los registros de auditoría y nunca se guardan en texto plano.
 
 ## Consejos y buenas prácticas
 

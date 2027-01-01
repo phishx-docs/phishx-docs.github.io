@@ -8,11 +8,11 @@ tags:
 
 # Dashboards de Resultados
 
-> Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial e risco em 17 visões interativas com filtros avançados e drill-down.
+> Analise indicadores de simulações, treinamentos, certificação, evolução, grupo empresarial, risco humano e triagem em 18 visões interativas com filtros e drill-down.
 
 ## O que esta página faz
 
-A página de **Dashboards** é o centro analítico do PhishX. Ela consolida taxas de entrega, abertura, cliques, envio de dados, reporte de phishing e conclusão de treinamentos em 17 visões acessíveis pelo menu lateral (`?view=`).
+A página de **Dashboards** é o centro analítico do PhishX. Ela consolida taxas de entrega, abertura, cliques, envio de dados, reporte de phishing, conclusão de treinamentos, risco humano e métricas de triagem em 18 visões acessíveis pelo menu lateral (`?view=`).
 
 ## Vídeo: ação principal passo a passo
 
@@ -22,27 +22,20 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 ## Tarefa principal: Filtrar indicadores e explorar detalhes (drill-down)
 
-1. Selecione a visão desejada no menu sob **Dashboards** (ex.: **Principal**, **Simplificado**, **Certificação**, **Evolução** ou **Segurança**).
+1. Selecione a visão desejada no menu sob **Dashboards** (ex.: **Principal**, **Simplificado**, **Certificação**, **Evolução**, **Risco humano** ou **Triagem**).
 2. Abra a barra de **Filtros** para segmentar por período, campanha, departamento, equipe ou etiqueta.
 3. Clique em qualquer barra, fatia ou métrica de um gráfico para abrir o **drill-down** detalhado dos eventos correspondentes.
 4. Use o menu do gráfico para exportar imagens (PNG/SVG) ou tabelas para apresentações.
 
 ## Tarefas secundárias
 
-### Conhecer as 17 visões disponíveis
+### Conhecer as 18 visões disponíveis
 
-Inclui **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (dados processados consolidados entre as empresas do seu grupo empresarial ou parceiro, filtrados por período, objetivo e categoria e agrupáveis por subdomínio ou domínio), **Certificação**, **Ciclo**, **Pessoa**, **Gamificação**, **Benchmarking**, **Evolução**, **Entrega**, **Linha do Tempo**, **Respostas**, **Dispositivos**, **Locais**, **Segurança** e **Risco humano**.
+Inclui **Principal**, **Personalizado**, **Simplificado**, **Grupo Empresarial** (dados processados consolidados entre as empresas do seu grupo empresarial ou parceiro, filtrados por período, objetivo e categoria e agrupáveis por subdomínio ou domínio), **Certificação**, **Ciclo**, **Pessoa**, **Gamificação**, **Benchmarking**, **Evolução**, **Entrega**, **Linha do Tempo**, **Respostas**, **Dispositivos**, **Locais**, **Segurança**, [**Risco humano**](/pt/guide/console/results/results-dashboards-human-risk) e [**Triagem**](/pt/guide/console/results/results-dashboards-triage).
 
-### Ler a visão Risco humano
+### Ler a visão Risco humano e a visão Triagem
 
-**Risco humano** mostra quanto risco cada grupo tem, de 0 a 100: quanto maior, mais risco. Contam só as simulações oficiais entregues à pessoa, e as recentes pesam mais.
-
-1. Leia os números do topo: pessoas avaliadas, parcela no **nível médio ou acima**, pontuação média, treinamentos concluídos e a mudança desde o último registro semanal.
-2. Em **Níveis por grupo**, escolha **Departamento**, **Gestor** ou **Domínio**. Abra **Números de cada grupo** para ver os mesmos dados em tabela.
-3. Abra **Como é calculado** para ver as regras e os limites de cada nível.
-4. Use **Ações › Exportar os totais por grupo (.xlsx)** para baixar um arquivo sem nenhuma pessoa.
-
-Esta visão não tem filtro de data nem de campanha: a pontuação é a de hoje. Nenhuma pessoa é mostrada. Os níveis de um grupo aparecem a partir de 5 pessoas avaliadas, e um grupo é somado em **Demais grupos** quando, comparado com um grupo de outro agrupamento, mostraria os números de menos de 5 pessoas. Um administrador da empresa liga ou desliga a pontuação em **Configurações › Perfil da empresa**; enquanto está desligada, nada é calculado, e o que estava guardado é removido na próxima atualização dos resultados.
+As visões **Risco humano** (`?view=human_risk`) e **Triagem** (`?view=triage`) têm guias completos dedicados: consulte [Dashboard de Risco Humano](/pt/guide/console/results/results-dashboards-human-risk) para pontuação de grupos (0–100), consulta auditada de pessoas, listas de remediação e API KPI, e [Dashboard de Triagem](/pt/guide/console/results/results-dashboards-triage) para métricas de 12 meses de e-mails relatados, tempo p90 de veredito e exportação agregada `.xlsx`.
 
 ### Exportar gráficos e dados tabulares
 
@@ -74,11 +67,14 @@ Em **Configurações › Perfil da Empresa**, administradores podem definir qual
 ## Dicas e boas práticas
 
 ::: tip Dica
-Use a busca rápida (`Ctrl+K`) digitando diretamente o nome da visão (ex.: *Gamificação* ou *Benchmarking*) para saltar direto para ela.
+Use a busca rápida (`Ctrl+K`) digitando diretamente o nome da visão (ex.: *Risco humano*, *Triagem* ou *Benchmarking*) para saltar direto para ela.
 :::
 
 ## Veja também
 
+- [Dashboard de Risco Humano](/pt/guide/console/results/results-dashboards-human-risk)
+- [Dashboard de Triagem (E-mails Relatados)](/pt/guide/console/results/results-dashboards-triage)
+- [Relatórios Humanos Executivos](/pt/guide/console/results/results-human-reports)
 - [Eventos de Campanhas](/pt/guide/console/results/results-events)
 - [Relatórios e Exportações](/pt/guide/console/results/results-reports)
 - [Dashboards Personalizados](/pt/guide/console/results/results-custom-dashboard)

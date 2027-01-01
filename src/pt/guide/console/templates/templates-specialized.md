@@ -12,7 +12,7 @@ tags:
 
 ## O que esta página faz
 
-Além de e-mails e páginas padrão, o PhishX oferece formulários dedicados para **Simulações Web** (formulários de login simulados sem armazenar senhas reais), **Anexos** (PDF/Office rastreáveis) e **Convites de Calendário**.
+Além de e-mails e páginas padrão, o PhishX oferece formulários dedicados para **Simulações Web** (formulários de login simulados com mascaramento de senhas), **Anexos** (PDF/Office rastreáveis) e **Convites de Calendário**.
 
 ## Vídeo: ação principal passo a passo
 
@@ -28,9 +28,9 @@ O vídeo passo a passo final desta tela será publicado na Fase 7 (até 15/01/20
 
 ## Tarefas secundárias
 
-### Segurança em Simulações Web
+### Segurança e mascaramento de senhas em Simulações Web
 
-O PhishX registra apenas o evento de submissão para fins educativos — senhas digitadas pelos usuários nunca são armazenadas.
+O PhishX registra apenas o evento de submissão para métricas educativas: qualquer senha digitada nas páginas simuladas é mascarada tanto na tela quanto nos logs de auditoria — senhas reais nunca são armazenadas em texto puro.
 
 ## Dicas e boas práticas
 

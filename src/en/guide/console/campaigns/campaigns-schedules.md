@@ -31,6 +31,10 @@ The final step-by-step walkthrough video for this screen will be published in Ph
 
 **Scheduled** awaits its start window; **Prepared** has queued individual messages; **Sent** has completed dispatch.
 
+### Approval enforcement on schedule restart
+
+When campaign approvals are enabled for your company, restarting a schedule requires approval under [Campaign Approvals](/en/guide/console/campaigns/campaigns-approvals) before messages are dispatched.
+
 ## Tips and best practices
 
 ::: tip Tip
@@ -40,4 +44,5 @@ Inspect per-recipient delivery under [Messages](/en/guide/console/campaigns/camp
 ## See also
 
 - [Campaigns (Create & Manage)](/en/guide/console/campaigns/campaigns-campaigns)
+- [Campaign Approvals](/en/guide/console/campaigns/campaigns-approvals)
 - [Campaign Messages](/en/guide/console/campaigns/campaigns-messages)
